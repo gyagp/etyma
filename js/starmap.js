@@ -1233,6 +1233,45 @@ function renderHistoricalStrataLens({ atlas, families, activeStrataId }) {
         </div>
       </aside>
     </div>
+
+    ${
+      atlas.grimmsLaw?.length
+        ? `
+      <div class="grimms-law-bar">
+        <div class="grimms-law-head">
+          <span class="starmap-featured-label">${ICONS.sparkles} 格林定律（Grimm’s Law）语音密码对照表</span>
+          <small>约 2,500 年前日耳曼语辅音系统推移：拉丁/希腊保留古音，英语本土按铁律变音，助你一眼认出远古双胞胎！</small>
+        </div>
+        <div class="grimms-law-grid">
+          ${atlas.grimmsLaw
+            .map(
+              (grp) => `
+            <div class="grimms-group">
+              <h4>${escapeHtml(grp.group)}</h4>
+              ${grp.rules
+                .map(
+                  (r) => `
+                <div class="grimms-rule-row">
+                  <span class="grimms-shift">${escapeHtml(r.shift)}</span>
+                  <div class="grimms-examples">
+                    <span><em>拉丁/希腊</em> ${escapeHtml(r.classic)}</span>
+                    <span><b>英语本土</b> ${escapeHtml(r.english)}</span>
+                  </div>
+                  ${
+                    r.slugs?.[0]
+                      ? `<button type="button" class="grimms-jump" data-jump-star-slug="${escapeHtml(r.slugs[0])}" data-jump-star-word="">星图看 →</button>`
+                      : ''
+                  }
+                </div>`,
+                )
+                .join('')}
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>`
+        : ''
+    }
   `;
 }
 

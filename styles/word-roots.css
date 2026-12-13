@@ -3993,3 +3993,113 @@
   border-color: #183d35;
   color: #cef579;
 }
+
+/* ==========================================================================
+   Grimm's Law Sound-Shift Decoder Bar (inside Historical Strata Lens)
+   ========================================================================== */
+
+.grimms-law-bar {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.grimms-law-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.grimms-law-head small {
+  font-size: 12px;
+  color: #a9c4b5;
+}
+
+.grimms-law-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.grimms-group {
+  padding: 13px 14px;
+  border-radius: 15px;
+  background: rgba(8, 24, 20, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.grimms-group h4 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5c76b;
+  letter-spacing: 0.3px;
+}
+
+.grimms-rule-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.09);
+}
+
+.grimms-shift {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(206, 245, 121, 0.16);
+  border: 1px solid rgba(206, 245, 121, 0.36);
+  color: #cef579;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.grimms-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11.5px;
+  color: #d6e6dc;
+}
+
+.grimms-examples em {
+  font-style: normal;
+  color: #f5c76b;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.grimms-examples b {
+  color: #cef579;
+  margin-right: 4px;
+}
+
+.grimms-jump {
+  border: none;
+  background: transparent;
+  color: #9ecbb8;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 4px 2px;
+}
+
+.grimms-jump:hover {
+  color: #cef579;
+}
+
+@media (max-width: 1080px) {
+  .grimms-law-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -8,7 +8,7 @@
     "coreMeaning": "线、丝（thread）",
     "coreImage": "把散落纸页串成一叠的细线、人物侧脸的勾勒线条、灯泡里发光的细丝",
     "story": "古罗马人口中的 filum 只是一根最普通的细线。中世纪书记官用一根线把散乱的文书穿孔挂起来，就有了 file（档案、文件）；士兵沿着一条线排成纵队前行，也是 file；用一根线条勾勒出人的侧影，变成了 profile；灯泡玻璃罩里通电发亮的细金属丝，就是 filament；而把一层细如发丝的柔肉切下来，正是 fillet（鱼片/里脊）。",
-    "note": "提示：表示“锉刀”的 file 来自古英语 fēol（原始日耳曼语“刮擦”），与拉丁语 filum（线）只是拼写巧合，并非同源。",
+    "note": "格林定律辨析：表示“锉刀”的 file 来自古英语 fēol ← PIE *peyk-（刻划打磨），按格林定律 p→f，它在拉丁语里的真正亲戚是 paint / picture，而不是 filum（细线 ← PIE *gʷʰīslom）！",
     "words": [
       {
         "word": "file",
@@ -22,34 +22,34 @@
         "imageUrl": "images/roots/filum-thread/file.webp",
         "origins": [
           {
-            "root": "拉丁语 filum（细线）",
+            "root": "拉丁语 filum（细线 ← PIE *gʷʰīslom 细筋）",
             "slug": "filum-thread",
             "senses": [
               {
                 "meaning": "文件；档案",
-                "path": "古人用细线把散落纸页穿孔串成一叠"
+                "path": "中世纪书记官用细线把散落文书穿孔挂成一叠"
               },
               {
                 "meaning": "纵队；排成单行",
-                "path": "士兵或行人首尾相连排成一根细线"
+                "path": "士兵或徒步者首尾相连排成一根细线前行"
               },
               {
                 "meaning": "归档；提交申请",
-                "path": "把文书穿上线收进档案卷宗"
+                "path": "把文书穿上线正式收入档案卷宗"
               }
             ]
           },
           {
-            "root": "古英语 fēol（原始日耳曼语“刮擦”）",
-            "slug": null,
+            "root": "古英语 fēol（锉刀 ← PIE *peyk- 刻划打磨 · 格林定律 p→f，与 paint / picture 同源！）",
+            "slug": "ping-paint",
             "senses": [
               {
                 "meaning": "锉刀；指甲锉",
-                "path": "专门用来反复刮擦磨平金属或指甲的齿纹工具"
+                "path": "经格林定律 p→f，古英语“刮磨工具”与拉丁 pingere（刻划上色 → paint / picture）竟出自同一颗 PIE 词根 *peyk-！"
               },
               {
                 "meaning": "锉平；打磨",
-                "path": "用锉刀轻轻磨光表面"
+                "path": "用带齿锉刀反复刮磨表面（和绳索细线 filum 在 16 世纪英语里隔代撞脸）"
               }
             ]
           }
@@ -5049,7 +5049,7 @@
         "imageUrl": "images/roots/ghardh-enclose/yard.webp",
         "origins": [
           {
-            "root": "古英语 geard（原始日耳曼 *gardaz 围栏院落）",
+            "root": "古英语 geard（*gardaz 围栏院落，与 garden / orchard / kindergarten 同源）",
             "slug": "ghardh-enclose",
             "senses": [
               {
@@ -8971,7 +8971,7 @@
         "imageUrl": "",
         "origins": [
           {
-            "root": "古英语 cunnan（PIE *ǵneh₃- 知晓懂得）",
+            "root": "古英语 cunnan（PIE *ǵneh₃- 知晓 · 格林定律 g→k，与 know / recognize 同源）",
             "slug": "gno-know",
             "senses": [
               {
@@ -20339,7 +20339,7 @@
   {
     "slug": "ping-paint",
     "title": "蘸满颜料描绘万物的绘画、照片与鲜明",
-    "root": "pingere / pict- (paint / picture / depict / pigment)",
+    "root": "pingere / pict- (PIE *peyk- → paint / picture / file②)",
     "originLanguage": "拉丁语 Latin",
     "category": "拉丁源头",
     "coreMeaning": "描画、涂色、刺绣（to paint / to color / to adorn）",
@@ -20427,7 +20427,8 @@
         "example": "Once she sketched the timeline, everyone got the picture right away.",
         "exampleZh": "她刚一画出时间线，大家立刻就明白情况了。"
       }
-    ]
+    ],
+    "note": "格林定律彩蛋（p → f）：古人最初绘画是用尖石器在岩壁或木板上“刮磨刻划再上色”，所以拉丁 pingere（paint / picture / pigment）在古英语里的亲兄弟正是“锉刀” file（古英语 fēol）！"
   },
   {
     "slug": "coqu-cook",
@@ -25141,7 +25142,7 @@
         "imageUrl": "",
         "origins": [
           {
-            "root": "古英语 gemæcca（源自 *makōną 契合、伴侣）",
+            "root": "古英语 gemæcca（*makōną 契合，与 make / mate 同源）",
             "slug": "mak-make",
             "senses": [
               {
@@ -29393,7 +29394,7 @@
         "imageUrl": "",
         "origins": [
           {
-            "root": "古英语 lǣdan（原始日耳曼“带路前行”）",
+            "root": "古英语 lǣdan（带路前行，同源 load 装载）",
             "slug": "mov-drive-lead",
             "senses": [
               {
@@ -38524,7 +38525,7 @@
         "imageUrl": "",
         "origins": [
           {
-            "root": "古英语 sagu（PIE *sek- 切割）",
+            "root": "古英语 sagu（PIE *sek- 切割，与拉丁 section / insect / segment 同源！）",
             "slug": "sec-cut",
             "senses": [
               {
@@ -38534,7 +38535,7 @@
             ]
           },
           {
-            "root": "古英语 sēon（see 的过去式）",
+            "root": "古英语 sēon（see 的过去式 ← PIE *sekʷ- 追随，与拉丁 sequence / second 同源！）",
             "slug": "see-follow",
             "senses": [
               {
@@ -38693,7 +38694,7 @@
         "imageUrl": "",
         "origins": [
           {
-            "root": "拉丁语 gravis（沉重、庄重）",
+            "root": "拉丁语 gravis（沉重，与 gravity / grief 同源）",
             "slug": "ser-grave-heavy",
             "senses": [
               {
@@ -38703,7 +38704,7 @@
             ]
           },
           {
-            "root": "古英语 græf（原始日耳曼 *grabaną 挖掘）",
+            "root": "古英语 græf（原始日耳曼 *grabaną 挖掘，与 groove / engrave 同源）",
             "slug": null,
             "senses": [
               {

@@ -3983,6 +3983,90 @@
       "type": "parallel",
       "bridge": "日常大小四方（east / west / north / great / small / strong / weak）× 宏大标尺（major / master / much）",
       "detail": "四方坐标与冷暖强弱，丈量出清晰立体的世界。"
+    },
+    {
+      "from": "ping-paint",
+      "to": "filum-thread",
+      "type": "pie",
+      "bridge": "格林定律辨真伪：锉刀 file（PIE *peyk- p→f）× 细线 file（*gʷʰīslom）",
+      "detail": "按格林定律 p→f，表示“锉刀”的 file（古英语 fēol）在拉丁语里的真正血亲其实是 paint / picture / pigment（pingere 刻划上色），与细线 file（filum）只是 16 世纪英语里的拼写撞脸！"
+    },
+    {
+      "from": "lumin-light",
+      "to": "lev-light-lift",
+      "type": "pie",
+      "bridge": "同形异源双 PIE：光亮 light（*lewk-）× 轻盈 light（*h₁legʷʰ-）",
+      "detail": "英语 light 同时藏着两颗五千年前的 PIE 词根：表示“光”连着拉丁 luminous / illustrate，表示“轻”连着拉丁 elevator / lever / relief！"
+    },
+    {
+      "from": "fig-shape",
+      "to": "facere-make",
+      "type": "pie",
+      "bridge": "PIE *dʰeyǵʰ-（揉捏陶土面团：古英语 dough / lady × 拉丁 figure / fiction）",
+      "detail": "按格林定律 *dh→d，古英语揉出的面团 dough（以及“揉面烤面包的主妇” lady）与拉丁语捏塑出的 figure / fiction 竟是同源兄弟！"
+    },
+    {
+      "from": "pat-father",
+      "to": "pes-foot",
+      "type": "pie",
+      "bridge": "格林定律 p→f 经典双璧：pater→father × pes→foot",
+      "detail": "格林定律最著名的教科书双范例：拉丁保留原始 p-（paternal / pattern / pedal），古英语整齐移位为 f-（father / foot）！"
+    },
+    {
+      "from": "dent-tooth",
+      "to": "du-two",
+      "type": "pie",
+      "bridge": "格林定律 d→t 经典双璧：dens→tooth × duo→two × decem→ten",
+      "detail": "清浊推移铁律 d→t：拉丁语 dentist / dual / decade 保留浊音 d-，古英语整齐变作清音 t-：tooth / two / ten！"
+    },
+    {
+      "from": "kard-heart",
+      "to": "caput-head",
+      "type": "pie",
+      "bridge": "格林定律 k→h 经典双璧：cor→heart × caput→head × centum→hundred",
+      "detail": "拉丁语保留硬音 c/k-（cordial / capital / century），古英语全部吹气变成 h-（heart / head / hundred）！"
+    },
+    {
+      "from": "hor-hour",
+      "to": "ann-year",
+      "type": "pie",
+      "bridge": "PIE *yeh₁r-（流转时令 → 希腊 hour 小时 × 古英语 year 一年）",
+      "detail": "短短一小时（hour）与漫长一整年（year）看似尺度相差八千多倍，在远古印欧语里原本却同指“一段周而复始的时令”！"
+    },
+    {
+      "from": "prot-cover-roof",
+      "to": "tool-craft-core",
+      "type": "pie",
+      "bridge": "PIE *(s)teg-（覆盖 · 格林定律 t→th/d：拉丁 protect / tile × 日耳曼 deck / thatch）",
+      "detail": "屋顶瓦片 tile、护身 protect、茅草屋顶 thatch 与船只甲板 deck，全都是五千年前“盖上遮蔽”这一动作的后代！"
+    },
+    {
+      "from": "sol-alone-sun",
+      "to": "aqua-water",
+      "type": "pie",
+      "bridge": "自然双核 PIE：*sóh₂wl̥（solar × sun）× *wódr̥（hydrogen × water / winter）",
+      "detail": "日常用的 sun 与 water 是古英语本土词，科学用的 solar 与 hydrogen 则是它们的拉丁/希腊远古同源亲兄弟！"
+    },
+    {
+      "from": "b-cow-butter",
+      "to": "mus-mouse",
+      "type": "pie",
+      "bridge": "印欧动物奇观：*gʷṓws（cow × beef × butter）× *múh₂s（mouse × muscle）",
+      "detail": "五千年前游牧先民最熟悉的动物词，至今悄悄藏在现代英语的“黄油”（butter）与“肌肉”（muscle）里！"
+    },
+    {
+      "from": "clim-lean",
+      "to": "audire-hear",
+      "type": "pie",
+      "bridge": "PIE *ḱley-（倾斜倚靠：希腊 climate / clinic × 拉丁 incline × 古英语 lean / ladder）",
+      "detail": "地球倾角（climate）、靠床诊所（clinic）、内心倾向（incline）与靠墙梯子（ladder），全出自“斜靠”一词！"
+    },
+    {
+      "from": "for-door",
+      "to": "break-shatter",
+      "type": "pie",
+      "bridge": "格林定律古送气音：*dh→d（foreign × door）与 *bh→b（fragile × break）",
+      "detail": "PIE 古浊送气音在拉丁语常常变成 f-（foreign / fragile / fertile），在英语本土则稳稳变成 d- / b-（door / break / birth）！"
     }
   ],
   "wordRelationTypes": {
@@ -4908,6 +4992,132 @@
       "type": "semantic-shift",
       "label": "舒适安逸（ease）⟷ 失去安逸（dis-ease 疾病）",
       "detail": "英语里的“疾病”（disease）字面非常温柔直白：就是身体暂时失去了原有的舒适安逸（ease）！"
+    },
+    {
+      "from": "file",
+      "to": "paint",
+      "type": "doublet",
+      "label": "格林定律 p→f：锉刀 file（fēol）× 绘画 paint（pingere）",
+      "detail": "令人震撼的跨语支真相：表示“锉刀”的 file 与拉丁语 paint / picture 同源于 PIE *peyk-（刻划刮磨）——而与“档案细线” file（filum）只是拼写撞脸！"
+    },
+    {
+      "from": "quick",
+      "to": "biology",
+      "type": "doublet",
+      "label": "PIE *gʷíh₃wos（鲜活生命）：quick × vivid / vital × biology",
+      "detail": "古英语 quick 原意是“活生生、充满生气”（活蹦乱跳所以快），与拉丁 vivid / vital / survive 和希腊 biology 五千年前竟是同一个词！"
+    },
+    {
+      "from": "dough",
+      "to": "fiction",
+      "type": "doublet",
+      "label": "格林定律 *dh→d：揉面团 dough × 揉捏虚构 fiction / figure",
+      "detail": "烘焙师手里揉的面团（dough）与作家凭空捏出的小说（fiction），竟然同源于 PIE *dʰeyǵʰ-“用手揉捏塑形”！"
+    },
+    {
+      "from": "pedal",
+      "to": "foot",
+      "type": "doublet",
+      "label": "格林定律 p→f：拉丁 pes（pedal）× 古英语 foot",
+      "detail": "格林定律最经典的辅音对应：拉丁语保留原始清音 p-（pedal / pedestrian / pioneer），英语本土移位为擦音 f-（foot）！"
+    },
+    {
+      "from": "cordial",
+      "to": "heart",
+      "type": "doublet",
+      "label": "格林定律 k→h：拉丁 cor（cordial / courage）× 古英语 heart",
+      "detail": "拉丁语“心”保留硬音 c-（cor / courage / record），古英语按格林定律 k→h 变成了 heart！"
+    },
+    {
+      "from": "capital",
+      "to": "head",
+      "type": "doublet",
+      "label": "格林定律 k→h & p→f：拉丁 caput（capital）× 古英语 head",
+      "detail": "古英语 hēafod（head）一次性同时展示了格林定律的两条规则：k→h 与 p→f（拉丁 caput → 古英语 hēafod → 现代 head）！"
+    },
+    {
+      "from": "century",
+      "to": "hundred",
+      "type": "doublet",
+      "label": "格林定律 k→h & t→d：拉丁 centum × 古英语 hundred",
+      "detail": "拉丁语“一百” centum（century / percent）经格林定律 k→h，在英语本土变成了 hundred！"
+    },
+    {
+      "from": "dual",
+      "to": "two",
+      "type": "doublet",
+      "label": "格林定律 d→t：拉丁 duo（dual / doubt）× 古英语 two",
+      "detail": "拉丁浊音 d-（dual / duet / dozen）在日耳曼语支整齐清化为 t-（two / twin / between）！"
+    },
+    {
+      "from": "decade",
+      "to": "ten",
+      "type": "doublet",
+      "label": "格林定律 d→t：希腊/拉丁 dec-（decade）× 古英语 ten",
+      "detail": "“十年” decade 与“十” ten 严格遵循格林定律 d→t 的浊音清化规律！"
+    },
+    {
+      "from": "fragile",
+      "to": "break",
+      "type": "doublet",
+      "label": "格林定律 *bh→b：拉丁 frangere（fragile / fraction）× 古英语 break",
+      "detail": "PIE *bʰreg-（折断）在拉丁语里变成 f-（fragile 易碎 / fraction 分数），在古英语里变成 b-（break / breakfast）！"
+    },
+    {
+      "from": "light",
+      "to": "elevator",
+      "type": "doublet",
+      "label": "PIE *h₁legʷʰ-（轻盈）：轻的 light × 抬升电梯 elevator / relief",
+      "detail": "英语“轻”的 light 与拉丁“轻盈抬起”的 elevator / lever / relief 同根，而与“光明”的 light（*lewk-）其实是两颗不同 PIE 词根！"
+    },
+    {
+      "from": "climate",
+      "to": "ladder",
+      "type": "doublet",
+      "label": "格林定律 k→h：希腊 klima（climate）× 古英语 hlǣder（ladder 梯子）",
+      "detail": "阳光倾斜角度（climate）与斜靠在墙上的梯子（ladder，古英语 hlǣder），按格林定律 k→h 同源于 PIE *ḱley-“倾斜”！"
+    },
+    {
+      "from": "invest",
+      "to": "wear",
+      "type": "doublet",
+      "label": "PIE *wes-（披穿衣袍）：拉丁 vestis（invest / vest）× 古英语 wear",
+      "detail": "日常穿衣的 wear 与金融投资的 invest（原本指授予官职“披上礼袍”）五千年前同源于“披穿”！"
+    },
+    {
+      "from": "end",
+      "to": "ancient",
+      "type": "doublet",
+      "label": "PIE *h₂énts（边界前沿）：古英语尽头 end × 拉丁在前 ancient / advance",
+      "detail": "同一根“边界端头”词根，拉丁语看向“最前端”（ancient / advance），古英语看向“最末端”（end / weekend）！"
+    },
+    {
+      "from": "thermal",
+      "to": "warm",
+      "type": "doublet",
+      "label": "PIE *gʷʰermós（温热）：古希腊 thermal / thermometer × 古英语 warm",
+      "detail": "温度计 thermometer 里的“热”（thermo-）和日常温暖的 warm，原本是同一个五千年前的词！"
+    },
+    {
+      "from": "gel",
+      "to": "cold",
+      "type": "doublet",
+      "label": "格林定律 g→k：拉丁 gel / glacier（冰冷）× 古英语 cold / cool",
+      "detail": "果冻 jelly、凝胶 gel、冰川 glacier 经格林定律 g→k，在古英语里就是每天说的 cold（冷）与 cool（凉）！"
+    },
+    {
+      "from": "poor",
+      "to": "few",
+      "type": "doublet",
+      "label": "格林定律 p→f：拉丁 pauper（poor 贫穷）× 古英语 few（很少）",
+      "detail": "按格林定律 p→f，“产出极少”的拉丁 pauper（poor / poverty）与古英语 few（寥寥几个）竟是亲兄弟！"
+    },
+    {
+      "from": "sweet",
+      "to": "persuade",
+      "type": "doublet",
+      "label": "PIE *sweh₂d-（甘甜）：古英语 sweet × 拉丁 suadere（persuade 说服）",
+      "detail": "所谓“说服”（persuade），在拉丁语里字面就是“把道理讲得像蜜一样甘甜悦耳（sweet）”！"
     }
   ],
   "pieSuperRoots": [
@@ -5418,6 +5628,117 @@
         "tex-weave"
       ],
       "story": "织布机上的经纬（text / context）与古希腊首席木匠（architect / technology）本出同源！"
+    },
+    {
+      "id": "strata-peyk",
+      "pie": "*peyk-",
+      "meaning": "刻划、刮磨与描纹（格林定律 p→f）",
+      "germanic": [
+        "file (锉刀)",
+        "fēol (古英语)"
+      ],
+      "latin": [
+        "paint",
+        "painter",
+        "picture",
+        "depict",
+        "pigment"
+      ],
+      "greek": [
+        "poikilos (斑斓)"
+      ],
+      "slugs": [
+        "ping-paint",
+        "filum-thread"
+      ],
+      "story": "最惊艳的格林定律 p→f 铁证：英语“锉刀” file 与拉丁“绘画” paint / picture 同源于远古“用尖石器刻划刮磨”！"
+    },
+    {
+      "id": "strata-gwiw",
+      "pie": "*gʷíh₃wos",
+      "meaning": "鲜活、充满生命力",
+      "germanic": [
+        "quick",
+        "quickly"
+      ],
+      "latin": [
+        "vivid",
+        "vital",
+        "vitamin",
+        "survive",
+        "survival",
+        "revive"
+      ],
+      "greek": [
+        "biology",
+        "antibiotic",
+        "amphibian",
+        "microbe",
+        "symbiosis",
+        "biography"
+      ],
+      "slugs": [
+        "bios-life"
+      ],
+      "story": "古英语 quick 原意是“活蹦乱跳的”（所以敏捷！），与拉丁 vital / survive、希腊 biology 是跨越三语支的同一颗生命种子！"
+    },
+    {
+      "id": "strata-lewk",
+      "pie": "*lewk-",
+      "meaning": "照亮、透亮微光",
+      "germanic": [
+        "light",
+        "lighting",
+        "lightning",
+        "highlight",
+        "sunlight"
+      ],
+      "latin": [
+        "luminous",
+        "illuminate",
+        "lucid",
+        "illustrate",
+        "translucent",
+        "lunar",
+        "luxury"
+      ],
+      "greek": [
+        "leukocyte (白细胞)"
+      ],
+      "slugs": [
+        "lumin-light"
+      ],
+      "story": "日常的 light、插画 illustrate（用画面点亮文字）与月亮 lunar，全部源自五千年前“照亮”的微光！"
+    },
+    {
+      "id": "strata-ker",
+      "pie": "*ḱḗr",
+      "meaning": "跳动的心脏与托心之信（格林定律 k→h）",
+      "germanic": [
+        "heart",
+        "hearty",
+        "heartbreak"
+      ],
+      "latin": [
+        "courage",
+        "record",
+        "accord",
+        "cordial",
+        "core",
+        "credit",
+        "credible",
+        "incredible",
+        "creed"
+      ],
+      "greek": [
+        "cardiac",
+        "cardiogram"
+      ],
+      "slugs": [
+        "kard-heart",
+        "credere-trust"
+      ],
+      "story": "格林定律 k→h 典范：英语 heart、拉丁 courage / record / credit（把心托付出去）与希腊 cardiac（心脏）本出一心！"
     }
   ],
   "prefixMatrix": {
@@ -6121,5 +6442,99 @@
         "disclosure"
       ]
     }
-  }
+  },
+  "grimmsLaw": [
+    {
+      "group": "清塞音 → 擦音（吹气漏风）",
+      "rules": [
+        {
+          "shift": "p → f",
+          "classic": "pater / pes / pingere",
+          "english": "father / foot / file②(锉刀)",
+          "slugs": [
+            "pat-father",
+            "pes-foot",
+            "ping-paint"
+          ]
+        },
+        {
+          "shift": "t → th",
+          "classic": "tres / tenuis",
+          "english": "three / thin",
+          "slugs": [
+            "tenere-hold"
+          ]
+        },
+        {
+          "shift": "k → h",
+          "classic": "cor / caput / centum / klima",
+          "english": "heart / head / hundred / ladder",
+          "slugs": [
+            "kard-heart",
+            "caput-head",
+            "cent-hundred",
+            "clim-lean"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "浊塞音 → 清塞音（声带清化）",
+      "rules": [
+        {
+          "shift": "d → t",
+          "classic": "dens / duo / decem / sedere",
+          "english": "tooth / two / ten / sit",
+          "slugs": [
+            "dent-tooth",
+            "du-two",
+            "dec-ten",
+            "sedere-sit"
+          ]
+        },
+        {
+          "shift": "g → k(c)",
+          "classic": "genus / gnoscere / gel",
+          "english": "kind / know / cold",
+          "slugs": [
+            "gen-birth",
+            "gno-know",
+            "cold-ice-core"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "古浊送气音 → 浊塞音（拉丁常变 f / h）",
+      "rules": [
+        {
+          "shift": "*bh → b (拉丁 f)",
+          "classic": "ferre / frangere / flos",
+          "english": "bear·birth / break / bloom",
+          "slugs": [
+            "ferre-bear",
+            "break-shatter",
+            "flor-flower"
+          ]
+        },
+        {
+          "shift": "*dh → d (拉丁 f)",
+          "classic": "foris / fingere",
+          "english": "door / dough·lady",
+          "slugs": [
+            "for-door",
+            "fig-shape"
+          ]
+        },
+        {
+          "shift": "*gh → g (拉丁 h)",
+          "classic": "hospes / hostis",
+          "english": "guest",
+          "slugs": [
+            "hospes-guest"
+          ]
+        }
+      ]
+    }
+  ]
 }

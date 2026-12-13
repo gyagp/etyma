@@ -3,34 +3,34 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "拉丁语 filum（细线）",
+        "root": "拉丁语 filum（细线 ← PIE *gʷʰīslom 细筋）",
         "slug": "filum-thread",
         "senses": [
           {
             "meaning": "文件；档案",
-            "path": "古人用细线把散落纸页穿孔串成一叠"
+            "path": "中世纪书记官用细线把散落文书穿孔挂成一叠"
           },
           {
             "meaning": "纵队；排成单行",
-            "path": "士兵或行人首尾相连排成一根细线"
+            "path": "士兵或徒步者首尾相连排成一根细线前行"
           },
           {
             "meaning": "归档；提交申请",
-            "path": "把文书穿上线收进档案卷宗"
+            "path": "把文书穿上线正式收入档案卷宗"
           }
         ]
       },
       {
-        "root": "古英语 fēol（原始日耳曼语“刮擦”）",
-        "slug": null,
+        "root": "古英语 fēol（锉刀 ← PIE *peyk- 刻划打磨 · 格林定律 p→f，与 paint / picture 同源！）",
+        "slug": "ping-paint",
         "senses": [
           {
             "meaning": "锉刀；指甲锉",
-            "path": "专门用来反复刮擦磨平金属或指甲的齿纹工具"
+            "path": "经格林定律 p→f，古英语“刮磨工具”与拉丁 pingere（刻划上色 → paint / picture）竟出自同一颗 PIE 词根 *peyk-！"
           },
           {
             "meaning": "锉平；打磨",
-            "path": "用锉刀轻轻磨光表面"
+            "path": "用带齿锉刀反复刮磨表面（和绳索细线 filum 在 16 世纪英语里隔代撞脸）"
           }
         ]
       }
@@ -149,8 +149,8 @@
         ]
       },
       {
-        "root": "古英语 bera（PIE *bʰer-“棕色的”）",
-        "slug": null,
+        "root": "古英语 bera（PIE *bʰer-“棕色的”，与 brown 同源！）",
+        "slug": "tool-craft-core",
         "senses": [
           {
             "meaning": "熊；熊市",
@@ -230,7 +230,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 cunnan（PIE *ǵneh₃- 知晓懂得）",
+        "root": "古英语 cunnan（PIE *ǵneh₃- 知晓 · 格林定律 g→k，与 know / recognize 同源）",
         "slug": "gno-know",
         "senses": [
           {
@@ -357,7 +357,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "拉丁语 gravis（沉重、庄重）",
+        "root": "拉丁语 gravis（沉重，与 gravity / grief 同源）",
         "slug": "ser-grave-heavy",
         "senses": [
           {
@@ -367,7 +367,7 @@
         ]
       },
       {
-        "root": "古英语 græf（原始日耳曼 *grabaną 挖掘）",
+        "root": "古英语 græf（原始日耳曼 *grabaną 挖掘，与 groove / engrave 同源）",
         "slug": null,
         "senses": [
           {
@@ -436,7 +436,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 lǣdan（原始日耳曼“带路前行”）",
+        "root": "古英语 lǣdan（带路前行，同源 load 装载）",
         "slug": "mov-drive-lead",
         "senses": [
           {
@@ -540,7 +540,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 lēoht（PIE *lewk- 明亮、发光）",
+        "root": "古英语 lēoht（PIE *lewk- 光亮，与拉丁 luminous / lucid / illustrate 同源）",
         "slug": "lumin-light",
         "senses": [
           {
@@ -554,7 +554,7 @@
         ]
       },
       {
-        "root": "古英语 lēoht（PIE *h₁legʷʰ- 重量轻盈）",
+        "root": "古英语 lēoht（PIE *h₁legʷʰ- 轻盈，与拉丁 elevator / lever / relief 同源）",
         "slug": "lev-light-lift",
         "senses": [
           {
@@ -594,7 +594,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 gemæcca（源自 *makōną 契合、伴侣）",
+        "root": "古英语 gemæcca（*makōną 契合，与 make / mate 同源）",
         "slug": "mak-make",
         "senses": [
           {
@@ -1163,7 +1163,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 sagu（PIE *sek- 切割）",
+        "root": "古英语 sagu（PIE *sek- 切割，与拉丁 section / insect / segment 同源！）",
         "slug": "sec-cut",
         "senses": [
           {
@@ -1173,7 +1173,7 @@
         ]
       },
       {
-        "root": "古英语 sēon（see 的过去式）",
+        "root": "古英语 sēon（see 的过去式 ← PIE *sekʷ- 追随，与拉丁 sequence / second 同源！）",
         "slug": "see-follow",
         "senses": [
           {
@@ -1558,7 +1558,7 @@
     "multiOrigin": true,
     "origins": [
       {
-        "root": "古英语 geard（原始日耳曼 *gardaz 围栏院落）",
+        "root": "古英语 geard（*gardaz 围栏院落，与 garden / orchard / kindergarten 同源）",
         "slug": "ghardh-enclose",
         "senses": [
           {
