@@ -12,18 +12,18 @@ const ROOT_CATEGORIES = ['全部', '拉丁源头', '古诺尔斯与日耳曼', '
 const QUICK_SUGGESTIONS = [
   'file',
   'odd',
-  'salary',
-  'disaster',
-  'bankrupt',
-  'courage',
-  'wardrobe',
+  'effect',
+  'make sense',
+  'take action',
+  'by chance',
+  'rule of thumb',
+  'in fact',
   'companion',
   'cabbage',
   'cosmetic',
   'holiday',
   'skirt',
-  'guest',
-  'metaphor',
+  'solve',
 ];
 
 const state = {
@@ -44,6 +44,8 @@ const state = {
   category: '全部',
   listDomain: 'all',
   filterQuery: '',
+  phraseQuery: '',
+  phraseDomain: 'all',
   exploreInput: '',
   exploreError: '',
   highlightWord: null,
@@ -88,6 +90,9 @@ function parseRouteFromHash() {
   if (path === '/atlas' || path === '/starmap') {
     return { page: 'atlas', slug: null };
   }
+  if (path === '/phrases') {
+    return { page: 'phrases', slug: null };
+  }
   const parts = path.split('/').slice(1);
   if (parts[0] === 'roots' && parts.length === 2 && isValidSlug(parts[1])) {
     return { page: 'detail', slug: parts[1] };
@@ -123,6 +128,8 @@ function syncRoute() {
 function updateDocumentTitle() {
   if (state.route.page === 'atlas') {
     document.title = '词源关系星图 · Etyma';
+  } else if (state.route.page === 'phrases') {
+    document.title = '词源常用词组 · Etyma';
   } else if (state.route.page === 'detail') {
     const family = state.families.find((f) => f.slug === state.route.slug);
     document.title = family ? `${family.root} · ${family.title} · Etyma` : `${state.route.slug} · Etyma`;
@@ -154,6 +161,7 @@ function familyMatchesQuery(family, rawQuery) {
     family.story,
     domain ? `${domain.name} ${domain.en}` : '',
     ...family.words.flatMap((w) => [w.word, w.meaning, w.literal, w.branch, w.connection]),
+    ...(family.phrases || []).flatMap((p) => [p.phrase, p.meaning, p.origin]),
   ]
     .join(' ')
     .toLowerCase();
@@ -205,7 +213,24 @@ function findFamilyByWord(rawWord) {
     const exact = family.words.find((w) => normalizeWord(w.word) === normalized);
     if (exact) return { family, word: normalized };
   }
+  for (const family of state.families) {
+    const exactPhrase = (family.phrases || []).find(
+      (p) => normalizeWord(p.phrase) === normalized,
+    );
+    if (exactPhrase) return { family, word: null, phrase: exactPhrase.phrase };
+  }
   return null;
+}
+
+function getAllPhrases() {
+  const list = [];
+  for (const family of state.families) {
+    const domain = state.domainBySlug.get(family.slug);
+    for (const p of family.phrases || []) {
+      list.push({ ...p, family, domain });
+    }
+  }
+  return list;
 }
 
 function handleLookup(rawInput) {
@@ -278,6 +303,8 @@ function hydratePhonetics(rootEl) {
 function renderHeader() {
   const isCatalog = state.route.page === 'catalog' || state.route.page === 'detail';
   const isAtlas = state.route.page === 'atlas';
+  const isPhrases = state.route.page === 'phrases';
+  const phraseCount = getAllPhrases().length;
   return `
     <header class="etyma-header">
       <div class="etyma-header-inner">
@@ -295,9 +322,148 @@ function renderHeader() {
             ${ICONS.compass}
             <span>关系星图</span>
           </a>
+          <a href="#/phrases" class="${isPhrases ? 'active' : ''}">
+            ${ICONS.quote}
+            <span>常用词组${phraseCount ? ` (${phraseCount})` : ''}</span>
+          </a>
         </nav>
       </div>
     </header>
+  `;
+}
+
+function renderPhrasesPage() {
+  const all = getAllPhrases();
+  const q = String(state.phraseQuery || '').trim().toLowerCase();
+  const visible = all.filter((item) => {
+    const domainOk = state.phraseDomain === 'all' || item.domain?.id === state.phraseDomain;
+    if (!domainOk) return false;
+    if (!q) return true;
+    const hay = [
+      item.phrase,
+      item.meaning,
+      item.origin,
+      item.example,
+      item.exampleZh,
+      item.family.root,
+      item.family.title,
+      item.domain?.name || '',
+    ]
+      .join(' ')
+      .toLowerCase();
+    return hay.includes(q);
+  });
+
+  return `
+    <div class="word-roots phrases-page">
+      <div class="root-detail-nav">
+        <button type="button" class="text-button back-link" data-nav="/">
+          ${ICONS.arrowLeft} 返回词源图鉴
+        </button>
+        <span class="small muted">共收录 ${all.length} 条高频词源词组与习语 · 点击可直达所属词族</span>
+      </div>
+
+      <div class="page-heading">
+        <p class="eyebrow">EVERYDAY PHRASES & IDIOMS BY ROOT</p>
+        <h1>词源里的常用词组</h1>
+        <p>为什么「讲得通」叫 <strong>make sense</strong>、「顺其自然」叫 <strong>of course</strong>、「经验法则」叫 <strong>rule of thumb</strong>？看懂背后的词根画面，整串搭配一眼就记牢。</p>
+      </div>
+
+      <div class="roots-controls">
+        ${
+          state.atlas
+            ? `
+          <div class="roots-domain-tabs" role="tablist" aria-label="按认知星域筛选词组">
+            <button
+              type="button"
+              role="tab"
+              aria-selected="${state.phraseDomain === 'all' ? 'true' : 'false'}"
+              class="${state.phraseDomain === 'all' ? 'active' : ''}"
+              data-phrase-domain="all"
+            >全部星域（${all.length}）</button>
+            ${state.atlas.domains
+              .map(
+                (d) => `
+              <button
+                type="button"
+                role="tab"
+                aria-selected="${state.phraseDomain === d.id ? 'true' : 'false'}"
+                class="${state.phraseDomain === d.id ? 'active' : ''}"
+                data-phrase-domain="${escapeHtml(d.id)}"
+              ><i class="domain-chip-dot" style="background:${d.color}"></i>${escapeHtml(d.name)}</button>`,
+              )
+              .join('')}
+          </div>`
+            : ''
+        }
+        <label class="roots-filter-box">
+          ${ICONS.search}
+          <input
+            id="phrase-filter-input"
+            aria-label="筛选常用词组"
+            placeholder="搜索词组、中文意思或词根…"
+            value="${escapeHtml(state.phraseQuery)}"
+          />
+        </label>
+      </div>
+
+      ${renderPhraseCardsGrid(visible, true)}
+    </div>
+  `;
+}
+
+function renderPhraseCardsGrid(items, showFamilyBadge = false) {
+  if (!items.length) {
+    return `
+      <div class="roots-empty" id="phrases-list-area">
+        ${ICONS.bookMarked}
+        <h2>没有匹配的词组</h2>
+        <p>试试换个关键词，或清空筛选查看全部常用词组。</p>
+        <button type="button" class="button outline" data-action="clear-phrase-filter">查看全部词组</button>
+      </div>
+    `;
+  }
+  return `
+    <div class="phrases-grid" id="phrases-list-area">
+      ${items
+        .map(
+          (p) => `
+        <article class="phrase-card">
+          <div class="phrase-card-head">
+            <h3>${escapeHtml(p.phrase)}</h3>
+            ${renderAudioButton(p.phrase, '朗读词组')}
+          </div>
+          <p class="phrase-card-meaning">${escapeHtml(p.meaning)}</p>
+          <div class="phrase-card-origin">
+            <span>词源画面</span>
+            <strong>${escapeHtml(p.origin)}</strong>
+          </div>
+          <div class="root-word-example">
+            <div>
+              <p>${escapeHtml(p.example)}</p>
+              <small>${escapeHtml(p.exampleZh)}</small>
+            </div>
+            ${renderAudioButton(p.example, '朗读例句')}
+          </div>
+          ${
+            showFamilyBadge && p.family
+              ? `
+            <div class="phrase-card-footer">
+              ${
+                p.domain
+                  ? `<span class="phrase-domain-badge"><i style="background:${p.domain.color}"></i>${escapeHtml(p.domain.name)}</span>`
+                  : ''
+              }
+              <a class="text-button" href="#/roots/${escapeHtml(p.family.slug)}">
+                词根 ${escapeHtml(p.family.root.split('/')[0].trim())} ${ICONS.arrowRight}
+              </a>
+            </div>`
+              : ''
+          }
+        </article>`,
+        )
+        .join('')}
+    </div>
   `;
 }
 
@@ -467,7 +633,7 @@ function renderCatalog() {
           <div class="roots-coverage-meta">
             <div>
               <span>已连接词源家族</span>
-              <strong>${c.familyCount} 组 · ${state.atlas?.domains.length || 6} 星域</strong>
+              <strong>${c.familyCount} 组 · ${getAllPhrases().length} 常用词组</strong>
             </div>
             <div>
               <span>命中总词库</span>
@@ -592,7 +758,9 @@ function renderFamilyGrid(visibleFamilies) {
                 ${family.words.map((w) => `<span>${escapeHtml(w.word)}</span>`).join('')}
               </div>
               <div class="root-family-footer">
-                <span>共 ${family.words.length} 个同源词 · 含逐词插图</span>
+                <span>共 ${family.words.length} 词${
+                  family.phrases?.length ? ` · ${family.phrases.length} 常用词组` : ' · 含逐词插图'
+                }</span>
                 <a class="text-button" href="#/roots/${escapeHtml(family.slug)}">
                   探索图谱 ${ICONS.arrowRight}
                 </a>
@@ -890,6 +1058,19 @@ function renderDetail(slug) {
           </div>
         </section>
 
+        ${
+          family.phrases?.length
+            ? `
+          <section class="root-phrases-section" aria-label="本词族高频词组与习语">
+            <div class="section-heading">
+              <h2>${ICONS.quote} 本词族高频词组与习语</h2>
+              <span class="small muted">这些日常地道搭配同样由「${escapeHtml(family.coreMeaning)}」生长而来</span>
+            </div>
+            ${renderPhraseCardsGrid(family.phrases, false)}
+          </section>`
+            : ''
+        }
+
         ${renderRelatedBridges(family)}
       `
       }
@@ -1012,6 +1193,7 @@ function renderMain() {
     return `<div class="word-roots"><div class="error">${escapeHtml(state.loadError)}</div></div>`;
   }
   if (state.route.page === 'atlas') return renderAtlasPage();
+  if (state.route.page === 'phrases') return renderPhrasesPage();
   if (state.route.page === 'detail') return renderDetail(state.route.slug);
   if (state.route.page === 'not-found') return renderNotFound();
   return renderCatalog();
@@ -1086,6 +1268,22 @@ function bindEvents() {
     } else if (target.id === 'root-filter-input') {
       state.filterQuery = target.value;
       updateCatalogListOnly();
+    } else if (target.id === 'phrase-filter-input') {
+      state.phraseQuery = target.value;
+      const area = document.getElementById('phrases-list-area');
+      if (area) {
+        const q = state.phraseQuery.trim().toLowerCase();
+        const visible = getAllPhrases().filter((item) => {
+          const domainOk = state.phraseDomain === 'all' || item.domain?.id === state.phraseDomain;
+          if (!domainOk) return false;
+          if (!q) return true;
+          return [item.phrase, item.meaning, item.origin, item.example, item.exampleZh, item.family.root]
+            .join(' ')
+            .toLowerCase()
+            .includes(q);
+        });
+        area.outerHTML = renderPhraseCardsGrid(visible, true);
+      }
     }
   });
 
@@ -1260,6 +1458,13 @@ function bindEvents() {
       return;
     }
 
+    const phraseDomainBtn = event.target.closest('[data-phrase-domain]');
+    if (phraseDomainBtn) {
+      state.phraseDomain = phraseDomainBtn.getAttribute('data-phrase-domain') || 'all';
+      render();
+      return;
+    }
+
     const listDomainBtn = event.target.closest('[data-list-domain]');
     if (listDomainBtn) {
       state.listDomain = listDomainBtn.getAttribute('data-list-domain') || 'all';
@@ -1302,6 +1507,10 @@ function bindEvents() {
         state.category = '全部';
         state.listDomain = 'all';
         state.filterQuery = '';
+        render();
+      } else if (action === 'clear-phrase-filter') {
+        state.phraseDomain = 'all';
+        state.phraseQuery = '';
         render();
       } else if (action === 'toggle-quiz') {
         state.quizOpen = !state.quizOpen;

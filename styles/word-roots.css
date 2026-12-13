@@ -2436,3 +2436,120 @@
     padding: 12px;
   }
 }
+
+/* ==========================================================================
+   Common Phrases & Idioms by Root
+   ========================================================================== */
+
+.root-phrases-section {
+  margin-top: 36px;
+}
+
+.root-phrases-section .section-heading h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phrases-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.phrase-card {
+  background: #fffef9;
+  border: 1px solid #dce4d6;
+  border-radius: 20px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.phrase-card:hover {
+  border-color: #93b37a;
+  box-shadow: 0 10px 24px rgba(24, 61, 53, 0.06);
+}
+
+.phrase-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.phrase-card-head h3 {
+  margin: 0;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  color: #163a31;
+}
+
+.phrase-card-meaning {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #c06834;
+}
+
+.phrase-card-origin {
+  padding: 10px 13px;
+  border-radius: 12px;
+  background: #f1f6e3;
+  border: 1px solid #dbe7c1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.phrase-card-origin span {
+  font-size: 11px;
+  font-weight: 700;
+  color: #5b7548;
+  letter-spacing: 0.4px;
+}
+
+.phrase-card-origin strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1c3f34;
+  line-height: 1.55;
+}
+
+.phrase-card-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #edf0e5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.phrase-domain-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f2f6ea;
+  color: #325042;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.phrase-domain-badge i {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+@media (max-width: 760px) {
+  .phrases-grid {
+    grid-template-columns: 1fr;
+  }
+}

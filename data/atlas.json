@@ -13,7 +13,9 @@
         "pes-foot",
         "kard-heart",
         "bios-life",
-        "hal-whole"
+        "hal-whole",
+        "sentire-feel",
+        "capere-take"
       ]
     },
     {
@@ -30,7 +32,9 @@
         "ward-watch",
         "phone-sound",
         "lumin-light",
-        "astron-star"
+        "astron-star",
+        "signum-mark",
+        "servare-keep"
       ]
     },
     {
@@ -47,7 +51,9 @@
         "logos-word",
         "scribere-write",
         "graph-write",
-        "chronos-time"
+        "chronos-time",
+        "dicere-say",
+        "legere-gather"
       ]
     },
     {
@@ -65,7 +71,13 @@
         "mitt-send",
         "currere-run",
         "faran-travel",
-        "tenere-hold"
+        "tenere-hold",
+        "venire-come",
+        "cedere-go",
+        "movere-move",
+        "vertere-turn",
+        "cadere-fall",
+        "agere-act"
       ]
     },
     {
@@ -83,7 +95,13 @@
         "ster-spread",
         "stare-stand",
         "ponere-place",
-        "oddr-point"
+        "oddr-point",
+        "facere-make",
+        "formare-shape",
+        "press-push",
+        "claudere-close",
+        "solvere-loosen",
+        "parare-ready"
       ]
     },
     {
@@ -100,7 +118,9 @@
         "ghardh-enclose",
         "sal-salt",
         "panis-bread",
-        "hospes-guest"
+        "hospes-guest",
+        "finire-end",
+        "regere-rule"
       ]
     }
   ],
@@ -160,6 +180,24 @@
       "to": "skeran-cut",
       "headline": "刻写 → 衬衫与裙子",
       "teaser": "拉丁“刻划”与日耳曼“裁剪”同源 *(s)ker-"
+    },
+    {
+      "from": "legere-gather",
+      "to": "logos-word",
+      "headline": "拾穗 → 逻辑与智慧",
+      "teaser": "collect / intelligent 与 logic 同出 PIE *leǵ-"
+    },
+    {
+      "from": "solvere-loosen",
+      "to": "bind-tie",
+      "headline": "解结 ⟷ 绳结",
+      "teaser": "solve / loose 与 bind / bond 构成解系镜像"
+    },
+    {
+      "from": "vertere-turn",
+      "to": "kosmos-order",
+      "headline": "东西方的两种宇宙",
+      "teaser": "拉丁 universe（合一旋转）× 希腊 cosmos（秩序）"
     }
   ],
   "links": [
@@ -407,6 +445,174 @@
       "type": "parallel",
       "bridge": "庭院门扉 × 迎客驿站",
       "detail": "围起一方 courtyard（庭院）便有了内外之别，而推开院门决定欢迎还是戒备，便长出了 guest、hotel 与 hostile。"
+    },
+    {
+      "from": "manus-hand",
+      "to": "facere-make",
+      "type": "compound",
+      "bridge": "manufacture（手 + 制作）",
+      "detail": "manufacture（制造）把拉丁 manus（手）与 facere（做出）焊在一起，保留了工业革命前“亲手造物”的温热画面。"
+    },
+    {
+      "from": "signum-mark",
+      "to": "facere-make",
+      "type": "compound",
+      "bridge": "significant（标记 + 做出）",
+      "detail": "significant（意义重大的）字面就是“留下鲜明印记（signum + facere）”，让标志与创造两座词根合流。"
+    },
+    {
+      "from": "facere-make",
+      "to": "agere-act",
+      "type": "parallel",
+      "bridge": "造出成品（make）× 驱动行动（act）",
+      "detail": "英语里最核心的一对拉丁行动双核：facere 侧重“做出结果”（fact / effect），agere 侧重“推动去做”（act / agenda）。"
+    },
+    {
+      "from": "facere-make",
+      "to": "formare-shape",
+      "type": "parallel",
+      "bridge": "造物成形 × 揉塑模具",
+      "detail": "facere 把想法落成事实与器物（perfect / factory），formare 赋予事物清晰轮廓与形态（inform / transform）。"
+    },
+    {
+      "from": "capere-take",
+      "to": "tenere-hold",
+      "type": "parallel",
+      "bridge": "伸手抓取（take）→ 掌心握牢（hold）",
+      "detail": "连续动作双生：先用 capere 接住装入脑海（accept / concept），再用 tenere 稳稳握住不放（contain / retain）。"
+    },
+    {
+      "from": "capere-take",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "接收进来（receive）⟷ 发送出去（transmit）",
+      "detail": "现代通讯的双向闭环：一边是 mittere 向外派送信号（transmit / message），一边是 capere 稳稳接收入手（receive）。"
+    },
+    {
+      "from": "venire-come",
+      "to": "cedere-go",
+      "type": "parallel",
+      "bridge": "迎面走来（come）⟷ 迈步前行（go）",
+      "detail": "一进一出的空间节律：venire 带来奇遇、发明与事件（adventure / invent），cedere 推动进程走向成功（proceed / succeed）。"
+    },
+    {
+      "from": "movere-move",
+      "to": "currere-run",
+      "type": "parallel",
+      "bridge": "拨动位移 × 奔涌流淌",
+      "detail": "movere 描绘位移、电影与内心涟漪（motion / emotion），currere 描绘水流、电流与货币奔跑（current / currency）。"
+    },
+    {
+      "from": "movere-move",
+      "to": "stare-stand",
+      "type": "parallel",
+      "bridge": "流动变化（move）⟷ 稳固站立（stand）",
+      "detail": "动与静的永恒张力：一边是流动画卷与片刻波动（movie / moment），一边是稳固状态与雕像基石（stable / state）。"
+    },
+    {
+      "from": "vertere-turn",
+      "to": "kyklos-circle",
+      "type": "parallel",
+      "bridge": "翻转转向 × 圆满循环",
+      "detail": "vertere 让星辰合一旋转（universe）并开启往来交谈（conversation），kyklos 则画出生生不息的循环与车轮（cycle / recycle）。"
+    },
+    {
+      "from": "vertere-turn",
+      "to": "kosmos-order",
+      "type": "parallel",
+      "bridge": "拉丁宇宙（universe）× 希腊宇宙（cosmos）",
+      "detail": "古罗马人用“合一旋转”（uni-verse）命名宇宙，古希腊人用“和谐秩序”（kosmos）命名宇宙——两种文明对星空最美的想象！"
+    },
+    {
+      "from": "dicere-say",
+      "to": "logos-word",
+      "type": "parallel",
+      "bridge": "拉丁宣告（dict-）× 希腊言理（logos）",
+      "detail": "英语表达“言说”的拉丁与希腊双支：dicere 长出词典、预言与裁决（dictionary / verdict），logos 长出逻辑与对话（logic / dialogue）。"
+    },
+    {
+      "from": "legere-gather",
+      "to": "logos-word",
+      "type": "pie",
+      "bridge": "PIE *leǵ-（拾取 → 阅读 / 言说）",
+      "detail": "拉丁 legere（collect 收集、lecture 讲座、intelligent 智慧）与古希腊 logos（logic 逻辑、dialogue 对话）竟然同出同一古老印欧词根 *leǵ-！"
+    },
+    {
+      "from": "sentire-feel",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "拉丁五官知觉 × 希腊心灵感同身受",
+      "detail": "sentire 偏重五官灵敏察觉与常识判断（sense / scent），pathos 偏重跨越心墙的情感共鸣（sympathy / empathy）。"
+    },
+    {
+      "from": "press-push",
+      "to": "scribere-write",
+      "type": "parallel",
+      "bridge": "滚筒按印 × 尖笔刻写",
+      "detail": "从手写抄本（script）到印刷机把油墨压上纸面（press / impress），共同写就了人类文字传播史。"
+    },
+    {
+      "from": "servare-keep",
+      "to": "ward-watch",
+      "type": "parallel",
+      "bridge": "拉丁守护留存 × 日耳曼哨塔守望",
+      "detail": "拉丁语 observe / preserve（守望、保存）与日耳曼语 ward / guard / aware（看护、警觉）描绘着同一种悉心照看。"
+    },
+    {
+      "from": "signum-mark",
+      "to": "graph-write",
+      "type": "parallel",
+      "bridge": "标记蓝图（design）× 描绘世界（graph）",
+      "detail": "signum 赋予事物清晰意图与信号（design / signal），graph 用线条与光影把世界留存成画（photograph / geography）。"
+    },
+    {
+      "from": "finire-end",
+      "to": "metron-measure",
+      "type": "parallel",
+      "bridge": "划定边界（define）× 丈量尺度（meter）",
+      "detail": "科学思考的两把钥匙：先用 finire 划清概念边界（define / infinite），再用 metron 精准丈量比例与对称（diameter / symmetry）。"
+    },
+    {
+      "from": "parare-ready",
+      "to": "ponere-place",
+      "type": "parallel",
+      "bridge": "整装备齐（prepare）× 落子摆放（position）",
+      "detail": "成事前的两步排布：parare 提前把工具物资修整备妥（prepare / repair），ponere 把每个元素安放到恰当位置（compose / propose）。"
+    },
+    {
+      "from": "cadere-fall",
+      "to": "oddr-point",
+      "type": "parallel",
+      "bridge": "骰子落下（chance）× 胜算差值（odds）",
+      "detail": "英语谈论“运气与概率”的两座源头：拉丁 cadere 看骰子如何落下（chance / accident），古诺尔斯 oddr 算多出的那一分胜算（odds）。"
+    },
+    {
+      "from": "claudere-close",
+      "to": "ghardh-enclose",
+      "type": "parallel",
+      "bridge": "轻掩木门（close）× 篱笆围院（garden）",
+      "detail": "一扇门关合出屋里屋外（include / exclude），一圈篱笆围出庭院与童年花园（courtyard / kindergarten）。"
+    },
+    {
+      "from": "solvere-loosen",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "解开死结（solve / loose）⟷ 牢牢系紧（bind / bond）",
+      "detail": "最鲜明的一对动作镜像：bind 用绳结把书页与情谊系牢，solvere 则像解开绳扣一样化解难题、消融释放！"
+    },
+    {
+      "from": "regere-rule",
+      "to": "ducere-lead",
+      "type": "parallel",
+      "bridge": "直尺扶正（direct / rule）× 顺渠引路（conduct / educate）",
+      "detail": "同样关乎引导方向：regere 强调像直尺般笔直公正（correct / right / regular），ducere 强调像渠水与指挥棒般顺势牵引。"
+    },
+    {
+      "from": "regere-rule",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "扶正王者（royal / rule）× 领头首脑（chief / capital）",
+      "detail": "古代治理的两大隐喻：caput 源自“人体的头”（首都、船长、首领），regere 源自“拉直引领”（国王、规则、疆域）。"
     }
   ],
   "wordRelationTypes": {
@@ -430,51 +636,495 @@
     }
   },
   "wordLinks": [
-    { "from": "chief", "to": "chef", "type": "doublet", "label": "法语 chef 不同年代两度借入", "detail": "早年借入拼作 chief（首领、主管），19 世纪再度借入成为 chef（主厨）——两者字面都是“头”！" },
-    { "from": "shirt", "to": "skirt", "type": "doublet", "label": "古英语 sh- × 维京语 sk- 双生", "detail": "原本都是“剪裁而成的短衣”，后来默契分工：本土读音 shirt 留给上身，维京读音 skirt 留给下身。" },
-    { "from": "ward", "to": "guard", "type": "doublet", "label": "日耳曼 w- × 古法语 gu- 双生", "detail": "同源词 *wardōną 在英语保留 ward（看护/病房），经法语舌音变形成 guard（守卫）回流英语。" },
-    { "from": "sauce", "to": "salsa", "type": "doublet", "label": "拉丁 salsa 的法语与西语姐妹", "detail": "原本都是“撒盐调味的汁水”：法语把 al 柔化成 sauce，西班牙语保留原形 salsa 并舞动成萨尔萨舞。" },
-    { "from": "hotel", "to": "hospital", "type": "doublet", "label": "同出拉丁 hospitale（迎客屋舍）", "detail": "中世纪接待朝圣旅人与病客的慈善客舍 hospitale，一边磨平 s 成了 hotel（酒店），一边专司救治成了 hospital（医院）。" },
-    { "from": "hospital", "to": "hostel", "type": "doublet", "label": "保留古拼写 s 的旅人驿站", "detail": "hostel 比 hotel 更早进入英语，至今保留了字母 s，与 hospital 构成三胞胎。" },
-    { "from": "garden", "to": "yard", "type": "doublet", "label": "古英语本土 × 古北法语回流", "detail": "同源自日耳曼 *gardaz（围栏院落）：古英语本土变成 yard，绕道法语沾满花香回来变成 garden。" },
-    { "from": "garden", "to": "kindergarten", "type": "doublet", "label": "英语 garden × 德语 Garten", "detail": "德语“孩子们的花园”原样借入英语，和 garden、yard 奏响同一词根的三重变奏。" },
-    { "from": "bind", "to": "bond", "type": "doublet", "label": "古英语 bind × 维京语 bond", "detail": "同源词根在英语作动词 bind（捆绑装订），经古诺尔斯语变元音成为名词 bond（深厚纽带、化学键）。" },
-    { "from": "manuscript", "to": "script", "type": "shared-affix", "label": "手（manus）+ 写（script）", "detail": "manuscript 把 manus-hand 与 scribere-write 两大词族焊接在一起，字面即“亲手写就的底本”。" },
-    { "from": "maintain", "to": "contain", "type": "shared-affix", "label": "同源 -tain（握住）× 手托护持", "detail": "maintain（manu + tenere，用手护持）与 contain（con + tenere，收拢容纳）共享法语化词干 -tain。" },
-    { "from": "biography", "to": "biology", "type": "shared-affix", "label": "共享希腊词根 bio-（生命）", "detail": "biography 用文字“书写生命”（graph），biology 用理性“研究生命”（logos）。" },
-    { "from": "geography", "to": "geometry", "type": "shared-affix", "label": "共享希腊词根 geo-（大地）", "detail": "面对同一片大地，geography 是“描绘山河”，geometry 是“丈量田界”。" },
-    { "from": "telephone", "to": "telescope", "type": "shared-affix", "label": "共享希腊前缀 tele-（遥远）", "detail": "telephone 把声音（phone）送往远方，telescope 把目光（scope）投向星海。" },
-    { "from": "microphone", "to": "microscope", "type": "shared-affix", "label": "共享希腊前缀 micro-（微小）", "detail": "一个放大肉耳难辨的微弱声波，一个放大肉眼难见的微观细胞。" },
-    { "from": "microbe", "to": "microcosm", "type": "shared-affix", "label": "微观生命 × 微观宇宙", "detail": "同一枚 micro- 镜头下，既住着微小生命 microbe，也盛着一方生态缩影 microcosm。" },
-    { "from": "chronology", "to": "biology", "type": "shared-affix", "label": "共享 -logy（源自 logos 学科）", "detail": "希腊词根 logos 化作学科后缀 -logy，把时间（chronos）和生命（bios）都变成严谨学问。" },
-    { "from": "chronology", "to": "pathology", "type": "shared-affix", "label": "共享 -logy（研究条理）", "detail": "一个梳理历史事件的时间顺序，一个追查人体病痛的演化机理。" },
-    { "from": "pedestal", "to": "statue", "type": "shared-affix", "label": "脚座（ped-）托起立像（stat-）", "detail": "pedestal（piè di stallo）同时借用“脚”与“站台”，天生用来托举广场上的 statue（雕像）。" },
-    { "from": "transport", "to": "transfer", "type": "shared-affix", "label": "trans- 跨越 + 搬运双核", "detail": "分别用拉丁 portare 和 ferre 拼出“跨城运输”与“换乘转移”，堪称最常见近义对子。" },
-    { "from": "symphony", "to": "sympathy", "type": "shared-affix", "label": "共享希腊前缀 sym-（共同）", "detail": "symphony 是众多乐器“共同发声”，sympathy 是两颗心灵“共同感受”。" },
-    { "from": "synchronize", "to": "symmetry", "type": "shared-affix", "label": "同源前缀 syn-/sym-（对齐一致）", "detail": "synchronize 让时间步调一致，symmetry 让左右空间尺度一致。" },
-    { "from": "guest", "to": "hostile", "type": "semantic-shift", "label": "同一陌生人：贵客 ⟷ 敌意", "detail": "均源自 PIE *gʰóstis（外乡人）：开门奉茶便是 guest，心怀戒备对峙便化作 hostile。" },
-    { "from": "guest", "to": "host", "type": "semantic-shift", "label": "古代宾主互惠的一体两面", "detail": "在远古待客契约里，今天招待远客的 host 明天出门也成为 guest，主客本出同根。" },
-    { "from": "cosmos", "to": "cosmetic", "type": "semantic-shift", "label": "浩瀚宇宙 ⟷ 精致彩妆", "detail": "古希腊人认为星辰按律运转与梳妆打扮都是在创造“秩序与美”（kosmos），由此生出最惊艳的跨界同源！" },
-    { "from": "salary", "to": "company", "type": "semantic-shift", "label": "买盐津贴 × 同吃面包", "detail": "发薪水的“公司”（company = 同分面包）与领到的“薪水”（salary = 买盐钱）都长在古罗马餐桌上。" },
-    { "from": "salary", "to": "salad", "type": "semantic-shift", "label": "一撮盐的两种人生", "detail": "撒在青菜上成了清脆的 salad，发给士兵当补贴成了每月的 salary。" },
-    { "from": "whole", "to": "holiday", "type": "semantic-shift", "label": "完好无缺 → 神圣 → 假日", "detail": "从“完整无损”（whole）升华为“圣洁不可侵”（holy），中世纪停工庆祝的圣日最终成了人人热爱的 holiday。" },
-    { "from": "record", "to": "remember", "type": "semantic-shift", "label": "重回心底 × 重回脑海", "detail": "record 字面是“再放回心里”（re- + cor），remember 是“再唤回记忆”（re- + memor），两颗词根隔空呼应。" },
-    { "from": "courage", "to": "credit", "type": "semantic-shift", "label": "拿出真心 → 勇气与信用", "detail": "courage 是把力量聚于心口，credit 是把心（*ḱred）托付给他人——勇气与信任同出一颗心！" },
-    { "from": "farewell", "to": "welfare", "type": "semantic-shift", "label": "词序一翻转：告别 ⟷ 福祉", "detail": "fare + well 是祝你“此去走好”，well + fare 是祝众人“生活安好”，两个词根颠倒出两种温情。" },
-    { "from": "astronaut", "to": "disaster", "type": "semantic-shift", "label": "星际水手 ⟷ 失位厄星", "detail": "同样仰望 astron（星辰），现代人扬帆探索星海（astronaut），文艺复兴人则叹息灾祸源于“星象偏离”（disaster）。" },
-    { "from": "illuminate", "to": "illustrate", "type": "semantic-shift", "label": "照亮夜路 → 用画点亮文字", "detail": "为什么配插图叫 illustrate？因为好插图就像一束光（*lewk-），瞬间把抽象文字照亮！" },
-    { "from": "sympathy", "to": "empathy", "type": "semantic-shift", "label": "并肩同情 → 走进内心共情", "detail": "前缀从 sym-（一起）换成 em-（进入内部），一字之差让情感从“旁边安慰”深入到“设身处地”。" },
-    { "from": "empathy", "to": "apathy", "type": "semantic-shift", "label": "深度共情 ⟷ 情感缺席", "detail": "同样以 pathos（感受）为根，em- 是全心体会，否定前缀 a- 则让内心归于冷漠无波。" },
-    { "from": "capital", "to": "cabbage", "type": "semantic-shift", "label": "国家首都 × 圆脑袋卷心菜", "detail": "拉丁语 caput（头）既成就庄严的首都与资本（capital），又把菜篮里圆滚滚的蔬菜昵称为“小脑袋”（cabbage）！" },
-    { "from": "video", "to": "provide", "type": "semantic-shift", "label": "眼前看见 → 提前预见而供给", "detail": "video 是“我看见”，pro-vide 是“提前向前看见需要并早早备妥”，看见因此变成了给予。" },
-    { "from": "respect", "to": "prospect", "type": "semantic-shift", "label": "回头郑重看 ⟷ 向前望未来", "detail": "re-spect 回头再看一眼生出敬重，pro-spect 登高望向远方生出前景。" },
-    { "from": "produce", "to": "reduce", "type": "semantic-shift", "label": "向前引出 ⟷ 向回拉小", "detail": "同源 ducere（引导）加上一对方向相反的前缀 pro-/re-，立刻化作“生产产出”与“削减缩水”。" },
-    { "from": "erupt", "to": "bankrupt", "type": "semantic-shift", "label": "火山冲破 ⟷ 砸断钱庄长凳", "detail": "拉丁 rupt（断裂）既描绘岩浆破壳喷涌（erupt），也藏着中世纪意大利钱庄倒闭砸断木凳（banca rotta）的奇闻。" },
-    { "from": "file", "to": "profile", "type": "semantic-shift", "label": "细线穿纸 → 单线勾勒侧颜", "detail": "同一根拉丁细线 filum：穿过文书成了档案（file），沿脸颊边缘画过就成了侧影与个人简介（profile）。" },
-    { "from": "odd", "to": "odds", "type": "semantic-shift", "label": "落单第三角 → 胜算与概率", "detail": "两两配对多出的那个尖角叫 odd（奇数/古怪），双方实力多出的那点优势差距就成了 odds（胜算）。" },
-    { "from": "current", "to": "currency", "type": "semantic-shift", "label": "奔流之水 → 流通之币", "detail": "在拉丁语里，钱币之所以叫 currency，正是因为它必须像溪流（current）一样在市集间不停奔跑。" },
-    { "from": "cycle", "to": "encyclopedia", "type": "semantic-shift", "label": "一只车轮 → 无缺口的知识圆环", "detail": "同一个圆环 kyklos，装上两只成了单车（bicycle），囊括全部人类通识学问就成了百科全书（encyclopedia）。" },
-    { "from": "street", "to": "stratum", "type": "semantic-shift", "label": "罗马石板路 × 百万年岩层", "detail": "同源于“水平铺展”（*ster-）：士兵铺平的石板大道成了日常 street，自然沉积的岩石层成了地质学 stratum。" },
-    { "from": "position", "to": "postpone", "type": "semantic-shift", "label": "落子定格 ⟷ 往后挪放", "detail": "ponere（放置）定格此刻所在叫 position，轻轻揭起往后移一格就成了 postpone（推迟）。" }
+    {
+      "from": "chief",
+      "to": "chef",
+      "type": "doublet",
+      "label": "法语 chef 不同年代两度借入",
+      "detail": "早年借入拼作 chief（首领、主管），19 世纪再度借入成为 chef（主厨）——两者字面都是“头”！"
+    },
+    {
+      "from": "shirt",
+      "to": "skirt",
+      "type": "doublet",
+      "label": "古英语 sh- × 维京语 sk- 双生",
+      "detail": "原本都是“剪裁而成的短衣”，后来默契分工：本土读音 shirt 留给上身，维京读音 skirt 留给下身。"
+    },
+    {
+      "from": "ward",
+      "to": "guard",
+      "type": "doublet",
+      "label": "日耳曼 w- × 古法语 gu- 双生",
+      "detail": "同源词 *wardōną 在英语保留 ward（看护/病房），经法语舌音变形成 guard（守卫）回流英语。"
+    },
+    {
+      "from": "sauce",
+      "to": "salsa",
+      "type": "doublet",
+      "label": "拉丁 salsa 的法语与西语姐妹",
+      "detail": "原本都是“撒盐调味的汁水”：法语把 al 柔化成 sauce，西班牙语保留原形 salsa 并舞动成萨尔萨舞。"
+    },
+    {
+      "from": "hotel",
+      "to": "hospital",
+      "type": "doublet",
+      "label": "同出拉丁 hospitale（迎客屋舍）",
+      "detail": "中世纪接待朝圣旅人与病客的慈善客舍 hospitale，一边磨平 s 成了 hotel（酒店），一边专司救治成了 hospital（医院）。"
+    },
+    {
+      "from": "hospital",
+      "to": "hostel",
+      "type": "doublet",
+      "label": "保留古拼写 s 的旅人驿站",
+      "detail": "hostel 比 hotel 更早进入英语，至今保留了字母 s，与 hospital 构成三胞胎。"
+    },
+    {
+      "from": "garden",
+      "to": "yard",
+      "type": "doublet",
+      "label": "古英语本土 × 古北法语回流",
+      "detail": "同源自日耳曼 *gardaz（围栏院落）：古英语本土变成 yard，绕道法语沾满花香回来变成 garden。"
+    },
+    {
+      "from": "garden",
+      "to": "kindergarten",
+      "type": "doublet",
+      "label": "英语 garden × 德语 Garten",
+      "detail": "德语“孩子们的花园”原样借入英语，和 garden、yard 奏响同一词根的三重变奏。"
+    },
+    {
+      "from": "bind",
+      "to": "bond",
+      "type": "doublet",
+      "label": "古英语 bind × 维京语 bond",
+      "detail": "同源词根在英语作动词 bind（捆绑装订），经古诺尔斯语变元音成为名词 bond（深厚纽带、化学键）。"
+    },
+    {
+      "from": "manuscript",
+      "to": "script",
+      "type": "shared-affix",
+      "label": "手（manus）+ 写（script）",
+      "detail": "manuscript 把 manus-hand 与 scribere-write 两大词族焊接在一起，字面即“亲手写就的底本”。"
+    },
+    {
+      "from": "maintain",
+      "to": "contain",
+      "type": "shared-affix",
+      "label": "同源 -tain（握住）× 手托护持",
+      "detail": "maintain（manu + tenere，用手护持）与 contain（con + tenere，收拢容纳）共享法语化词干 -tain。"
+    },
+    {
+      "from": "biography",
+      "to": "biology",
+      "type": "shared-affix",
+      "label": "共享希腊词根 bio-（生命）",
+      "detail": "biography 用文字“书写生命”（graph），biology 用理性“研究生命”（logos）。"
+    },
+    {
+      "from": "geography",
+      "to": "geometry",
+      "type": "shared-affix",
+      "label": "共享希腊词根 geo-（大地）",
+      "detail": "面对同一片大地，geography 是“描绘山河”，geometry 是“丈量田界”。"
+    },
+    {
+      "from": "telephone",
+      "to": "telescope",
+      "type": "shared-affix",
+      "label": "共享希腊前缀 tele-（遥远）",
+      "detail": "telephone 把声音（phone）送往远方，telescope 把目光（scope）投向星海。"
+    },
+    {
+      "from": "microphone",
+      "to": "microscope",
+      "type": "shared-affix",
+      "label": "共享希腊前缀 micro-（微小）",
+      "detail": "一个放大肉耳难辨的微弱声波，一个放大肉眼难见的微观细胞。"
+    },
+    {
+      "from": "microbe",
+      "to": "microcosm",
+      "type": "shared-affix",
+      "label": "微观生命 × 微观宇宙",
+      "detail": "同一枚 micro- 镜头下，既住着微小生命 microbe，也盛着一方生态缩影 microcosm。"
+    },
+    {
+      "from": "chronology",
+      "to": "biology",
+      "type": "shared-affix",
+      "label": "共享 -logy（源自 logos 学科）",
+      "detail": "希腊词根 logos 化作学科后缀 -logy，把时间（chronos）和生命（bios）都变成严谨学问。"
+    },
+    {
+      "from": "chronology",
+      "to": "pathology",
+      "type": "shared-affix",
+      "label": "共享 -logy（研究条理）",
+      "detail": "一个梳理历史事件的时间顺序，一个追查人体病痛的演化机理。"
+    },
+    {
+      "from": "pedestal",
+      "to": "statue",
+      "type": "shared-affix",
+      "label": "脚座（ped-）托起立像（stat-）",
+      "detail": "pedestal（piè di stallo）同时借用“脚”与“站台”，天生用来托举广场上的 statue（雕像）。"
+    },
+    {
+      "from": "transport",
+      "to": "transfer",
+      "type": "shared-affix",
+      "label": "trans- 跨越 + 搬运双核",
+      "detail": "分别用拉丁 portare 和 ferre 拼出“跨城运输”与“换乘转移”，堪称最常见近义对子。"
+    },
+    {
+      "from": "symphony",
+      "to": "sympathy",
+      "type": "shared-affix",
+      "label": "共享希腊前缀 sym-（共同）",
+      "detail": "symphony 是众多乐器“共同发声”，sympathy 是两颗心灵“共同感受”。"
+    },
+    {
+      "from": "synchronize",
+      "to": "symmetry",
+      "type": "shared-affix",
+      "label": "同源前缀 syn-/sym-（对齐一致）",
+      "detail": "synchronize 让时间步调一致，symmetry 让左右空间尺度一致。"
+    },
+    {
+      "from": "guest",
+      "to": "hostile",
+      "type": "semantic-shift",
+      "label": "同一陌生人：贵客 ⟷ 敌意",
+      "detail": "均源自 PIE *gʰóstis（外乡人）：开门奉茶便是 guest，心怀戒备对峙便化作 hostile。"
+    },
+    {
+      "from": "guest",
+      "to": "host",
+      "type": "semantic-shift",
+      "label": "古代宾主互惠的一体两面",
+      "detail": "在远古待客契约里，今天招待远客的 host 明天出门也成为 guest，主客本出同根。"
+    },
+    {
+      "from": "cosmos",
+      "to": "cosmetic",
+      "type": "semantic-shift",
+      "label": "浩瀚宇宙 ⟷ 精致彩妆",
+      "detail": "古希腊人认为星辰按律运转与梳妆打扮都是在创造“秩序与美”（kosmos），由此生出最惊艳的跨界同源！"
+    },
+    {
+      "from": "salary",
+      "to": "company",
+      "type": "semantic-shift",
+      "label": "买盐津贴 × 同吃面包",
+      "detail": "发薪水的“公司”（company = 同分面包）与领到的“薪水”（salary = 买盐钱）都长在古罗马餐桌上。"
+    },
+    {
+      "from": "salary",
+      "to": "salad",
+      "type": "semantic-shift",
+      "label": "一撮盐的两种人生",
+      "detail": "撒在青菜上成了清脆的 salad，发给士兵当补贴成了每月的 salary。"
+    },
+    {
+      "from": "whole",
+      "to": "holiday",
+      "type": "semantic-shift",
+      "label": "完好无缺 → 神圣 → 假日",
+      "detail": "从“完整无损”（whole）升华为“圣洁不可侵”（holy），中世纪停工庆祝的圣日最终成了人人热爱的 holiday。"
+    },
+    {
+      "from": "record",
+      "to": "remember",
+      "type": "semantic-shift",
+      "label": "重回心底 × 重回脑海",
+      "detail": "record 字面是“再放回心里”（re- + cor），remember 是“再唤回记忆”（re- + memor），两颗词根隔空呼应。"
+    },
+    {
+      "from": "courage",
+      "to": "credit",
+      "type": "semantic-shift",
+      "label": "拿出真心 → 勇气与信用",
+      "detail": "courage 是把力量聚于心口，credit 是把心（*ḱred）托付给他人——勇气与信任同出一颗心！"
+    },
+    {
+      "from": "farewell",
+      "to": "welfare",
+      "type": "semantic-shift",
+      "label": "词序一翻转：告别 ⟷ 福祉",
+      "detail": "fare + well 是祝你“此去走好”，well + fare 是祝众人“生活安好”，两个词根颠倒出两种温情。"
+    },
+    {
+      "from": "astronaut",
+      "to": "disaster",
+      "type": "semantic-shift",
+      "label": "星际水手 ⟷ 失位厄星",
+      "detail": "同样仰望 astron（星辰），现代人扬帆探索星海（astronaut），文艺复兴人则叹息灾祸源于“星象偏离”（disaster）。"
+    },
+    {
+      "from": "illuminate",
+      "to": "illustrate",
+      "type": "semantic-shift",
+      "label": "照亮夜路 → 用画点亮文字",
+      "detail": "为什么配插图叫 illustrate？因为好插图就像一束光（*lewk-），瞬间把抽象文字照亮！"
+    },
+    {
+      "from": "sympathy",
+      "to": "empathy",
+      "type": "semantic-shift",
+      "label": "并肩同情 → 走进内心共情",
+      "detail": "前缀从 sym-（一起）换成 em-（进入内部），一字之差让情感从“旁边安慰”深入到“设身处地”。"
+    },
+    {
+      "from": "empathy",
+      "to": "apathy",
+      "type": "semantic-shift",
+      "label": "深度共情 ⟷ 情感缺席",
+      "detail": "同样以 pathos（感受）为根，em- 是全心体会，否定前缀 a- 则让内心归于冷漠无波。"
+    },
+    {
+      "from": "capital",
+      "to": "cabbage",
+      "type": "semantic-shift",
+      "label": "国家首都 × 圆脑袋卷心菜",
+      "detail": "拉丁语 caput（头）既成就庄严的首都与资本（capital），又把菜篮里圆滚滚的蔬菜昵称为“小脑袋”（cabbage）！"
+    },
+    {
+      "from": "video",
+      "to": "provide",
+      "type": "semantic-shift",
+      "label": "眼前看见 → 提前预见而供给",
+      "detail": "video 是“我看见”，pro-vide 是“提前向前看见需要并早早备妥”，看见因此变成了给予。"
+    },
+    {
+      "from": "respect",
+      "to": "prospect",
+      "type": "semantic-shift",
+      "label": "回头郑重看 ⟷ 向前望未来",
+      "detail": "re-spect 回头再看一眼生出敬重，pro-spect 登高望向远方生出前景。"
+    },
+    {
+      "from": "produce",
+      "to": "reduce",
+      "type": "semantic-shift",
+      "label": "向前引出 ⟷ 向回拉小",
+      "detail": "同源 ducere（引导）加上一对方向相反的前缀 pro-/re-，立刻化作“生产产出”与“削减缩水”。"
+    },
+    {
+      "from": "erupt",
+      "to": "bankrupt",
+      "type": "semantic-shift",
+      "label": "火山冲破 ⟷ 砸断钱庄长凳",
+      "detail": "拉丁 rupt（断裂）既描绘岩浆破壳喷涌（erupt），也藏着中世纪意大利钱庄倒闭砸断木凳（banca rotta）的奇闻。"
+    },
+    {
+      "from": "file",
+      "to": "profile",
+      "type": "semantic-shift",
+      "label": "细线穿纸 → 单线勾勒侧颜",
+      "detail": "同一根拉丁细线 filum：穿过文书成了档案（file），沿脸颊边缘画过就成了侧影与个人简介（profile）。"
+    },
+    {
+      "from": "odd",
+      "to": "odds",
+      "type": "semantic-shift",
+      "label": "落单第三角 → 胜算与概率",
+      "detail": "两两配对多出的那个尖角叫 odd（奇数/古怪），双方实力多出的那点优势差距就成了 odds（胜算）。"
+    },
+    {
+      "from": "current",
+      "to": "currency",
+      "type": "semantic-shift",
+      "label": "奔流之水 → 流通之币",
+      "detail": "在拉丁语里，钱币之所以叫 currency，正是因为它必须像溪流（current）一样在市集间不停奔跑。"
+    },
+    {
+      "from": "cycle",
+      "to": "encyclopedia",
+      "type": "semantic-shift",
+      "label": "一只车轮 → 无缺口的知识圆环",
+      "detail": "同一个圆环 kyklos，装上两只成了单车（bicycle），囊括全部人类通识学问就成了百科全书（encyclopedia）。"
+    },
+    {
+      "from": "street",
+      "to": "stratum",
+      "type": "semantic-shift",
+      "label": "罗马石板路 × 百万年岩层",
+      "detail": "同源于“水平铺展”（*ster-）：士兵铺平的石板大道成了日常 street，自然沉积的岩石层成了地质学 stratum。"
+    },
+    {
+      "from": "position",
+      "to": "postpone",
+      "type": "semantic-shift",
+      "label": "落子定格 ⟷ 往后挪放",
+      "detail": "ponere（放置）定格此刻所在叫 position，轻轻揭起往后移一格就成了 postpone（推迟）。"
+    },
+    {
+      "from": "collect",
+      "to": "logic",
+      "type": "shared-affix",
+      "label": "PIE *leǵ-（拾穗挑选 → 理性逻辑）",
+      "detail": "拉丁 collect（收到一起）与希腊 logic（条理逻辑）竟是同一远古印欧词根 *leǵ- 的东西两支！"
+    },
+    {
+      "from": "manufacture",
+      "to": "factory",
+      "type": "shared-affix",
+      "label": "共享词根 facere（制造）",
+      "detail": "manufacture 字面是“手工制作”，factory 是“制造的工坊”，把 manus 与 facere 紧紧连在一起。"
+    },
+    {
+      "from": "effect",
+      "to": "affect",
+      "type": "semantic-shift",
+      "label": "最易混一对：ex-做出结果 × ad-朝向影响",
+      "detail": "同出 facere（做）：affect（ad- + fect）是施加作用的动词“影响”，effect（ex- + fect）是向外做出来的名词“效果”。"
+    },
+    {
+      "from": "accept",
+      "to": "except",
+      "type": "semantic-shift",
+      "label": "一字之差：收进怀里 ⟷ 挑出外面",
+      "detail": "同出 capere（抓取）：ad-cept 伸手“接过来”（accept），ex-cept 单独“拿出去”（except）。"
+    },
+    {
+      "from": "universe",
+      "to": "cosmos",
+      "type": "semantic-shift",
+      "label": "拉丁“合一旋转” × 希腊“和谐秩序”",
+      "detail": "同样仰望星空，拉丁词根造出 universe，希腊词根造出 cosmos，展现两种古典宇宙观。"
+    },
+    {
+      "from": "rule",
+      "to": "right",
+      "type": "doublet",
+      "label": "拉丁直尺（regula）× 古英语笔直（riht）",
+      "detail": "两者同源 PIE *h₃reǵ-（拉直）：笔直的木尺成了 rule，笔直无偏成了 right（正确与权利）！"
+    },
+    {
+      "from": "correct",
+      "to": "right",
+      "type": "doublet",
+      "label": "扶正拉直（rect-）× 古英语 right",
+      "detail": "拉丁语 rect-（扶直）与古英语 riht 隔海呼应，所以“把歪的扶正”就是 correct，“原本就笔直”就是 right。"
+    },
+    {
+      "from": "solve",
+      "to": "loose",
+      "type": "doublet",
+      "label": "拉丁解结（solvere）× 维京松开（lauss）",
+      "detail": "两者竟共享原始印欧词根 *lewh₁-（解绑释放）：解开绳结叫 loose，解开数学难题叫 solve！"
+    },
+    {
+      "from": "solve",
+      "to": "bind",
+      "type": "semantic-shift",
+      "label": "解开死结（solve）⟷ 绳结系牢（bind）",
+      "detail": "一解一系构成镜像：bind 把散页与情谊牢牢系紧，solve 把缠成一团的谜题顺手解开。"
+    },
+    {
+      "from": "sense",
+      "to": "scent",
+      "type": "doublet",
+      "label": "原本同拼 sent，后添 c 专指清香",
+      "detail": "scent 与 sense 完全同源拉丁 sentire（感知），中世纪顺手加了个不发音的 c，从此优雅专指雨后花木香气。"
+    },
+    {
+      "from": "include",
+      "to": "exclude",
+      "type": "semantic-shift",
+      "label": "一扇木门：请进屋里 ⟷ 关在门外",
+      "detail": "同源 claudere（关门）：in-clude 关进门里算在内，ex-clude 关在门外排除掉。"
+    },
+    {
+      "from": "fine",
+      "to": "infinite",
+      "type": "semantic-shift",
+      "label": "打磨到终点 ⟷ 打破一切终点",
+      "detail": "同源 finis（边界终点）：打磨至极致是 fine（精美），加上否定前缀 in- 立刻跃向无限浩瀚（infinite）。"
+    },
+    {
+      "from": "move",
+      "to": "emotion",
+      "type": "semantic-shift",
+      "label": "身体位移 → 内心向外涌动",
+      "detail": "从物理移动（move）加上前缀 e-（向外），就长出了拨动心弦的 emotion（情绪）——动人的东西总会让你心里一动。"
+    },
+    {
+      "from": "chance",
+      "to": "accident",
+      "type": "semantic-shift",
+      "label": "同为“落下”：好运机缘 × 突发意外",
+      "detail": "均源自拉丁 cadere（落下）：骰子落出好点数是 chance，始料未及掉到头上便成了 accident。"
+    },
+    {
+      "from": "case",
+      "to": "chance",
+      "type": "doublet",
+      "label": "拉丁原词 casus × 古法语柔和变体",
+      "detail": "同出 cadere 过去分词 casus（落下）：保留硬朗拼写的成了 case（情况），经法语柔化读音成了 chance（机会）。"
+    },
+    {
+      "from": "inform",
+      "to": "transform",
+      "type": "semantic-shift",
+      "label": "脑中塑形（通知）→ 脱胎换骨（蜕变）",
+      "detail": "同出 forma（形状）：in-form 把新知塑形装进头脑，trans-form 跨越旧外形彻底蜕变。"
+    },
+    {
+      "from": "express",
+      "to": "impress",
+      "type": "semantic-shift",
+      "label": "向外挤吐心声 ⟷ 向内按进印记",
+      "detail": "同出 press（按压）：ex-press 把胸中情感挤出来倾吐，in-press 把震撼按进对方心里留痕。"
+    },
+    {
+      "from": "sign",
+      "to": "significant",
+      "type": "shared-affix",
+      "label": "signum（标记）+ facere（做出）",
+      "detail": "significant 把“标记”与“制造”合二为一，字面正是“留下鲜明重要印记的”。"
+    },
+    {
+      "from": "dictionary",
+      "to": "verdict",
+      "type": "semantic-shift",
+      "label": "收录万千言辞 × 宣告最终真相",
+      "detail": "同出拉丁 dicere（说出）：dictionary 汇集日常词汇，verdict（真实 + 说出）在法庭上定分止争。"
+    },
+    {
+      "from": "invent",
+      "to": "adventure",
+      "type": "semantic-shift",
+      "label": "走进深处撞见 × 迎接未知到来",
+      "detail": "同出 venire（到来）：深入问题撞见新点子是 invent（发明），迈向未知即将到来的一切是 adventure（冒险）。"
+    },
+    {
+      "from": "prepare",
+      "to": "repair",
+      "type": "semantic-shift",
+      "label": "事前备齐 ⟷ 事后修好",
+      "detail": "同出 parare（使就绪）：pre-pare 是出发前备妥，re-pair 是受损后重新整修回就绪状态。"
+    },
+    {
+      "from": "preserve",
+      "to": "observe",
+      "type": "semantic-shift",
+      "label": "护存时光 × 凝神守望",
+      "detail": "同出 servare（看护）：pre-serve 提前护住古迹与果香，ob-serve 目不转睛观察候鸟与遵守规则。"
+    },
+    {
+      "from": "receive",
+      "to": "transmit",
+      "type": "semantic-shift",
+      "label": "稳稳接住 ⟷ 跨距发送",
+      "detail": "无线电与书信世界的一收一发：transmit 从发射塔送出，receive 在彼岸妥妥接住。"
+    },
+    {
+      "from": "lecture",
+      "to": "legend",
+      "type": "semantic-shift",
+      "label": "讲台朗读 × 值得诵读的传奇",
+      "detail": "同出拉丁 legere（拾取、阅读）：教授在台上逐字读讲是 lecture，代代相传“必读之故事”是 legend！"
+    }
   ]
 }

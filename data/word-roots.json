@@ -76,6 +76,22 @@
         "exampleZh": "徒步者排成单列穿过了那条狭窄的岩石隘口。",
         "imageUrl": "images/roots/filum-thread/defile.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "single file",
+        "meaning": "排成单列纵队",
+        "origin": "像一根细线（filum）般首尾相接排成一条线前行",
+        "example": "Hikers crossed the narrow wooden footbridge in single file.",
+        "exampleZh": "徒步者们排成单列走过狭窄的木质人行桥。"
+      },
+      {
+        "phrase": "keep a low profile",
+        "meaning": "保持低调；不张扬",
+        "origin": "profile（侧脸轮廓线）压低，不露出显眼轮廓引起注意",
+        "example": "The shy novelist preferred to keep a low profile during the book fair.",
+        "exampleZh": "这位害羞的小说家在书展期间更喜欢保持低调。"
+      }
     ]
   },
   {
@@ -143,6 +159,29 @@
         "example": "The busy train station felt oddly quiet on Sunday morning.",
         "exampleZh": "平日繁忙的火车站在周日清晨显得出奇地安静。",
         "imageUrl": "images/roots/oddr-point/oddly.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "against all odds",
+        "meaning": "尽管困难重重；克服万难",
+        "origin": "odds 是双方实力差距，逆着所有不利赔率依然胜出",
+        "example": "Against all odds, the tiny seed sprouted right through the stone crack.",
+        "exampleZh": "尽管条件艰难，这颗小种子还是顽强地从石缝中发了芽。"
+      },
+      {
+        "phrase": "at odds with",
+        "meaning": "与……意见不合；格格不入",
+        "origin": "不成对（odd）、彼此错开不相等，引申为产生分歧",
+        "example": "His rushed plan was at odds with the team’s calm design style.",
+        "exampleZh": "他仓促的方案与团队沉稳的设计风格格格不入。"
+      },
+      {
+        "phrase": "odds and ends",
+        "meaning": "零碎小物件；杂物",
+        "origin": "配不成套的多余边角件（odds）与零头",
+        "example": "She keeps buttons, twine, and other odds and ends in a tin box.",
+        "exampleZh": "她把纽扣、麻绳和其他零碎小物件收在一只铁盒里。"
       }
     ]
   },
@@ -222,6 +261,22 @@
         "exampleZh": "去新的城市旅行能带给你全新的视角。",
         "imageUrl": "images/roots/specere-look/perspective.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "put things in perspective",
+        "meaning": "客观全面地看待；分清轻重缓急",
+        "origin": "像文艺复兴透视法（perspective）一样退后一步看清整体远近比例",
+        "example": "A quiet walk by the sea quickly puts small worries in perspective.",
+        "exampleZh": "在海边静静散步很快就能让人客观地看淡琐碎烦恼。"
+      },
+      {
+        "phrase": "with respect to",
+        "meaning": "关于；就……而言",
+        "origin": "把目光郑重转向（respect）某一个具体方面",
+        "example": "With respect to battery life, the new reader lasts for weeks.",
+        "exampleZh": "就电池续航而言，这款新阅读器能用上好几周。"
+      }
     ]
   },
   {
@@ -288,6 +343,22 @@
         "example": "Strong arches support the weight of the ancient stone bridge.",
         "exampleZh": "坚固的石拱支撑着这座古老石桥的重量。",
         "imageUrl": "images/roots/portare-carry/support.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in support of",
+        "meaning": "支持；声援；为了支持",
+        "origin": "sub-port（从下方稳稳托举起重量）",
+        "example": "Neighbors planted wildflowers in support of local honeybees.",
+        "exampleZh": "邻居们种下野花以支持本地蜜蜂生存。"
+      },
+      {
+        "phrase": "public transport",
+        "meaning": "公共交通",
+        "origin": "面向公众、跨越城市距离搬运（trans-port）乘客的出行系统",
+        "example": "Clean electric trams make public transport a joy to ride.",
+        "exampleZh": "清洁的电动有轨电车让乘坐公共交通成为一种享受。"
       }
     ]
   },
@@ -423,6 +494,15 @@
         "exampleZh": "中世纪油画里若出现一部智能手机，那就是个好笑的时代错乱。",
         "imageUrl": "images/roots/chronos-time/anachronism.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "in sync",
+        "meaning": "步调一致；同步默契",
+        "origin": "synchronize（syn- 共同 + chron 时间）的口语简称",
+        "example": "After a week of practice, the rowers moved completely in sync.",
+        "exampleZh": "练习一周后，赛艇队员们的动作完全步调一致。"
+      }
     ]
   },
   {
@@ -490,6 +570,22 @@
         "example": "Doctors use sterile saline solution to gently rinse eyes.",
         "exampleZh": "医生使用无菌生理盐水轻柔冲洗眼睛。",
         "imageUrl": "images/roots/sal-salt/saline.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "worth one's salt",
+        "meaning": "称职的；配得上这份报酬",
+        "origin": "古罗马士兵领盐当薪水（salary），配得上他领的那份盐就是真有本事",
+        "example": "Any mapmaker worth their salt checks the coastline twice.",
+        "exampleZh": "任何称职的制图师都会把海岸线核对两遍。"
+      },
+      {
+        "phrase": "take with a grain of salt",
+        "meaning": "持保留态度；半信半疑",
+        "origin": "古代吃可疑食物配一撮盐防毒，引申为听传闻时留一份清醒",
+        "example": "Take online rumors with a grain of salt until you check real sources.",
+        "exampleZh": "在核实可靠来源之前，对网上传言要持保留态度。"
       }
     ]
   },
@@ -971,6 +1067,29 @@
         "exampleZh": "好奇心正处于科学发现的最核心。",
         "imageUrl": "images/roots/kard-heart/core.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "learn by heart",
+        "meaning": "背熟；铭记于心",
+        "origin": "与 record（re-cord 重新放回心底）呼应，古人把记忆安放在心脏里",
+        "example": "She learned the short poem by heart on the morning train.",
+        "exampleZh": "她在早班火车上把这首小诗背得滚瓜烂熟。"
+      },
+      {
+        "phrase": "of one's own accord",
+        "meaning": "自愿地；主动地",
+        "origin": "顺着自己内心（ad-cord）的意愿主动去做",
+        "example": "The curious puppy returned to its basket of its own accord.",
+        "exampleZh": "好奇的小狗自己主动回到了窝里。"
+      },
+      {
+        "phrase": "off the record",
+        "meaning": "私下里；不公开记录的",
+        "origin": "不写进正式档案记录（record）里的坦诚交流",
+        "example": "Off the record, the coach admitted the rookie surprised everyone.",
+        "exampleZh": "私下里，教练承认这位新秀让所有人都大吃一惊。"
+      }
     ]
   },
   {
@@ -1038,6 +1157,29 @@
         "example": "Cyclists should stay aware of pedestrians at busy corners.",
         "exampleZh": "骑行者在繁忙拐角处应当始终留意行人。",
         "imageUrl": "images/roots/ward-watch/aware.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "off guard",
+        "meaning": "毫无防备；措手不及",
+        "origin": "离开哨位停止守卫（guard）而被突然打个措手不及",
+        "example": "The sudden spring hailstorm caught cyclists completely off guard.",
+        "exampleZh": "突如其来的春日冰雹让骑行者们措手不及。"
+      },
+      {
+        "phrase": "ward off",
+        "meaning": "抵挡；避开；驱除",
+        "origin": "发挥古老本义“看守挡开”，把寒风或厄运挡在门外",
+        "example": "Hot ginger tea helps ward off the chill after a rainy walk.",
+        "exampleZh": "雨中散步归来，一杯热姜茶有助于驱散寒意。"
+      },
+      {
+        "phrase": "be aware of",
+        "meaning": "意识到；留心察觉",
+        "origin": "睁大眼睛保持警觉守望（aware）",
+        "example": "Hikers should be aware of tide times before exploring sea caves.",
+        "exampleZh": "徒步者在探索海蚀洞前应当留意潮汐时间。"
       }
     ]
   },
@@ -1172,6 +1314,22 @@
         "example": "The school jazz band practiced every Friday afternoon.",
         "exampleZh": "学校爵士乐队每周五下午都会一起排练。",
         "imageUrl": "images/roots/bind-tie/band.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "be bound to",
+        "meaning": "必然会；注定会",
+        "origin": "原意是被绳索系牢（bind 过去分词）在既定方向上，引申为“势必发生”",
+        "example": "If you connect words by visual stories, you are bound to remember them.",
+        "exampleZh": "如果你用视觉故事把单词连起来，就一定会牢牢记住它们。"
+      },
+      {
+        "phrase": "band together",
+        "meaning": "团结起来；齐心协力",
+        "origin": "像一条带子（band）把大家紧紧凝聚成一股绳",
+        "example": "Neighbors banded together to restore the old neighborhood book box.",
+        "exampleZh": "邻居们齐心协力修好了社区里的旧漂流书箱。"
       }
     ]
   },
@@ -1397,6 +1555,15 @@
         "exampleZh": "我们切了爽脆的绿卷心菜来做夏日野餐沙拉。",
         "imageUrl": "images/roots/caput-head/cabbage.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "make headway",
+        "meaning": "取得进展；向前推进",
+        "origin": "船头（head，对应 caput）破浪稳稳向前移动",
+        "example": "We made real headway on the map once we grouped roots by domain.",
+        "exampleZh": "按星域归类词根之后，我们的图谱工作取得了实质进展。"
+      }
     ]
   },
   {
@@ -1474,6 +1641,22 @@
         "example": "We boarded the morning train and watched misty hills glide by.",
         "exampleZh": "我们登上早班火车，看着薄雾笼罩的山丘缓缓掠过。",
         "imageUrl": "images/roots/trahere-draw/train.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "train of thought",
+        "meaning": "一连串的思路；思绪脉络",
+        "origin": "train（车头牵引的一长列）→ 一个念头牵着下一个念头排成列车",
+        "example": "Sorry—the sudden thunder broke my train of thought!",
+        "exampleZh": "抱歉——突如其来的雷声打断了我的思路！"
+      },
+      {
+        "phrase": "attract attention",
+        "meaning": "吸引注意；引人注目",
+        "origin": "ad-tract（像磁铁般把目光拉向自己）",
+        "example": "The bright terracotta bicycle attracted attention all along the lane.",
+        "exampleZh": "那辆鲜艳的赤陶色自行车沿着小巷一路引人注目。"
       }
     ]
   },
@@ -1643,6 +1826,22 @@
         "exampleZh": "高大的梧桐树为夏日林荫道提供了凉爽的树荫。",
         "imageUrl": "images/roots/videre-see/provide.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "provide for",
+        "meaning": "为……提供生活保障；提前考虑周全",
+        "origin": "pro-（提前向前）+ videre（看见）→ 预见到需求而早作安排",
+        "example": "The community pantry helps provide for elders during winter storms.",
+        "exampleZh": "社区食品站帮助老人在冬季暴风雪期间保障生活物资。"
+      },
+      {
+        "phrase": "in plain sight",
+        "meaning": "就在眼前；显而易见",
+        "origin": "清晰落入视野（visible），完全没有藏匿",
+        "example": "The hidden etymology clue was sitting right there in plain sight.",
+        "exampleZh": "那条隐藏的词源线索其实就明明白白摆在眼前。"
+      }
     ]
   },
   {
@@ -1720,6 +1919,22 @@
         "example": "We decided to postpone the outdoor concert until the wind calmed.",
         "exampleZh": "我们决定把户外音乐会推迟到风平浪静之后。",
         "imageUrl": "images/roots/ponere-place/postpone.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in a position to",
+        "meaning": "处于能够……的位置/条件",
+        "origin": "站到了恰当安放的“落子位置”（position）上",
+        "example": "With solid notes, you are in a great position to lead the talk.",
+        "exampleZh": "有了扎实的笔记，你完全有底气主持这场分享。"
+      },
+      {
+        "phrase": "compose oneself",
+        "meaning": "让自己镇定下来",
+        "origin": "com-pose（把慌乱的思绪重新摆放整齐）",
+        "example": "She took a slow breath to compose herself before playing the opening chord.",
+        "exampleZh": "弹下第一个和弦前，她缓缓吸了口气让自己平静下来。"
       }
     ]
   },
@@ -1799,6 +2014,22 @@
         "example": "The community pastor helped organize a winter coat drive for families.",
         "exampleZh": "社区牧师协助组织了一场为家庭募集冬衣的公益活动。",
         "imageUrl": "images/roots/panis-bread/pastor.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "keep someone company",
+        "meaning": "陪伴某人；给某人作伴",
+        "origin": "company 本义是“共分一块面包的同伴”，由此保留“陪伴”温情",
+        "example": "A sleepy orange cat kept me company while I read by the window.",
+        "exampleZh": "我在窗边看书时，一只犯困的橘猫一直陪着我。"
+      },
+      {
+        "phrase": "in good company",
+        "meaning": "有好伴；大有人在（你不孤单）",
+        "origin": "与众多志同道合的伙伴（company）同在一桌",
+        "example": "If you mix up affect and effect, you are in very good company.",
+        "exampleZh": "如果你常弄混 affect 和 effect，别担心，和你一样的人大有人在。"
       }
     ]
   },
@@ -1944,6 +2175,22 @@
         "example": "We checked the flight status board before heading to the gate.",
         "exampleZh": "我们在前往登机口前查看了航班状态显示牌。",
         "imageUrl": "images/roots/stare-stand/status.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "stand out",
+        "meaning": "脱颖而出；格外显眼",
+        "origin": "直直站立（stand）并突出（out）在人群或画面之外",
+        "example": "Bright lime notes stand out cleanly against the forest-green sky.",
+        "exampleZh": "明亮的青柠色标记在深森绿夜空中格外清晰醒目。"
+      },
+      {
+        "phrase": "take a stand",
+        "meaning": "表明立场；坚定表态",
+        "origin": "双脚站稳（stand）不再左右摇摆",
+        "example": "Students took a clear stand to protect the old campus ginkgo trees.",
+        "exampleZh": "同学们坚定表明立场，呼吁保护校园里的老银杏树。"
       }
     ]
   },
@@ -2180,6 +2427,29 @@
         "exampleZh": "他在遛狗时脑海里突然冒出一个巧妙的办法。",
         "imageUrl": "images/roots/currere-run/occur.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "of course",
+        "meaning": "当然；自然而然",
+        "origin": "沿着顺理成章的既定航道与进程（course）走下去",
+        "example": "Of course you can borrow my compass for tomorrow’s hike.",
+        "exampleZh": "你明天徒步当然可以借用我的指南针。"
+      },
+      {
+        "phrase": "in the course of",
+        "meaning": "在……的进程中；在……期间",
+        "origin": "走在某段路线或时间进程（course）的途中",
+        "example": "In the course of one summer, the saplings doubled in height.",
+        "exampleZh": "一个夏天的工夫，小树苗的高度就翻了一倍。"
+      },
+      {
+        "phrase": "occur to",
+        "meaning": "（想法）突然浮现在某人脑海",
+        "origin": "ob-（迎面）+ currere（跑来）→ 灵感一路小跑撞进心头",
+        "example": "It suddenly occurred to me that shirt and skirt share one root.",
+        "exampleZh": "我突然意识到 shirt 和 skirt 竟然共享同一个词根。"
+      }
     ]
   },
   {
@@ -2315,6 +2585,22 @@
         "exampleZh": "博物馆获得了一笔国家拨款，用于修复其古董地球仪藏品。",
         "imageUrl": "images/roots/credere-trust/grant.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "give credit to",
+        "meaning": "把功劳归于；赞扬认可",
+        "origin": "把信任与赞誉（credit）郑重交托给真正付出的人",
+        "example": "Always give credit to the illustrator who brought the story to life.",
+        "exampleZh": "一定要把赞誉送给让故事栩栩如生的插画师。"
+      },
+      {
+        "phrase": "to one's credit",
+        "meaning": "值得称赞的是",
+        "origin": "记在某人的“信用与荣光账本”（credit）上",
+        "example": "To his credit, he admitted the mistake immediately and fixed it.",
+        "exampleZh": "值得称赞的是，他立刻承认了错误并把它修好了。"
+      }
     ]
   },
   {
@@ -2392,6 +2678,22 @@
         "example": "The coastal trail continues past the lighthouse to a sandy cove.",
         "exampleZh": "海岸步道越过灯塔继续延伸向一片沙滩海湾。",
         "imageUrl": "images/roots/tenere-hold/continue.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "keep in mind",
+        "meaning": "牢记在心；记住",
+        "origin": "把关键提示稳稳“握住”（与 maintain / retain 意象呼应）留在脑海",
+        "example": "Keep in mind that many English twins come from Old English and Norse.",
+        "exampleZh": "记住，英语里许多双生词来自古英语和古诺尔斯语的相遇。"
+      },
+      {
+        "phrase": "can't contain oneself",
+        "meaning": "抑制不住兴奋/激动",
+        "origin": "情绪满得连容器（contain）都兜不住了",
+        "example": "The kids couldn’t contain themselves when snow began to fall.",
+        "exampleZh": "雪花飘落下来时，孩子们兴奋得按捺不住。"
       }
     ]
   },
@@ -2876,6 +3178,22 @@
         "exampleZh": "雨中徒步归来，没有什么比一碗营养暖心的扁豆汤更惬意了。",
         "imageUrl": "images/roots/hal-whole/wholesome.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "on the whole",
+        "meaning": "总体来说；大体上",
+        "origin": "把各个局部拼成一个完整无缺的整体（whole）来看",
+        "example": "On the whole, autumn is the crispest season for cycling here.",
+        "exampleZh": "总体来说，秋天是这里最适合骑行的清爽季节。"
+      },
+      {
+        "phrase": "as a whole",
+        "meaning": "作为一个整体",
+        "origin": "不拆分零散部分，从完整全貌（whole）出发",
+        "example": "Looking at the star map as a whole reveals hidden language bridges.",
+        "exampleZh": "把整张星图作为一个整体来看，就能发现隐藏的语言桥梁。"
+      }
     ]
   },
   {
@@ -3034,6 +3352,29 @@
         "exampleZh": "走花园小路去面包店是一段惬意的短途步行。",
         "imageUrl": "images/roots/skeran-cut/short.webp"
       }
+    ],
+    "phrases": [
+      {
+        "phrase": "in short",
+        "meaning": "简而言之；长话短说",
+        "origin": "像剪裁掉多余布边（short）一样把长话剪精炼",
+        "example": "In short, one ancient root can unlock a dozen everyday words.",
+        "exampleZh": "简而言之，一个古老词根就能解锁十几个常用词。"
+      },
+      {
+        "phrase": "fall short of",
+        "meaning": "未达到（预期/标准）",
+        "origin": "长度差了一截（short），没能够到目标线",
+        "example": "Rainy skies meant the harvest fell slightly short of last year’s record.",
+        "exampleZh": "连绵阴雨使得今年收成略微低于去年的纪录。"
+      },
+      {
+        "phrase": "fair share",
+        "meaning": "合理的一份；应得/应分担的份额",
+        "origin": "切开派后每个人公平拿到的那一块（share）",
+        "example": "Everyone did their fair share to tidy up after the garden party.",
+        "exampleZh": "花园派对结束后，每个人都分担了自己那份整理工作。"
+      }
     ]
   },
   {
@@ -3101,6 +3442,1950 @@
         "example": "Our neighborhood kindergarten has a sunny vegetable patch for little hands.",
         "exampleZh": "我们社区的幼儿园有一片供小朋友亲手打理的向阳菜畦。",
         "imageUrl": "images/roots/ghardh-enclose/kindergarten.webp"
+      }
+    ]
+  },
+  {
+    "slug": "facere-make",
+    "title": "一双手把念头变成现实的造物术",
+    "root": "facere / fact- (fec- / -fic-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "制造、做出、促成（to make / to do）",
+    "coreImage": "从蓝图变成真实物件的工坊、做到尽善尽美的器物、带来实惠与影响的成果",
+    "story": "拉丁语 facere（过去分词 factus）是英语最核心的“制造与行动”词根之一。已经“做出来”的既成事实叫 fact（事实）；大批量“造物”的场所是 factory（工厂）；顺着动作“向外做出来”的结果是 effect（效果），而“朝心头作用”触动你的则是 affect（影响、打动）；从头到尾“彻底做好”（per- 彻底 + fect）的境界，就是 perfect（完美的）；为你“做好事”（bene 好 + fit）带来的收获，便是 benefit（益处）！",
+    "words": [
+      {
+        "word": "fact",
+        "partOfSpeech": "n.",
+        "meaning": "事实；真相；实情",
+        "literal": "拉丁语 factum → 已经做出来的、发生过的事",
+        "branch": "既成结果",
+        "connection": "空想只是念头，只有真正“做出来”（factum）落到现实里的，才是铁板钉钉的事实。",
+        "example": "In fact, hummingbirds are the only birds that can fly backward.",
+        "exampleZh": "事实上，蜂鸟是唯一能倒飞的鸟类。",
+        "imageUrl": "images/roots/facere-make/fact.webp"
+      },
+      {
+        "word": "factory",
+        "partOfSpeech": "n.",
+        "meaning": "工厂；制造厂",
+        "literal": "factor（制作者）+ -y（场所）→ 集中制造器物的地方",
+        "branch": "造物工坊",
+        "connection": "原本指海外商站，工业时代演变为流水线运转、源源不断“做出”成品的工厂。",
+        "example": "The solar-powered factory builds lightweight commuter bicycles.",
+        "exampleZh": "这座太阳能工厂制造轻量化通勤自行车。",
+        "imageUrl": "images/roots/facere-make/factory.webp"
+      },
+      {
+        "word": "effect",
+        "partOfSpeech": "n.",
+        "meaning": "效果；影响；结果；生效",
+        "literal": "ex-（向外）+ facere（做出）→ 行动最终做出来的成果",
+        "branch": "作用与结果",
+        "connection": "把颜料滴进清水，泛开一圈圈色彩涟漪——原因“向外做出来”的可见结果就是 effect（常用短语 in effect / take effect）。",
+        "example": "Morning sunlight had an instant warming effect on the chilly studio.",
+        "exampleZh": "清晨阳光给微凉的画室带来了立竿见影的暖意。",
+        "imageUrl": "images/roots/facere-make/effect.webp"
+      },
+      {
+        "word": "affect",
+        "partOfSpeech": "v.",
+        "meaning": "影响；打动；使变化",
+        "literal": "ad-（朝向）+ facere（作用）→ 施加作用使之改变",
+        "branch": "作用与结果",
+        "connection": "动词 affect 侧重“施加影响的过程”，名词 effect 侧重“做出的结果”——记准 ad-（朝向作用）与 ex-（做出结果）就再也不会混！",
+        "example": "Ocean winds strongly affect the weather along the western coast.",
+        "exampleZh": "海风强烈影响着西海岸沿线的天气。",
+        "imageUrl": "images/roots/facere-make/affect.webp"
+      },
+      {
+        "word": "perfect",
+        "partOfSpeech": "adj. / v.",
+        "meaning": "完美的；极佳的；使臻完善",
+        "literal": "per-（自始至终彻底）+ factus（做成）→ 彻头彻尾打磨完成的",
+        "branch": "臻于至善",
+        "connection": "完美并非天生，字面意思其实是“从头到尾认真做完、不留半点敷衍”（practice makes perfect）。",
+        "example": "The potter spun the clay slowly until the rim felt smooth and perfect.",
+        "exampleZh": "陶艺师缓缓转动陶轮，直到杯口光滑完美。",
+        "imageUrl": "images/roots/facere-make/perfect.webp"
+      },
+      {
+        "word": "benefit",
+        "partOfSpeech": "n. / v.",
+        "meaning": "益处；好处；福利；受益于",
+        "literal": "bene（好）+ facere（做）→ 带来的好事与实惠",
+        "branch": "臻于至善",
+        "connection": "每天散步、植树造林或分享知识，这些“做好事”结出的甘甜回报就是 benefit（常用短语 benefit from / for the benefit of）。",
+        "example": "Neighborhood gardens benefit both local pollinators and busy residents.",
+        "exampleZh": "社区花园让本地授粉昆虫和忙碌的居民都受益匪浅。",
+        "imageUrl": "images/roots/facere-make/benefit.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in fact",
+        "meaning": "事实上；实际上",
+        "origin": "拉丁 factum（已经做成的事）→ 回到已发生的实情上",
+        "example": "He looks quiet, but in fact he is an amazing storyteller.",
+        "exampleZh": "他看起来很安静，但实际上是个很棒的讲故事高手。"
+      },
+      {
+        "phrase": "take effect",
+        "meaning": "生效；开始起作用",
+        "origin": "ex-（向外）+ facere（做出）→ 规则或药物开始“做出效果”",
+        "example": "The new bike-lane rules will take effect next Monday.",
+        "exampleZh": "新的自行车道规定将于下周一生效。"
+      },
+      {
+        "phrase": "practice makes perfect",
+        "meaning": "熟能生巧",
+        "origin": "per-fect 字面是“彻底做成”→ 反复练习把技能打磨圆满",
+        "example": "Keep sketching a little every day—practice makes perfect.",
+        "exampleZh": "每天坚持画一点——熟能生巧。"
+      },
+      {
+        "phrase": "benefit from",
+        "meaning": "从……中受益",
+        "origin": "bene（好）+ facere（做）→ 从某事中收获好处",
+        "example": "Young learners benefit from seeing how words share one root.",
+        "exampleZh": "年轻学习者会从看见单词共享同一词根中大大受益。"
+      }
+    ]
+  },
+  {
+    "slug": "capere-take",
+    "title": "伸手接住、装进脑海与收入囊中",
+    "root": "capere / capt- (-cept- / -ceive)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "抓取、容纳、接受（to take / to seize / to hold）",
+    "coreImage": "网住瞬间的镜头、伸出双手接过礼物、脑海里把零散念头拢成一个概念",
+    "story": "拉丁语 capere（抓取、容纳）在英语里变幻出 capt-、-cept- 与经法语柔和化的 -ceive。把精彩瞬间或猎物一把“抓住”是 capture（捕捉）；伸手“拿到自己这边来”（ad- 朝向 + cept）叫 accept（接受）；把某一项“拿出去排除在外”（ex- 向外 + cept）是 except（除……之外）；把多条线索“拢在一起抓住”（con- 共同 + cept）就是 concept（概念）；稳稳“接回来”（re- + ceive）是 receive（收到）；而肚量够大、能“装得下重任”的人，就是 capable（有能力的）！",
+    "words": [
+      {
+        "word": "capture",
+        "partOfSpeech": "v. / n.",
+        "meaning": "捕捉；定格画面；俘获",
+        "literal": "capt-（抓取）+ -ure → 一把抓牢或定格住",
+        "branch": "抓取定格",
+        "connection": "不仅指抓捕，更常用来形容相机定格落日余晖、文字捕捉微妙情绪，把转瞬即逝的美“握在手里”。",
+        "example": "Her watercolor sketch captured the golden glow of the harbor.",
+        "exampleZh": "她的水彩速写定格了海港金色的余晖。",
+        "imageUrl": "images/roots/capere-take/capture.webp"
+      },
+      {
+        "word": "accept",
+        "partOfSpeech": "v.",
+        "meaning": "接受；认可；接纳",
+        "literal": "ad-（朝向自己）+ capere（接取）→ 敞开怀抱接过来",
+        "branch": "接纳与收受",
+        "connection": "接过朋友的邀请函、欣然接受一项挑战或坦然接纳不完美，都是把对方递来的东西“接到自己这边”。",
+        "example": "She was thrilled to accept the invitation to the science camp.",
+        "exampleZh": "她非常高兴地接受了参加科学夏令营的邀请。",
+        "imageUrl": "images/roots/capere-take/accept.webp"
+      },
+      {
+        "word": "except",
+        "partOfSpeech": "prep. / conj.",
+        "meaning": "除……之外；把……排除在外",
+        "literal": "ex-（向外）+ capere（取出）→ 单独挑出来放在外面",
+        "branch": "排除之外",
+        "connection": "一排整齐的绿苹果里，单独把那颗红苹果“拿出来放到外面”（ex-cept），于是“除了它之外”全都是绿的。",
+        "example": "The library stays open every day except national holidays.",
+        "exampleZh": "图书馆除国家法定假日外每天都开放。",
+        "imageUrl": "images/roots/capere-take/except.webp"
+      },
+      {
+        "word": "concept",
+        "partOfSpeech": "n.",
+        "meaning": "概念；理念；构想",
+        "literal": "con-（全部一起）+ capere（揽入脑海）→ 心中融会贯通的想法",
+        "branch": "心智容纳",
+        "connection": "当你把许多具体例子在脑海里“一并拢住”（con-cept）提炼出共同本质，一个清晰的“概念”便诞生了。",
+        "example": "Visual metaphors make the concept of gravity easy to grasp.",
+        "exampleZh": "视觉隐喻让重力的概念变得容易理解。",
+        "imageUrl": "images/roots/capere-take/concept.webp"
+      },
+      {
+        "word": "receive",
+        "partOfSpeech": "v.",
+        "meaning": "收到；接收；接待",
+        "literal": "re-（向回）+ capere 经法语变为 -ceive → 稳稳接收入手",
+        "branch": "接纳与收受",
+        "connection": "收到远方寄来的明信片、收音机接收微弱信号，或是大厅迎接宾客，都是“稳稳承接进来”。",
+        "example": "Every volunteer received a handwritten thank-you postcard.",
+        "exampleZh": "每位志愿者都收到了一张手写感谢明信片。",
+        "imageUrl": "images/roots/capere-take/receive.webp"
+      },
+      {
+        "word": "capable",
+        "partOfSpeech": "adj.",
+        "meaning": "有能力的；能干的；能胜任的",
+        "literal": "capere（容纳、把握）+ -able → 肚量与本事足以承接的",
+        "branch": "心智容纳",
+        "connection": "最初形容容器“能装得下很多东西”（capacity 容量同源），引申到人身上就是“胸怀与才干足以胜任大事”。",
+        "example": "With the right tools, teenagers are capable of building real apps.",
+        "exampleZh": "有了合适的工具，青少年完全有能力做出真正的应用。",
+        "imageUrl": "images/roots/capere-take/capable.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "be capable of",
+        "meaning": "有能力做……；能够",
+        "origin": "capere（容纳把握）→ 拥有足以承接某项任务的容量与本领",
+        "example": "Bamboo bridges are capable of supporting surprisingly heavy loads.",
+        "exampleZh": "竹桥能够承受令人惊讶的重量。"
+      },
+      {
+        "phrase": "except for",
+        "meaning": "除了……以外（整体肯定、局部除外）",
+        "origin": "ex-（拿出去）+ cept（取）→ 把某个小瑕疵单独拎出画面外",
+        "example": "The trail was completely dry except for one muddy corner.",
+        "exampleZh": "整条步道都很干爽，除了一处泥泞的拐角。"
+      },
+      {
+        "phrase": "take for granted",
+        "meaning": "认为……理所当然",
+        "origin": "take（抓取）+ grant（源于 credere 信赖授予）→ 把本需珍惜的赠予随手拿走",
+        "example": "We often take clean drinking water for granted.",
+        "exampleZh": "我们常常把干净的饮用水当成理所当然。"
+      }
+    ]
+  },
+  {
+    "slug": "venire-come",
+    "title": "迎面走来的奇遇、发明与机遇",
+    "root": "venire / vent-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "来、抵达（to come）",
+    "coreImage": "推门走来的大事件、灵光一闪碰上的发明、走到前面拦住危险的护栏",
+    "story": "拉丁语 venire（过去分词 ventus）就是日常的“来”。事情最终“走出来”发生了，叫 event（大事、赛事）；探险家“走到里面去碰到”（in- 进入 + vent）的崭新发现，成了 invent（发明）；早早“走到前面”（pre- 预先 + vent）把隐患挡在门外，就是 prevent（阻止、预防）；前方“即将到来”（ad- + vent）的未知挑战，演变成令人心跳加速的 adventure（冒险）；各种条件“凑到一起前来帮忙”（con- 共同 + ven），是 convenient（方便的）；而生意运转后“流回来的钱”（re- 返回 + venue），正是 revenue（收入、财政收益）！",
+    "words": [
+      {
+        "word": "event",
+        "partOfSpeech": "n.",
+        "meaning": "事件；重要活动；比赛项目",
+        "literal": "e-（向外）+ venire（走来）→ 最终走出来发生的结果",
+        "branch": "发生与抵达",
+        "connection": "筹备数周的校园音乐节终于拉开帷幕，或者历史长河中改变走向的节点——都是“走出来呈现在眼前的事”。",
+        "example": "The lantern parade is the liveliest summer event in our town.",
+        "exampleZh": "灯笼巡游是我们小镇夏天最热闹的活动。",
+        "imageUrl": "images/roots/venire-come/event.webp"
+      },
+      {
+        "word": "invent",
+        "partOfSpeech": "v.",
+        "meaning": "发明；创造；虚构",
+        "literal": "in-（走进其中）+ venire（碰见）→ 深入探索而偶遇新大陆",
+        "branch": "探索与发现",
+        "connection": "古代并不把发明看作凭空变魔术，而是形容人走进问题深处（in-venire）亲眼“撞见”前所未有的巧思。",
+        "example": "Curious engineers invented foldable solar lanterns for remote villages.",
+        "exampleZh": "充满好奇心的工程师为偏远村庄发明了折叠太阳能灯笼。",
+        "imageUrl": "images/roots/venire-come/invent.webp"
+      },
+      {
+        "word": "prevent",
+        "partOfSpeech": "v.",
+        "meaning": "阻止；预防；防止",
+        "literal": "pre-（走在前面）+ venire（到来）→ 抢先一步抵达并拦住",
+        "branch": "提前拦截",
+        "connection": "在大雨到来前先疏通排水沟，就像快马加鞭“抢先走到危险前面”（pre-vent）把它温和挡在门外。",
+        "example": "Planting coastal mangroves helps prevent shoreline erosion.",
+        "exampleZh": "种植海岸红树林有助于防止海岸线侵蚀。",
+        "imageUrl": "images/roots/venire-come/prevent.webp"
+      },
+      {
+        "word": "adventure",
+        "partOfSpeech": "n.",
+        "meaning": "冒险；奇遇；探索之旅",
+        "literal": "ad-（迎面）+ venturus（即将到来的）→ 充满未知的即将到来之事",
+        "branch": "探索与发现",
+        "connection": "背上背包踏上陌生山谷，你不知道下一拐角“会迎来什么”——正是这份未知，让旅程变成了 adventure！",
+        "example": "Kayaking through misty sea caves felt like a real adventure.",
+        "exampleZh": "划着皮划艇穿过雾气缭绕的海蚀洞感觉像一场真正的冒险。",
+        "imageUrl": "images/roots/venire-come/adventure.webp"
+      },
+      {
+        "word": "convenient",
+        "partOfSpeech": "adj.",
+        "meaning": "方便的；便利的；近便的",
+        "literal": "con-（一起）+ venire（汇合）→ 天时地利凑到一块儿",
+        "branch": "汇合顺遂",
+        "connection": "家门口恰好有地铁站和菜市场，所有需要都默契“汇合到一起”（con-venire），生活自然省心又方便。",
+        "example": "Having a quiet bakery right beside the bus stop is wonderfully convenient.",
+        "exampleZh": "公交站旁边就有一家安静的面包店，真是太方便了。",
+        "imageUrl": "images/roots/venire-come/convenient.webp"
+      },
+      {
+        "word": "revenue",
+        "partOfSpeech": "n.",
+        "meaning": "收入；营业额；财政税收",
+        "literal": "re-（返回）+ venire（回来）→ 经营之后流回账上的收益",
+        "branch": "发生与抵达",
+        "connection": "农庄种下果树、书店用心选书，到了收获季节稳稳“回到手里”的进账，字面就是“回流之物”。",
+        "example": "Ticket revenue from the botanical park funds free youth workshops.",
+        "exampleZh": "植物园的门票收入用于资助免费的青少年工作坊。",
+        "imageUrl": "images/roots/venire-come/revenue.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in any event",
+        "meaning": "无论如何；不管发生什么",
+        "origin": "e-vent（最终走出来的结果）→ 无论结果走向哪一种情况",
+        "example": "In any event, we will finish the rehearsal before sunset.",
+        "exampleZh": "无论如何，我们都会在日落前完成排练。"
+      },
+      {
+        "phrase": "prevent ... from",
+        "meaning": "阻止……发生；使……免于",
+        "origin": "pre-（抢先到前面）+ vent（来）→ 提前站到前面挡住去路",
+        "example": "Thick wool socks prevented my toes from freezing on the hike.",
+        "exampleZh": "厚羊毛袜让我的脚趾在徒步时免于冻僵。"
+      },
+      {
+        "phrase": "at your convenience",
+        "meaning": "在你方便的时候",
+        "origin": "con-venire（条件恰好汇合）→ 等你的时间安排刚好合适时",
+        "example": "Please drop by the studio at your convenience this week.",
+        "exampleZh": "这周请在你方便的时候顺道来工作室坐坐。"
+      }
+    ]
+  },
+  {
+    "slug": "agere-act",
+    "title": "驱动齿轮转动的第一股行动力",
+    "root": "agere / act- (ag-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "驱动、行动、扮演（to drive / to do / to act）",
+    "coreImage": "推开舞台大幕采取行动的人、代为奔走的使者、写满待办事项的议程表",
+    "story": "拉丁语 agere（过去分词 actus）原指牧人“赶着羊群往前走”，后来演化为一切“推动与行动”。迈出一步做点事或登台演出就是 act（行动、表演）；浑身充满干劲、持续运转的叫 active（活跃的）；实打实的举措是 action（行动）；替你奔走促成事务的“行动者”是 agent（代理人、特工、智能体）；会议上“应当去做的一列事项”直接用拉丁语动名词 agenda（议程）；而受到外界刺激“回敬一个动作”（re- + act），正是 react（反应）！",
+    "words": [
+      {
+        "word": "act",
+        "partOfSpeech": "v. / n.",
+        "meaning": "行动；表现；表演；法案；一幕",
+        "literal": "拉丁语 actus → 推动做出的一个动作",
+        "branch": "迈步行动",
+        "connection": "既是日常动词“立刻行动”，也是舞台剧里的“第一幕”（Act One）——因为戏剧本质就是人物在台上行动。",
+        "example": "Small acts of kindness brighten the whole neighborhood.",
+        "exampleZh": "微小的善举能点亮整个社区。",
+        "imageUrl": "images/roots/agere-act/act.webp"
+      },
+      {
+        "word": "active",
+        "partOfSpeech": "adj.",
+        "meaning": "活跃的；积极的；主动的；活火山的",
+        "literal": "act-（行动）+ -ive → 始终处于运转与行动状态中的",
+        "branch": "迈步行动",
+        "connection": "爱奔跑的孩子、仍在冒热气的活火山（active volcano）和主动语态，都在展现蓬勃的“动起来”的活力。",
+        "example": "Cycling to work keeps her energetic and active all week.",
+        "exampleZh": "骑车上班让她整周都精力充沛、充满活力。",
+        "imageUrl": "images/roots/agere-act/active.webp"
+      },
+      {
+        "word": "action",
+        "partOfSpeech": "n.",
+        "meaning": "行动；举措；动作场面",
+        "literal": "act-（做）+ -ion → 从想法落地的实际行动",
+        "branch": "迈步行动",
+        "connection": "空谈千句不如一次落地举措——英语里常说 take action（采取行动）和 actions speak louder than words。",
+        "example": "Students took immediate action to clean up plastic along the creek.",
+        "exampleZh": "同学们立刻采取行动清理小溪沿岸的塑料垃圾。",
+        "imageUrl": "images/roots/agere-act/action.webp"
+      },
+      {
+        "word": "agent",
+        "partOfSpeech": "n.",
+        "meaning": "代理人；经纪人；动因；智能体",
+        "literal": "agere（驱动做事）+ -ent → 实际执行与推动事务的人或力量",
+        "branch": "执行推动",
+        "connection": "旅行社代办人、化学反应里的催化剂，以及今天能自主规划任务的人工智能 AI Agent，核心都是“替你行动的执行者”。",
+        "example": "Wind and rain act as patient agents that sculpt sandstone canyons.",
+        "exampleZh": "风雨是耐心的雕琢动因，慢慢塑造出砂岩峡谷。",
+        "imageUrl": "images/roots/agere-act/agent.webp"
+      },
+      {
+        "word": "agenda",
+        "partOfSpeech": "n.",
+        "meaning": "议程；日程表；待办事项",
+        "literal": "拉丁语 agenda → “必须去做的事情们”（agere 的复数动名词）",
+        "branch": "执行推动",
+        "connection": "把开会要逐项推进的议题写在一张清单上，字面上就是古罗马人说的“待办诸事”。",
+        "example": "Designing the school courtyard was the first item on today’s agenda.",
+        "exampleZh": "设计校园庭院是今天议程上的第一项内容。",
+        "imageUrl": "images/roots/agere-act/agenda.webp"
+      },
+      {
+        "word": "react",
+        "partOfSpeech": "v.",
+        "meaning": "作出反应；起化学反应；回应",
+        "literal": "re-（向回）+ act（行动）→ 受到触动后回以动作",
+        "branch": "互动回响",
+        "connection": "小苏打遇上柠檬汁立刻冒出细密泡泡，观众听到反转剧情齐声惊呼，都是“迎来刺激后的回响动作”。",
+        "example": "Baking soda reacts quickly with lemon juice to form fizzing bubbles.",
+        "exampleZh": "小苏打会和柠檬汁迅速反应，产生嘶嘶作响的气泡。",
+        "imageUrl": "images/roots/agere-act/react.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "take action",
+        "meaning": "采取行动",
+        "origin": "act（推动执行）→ 把停留在口头的计划转为实际步伐",
+        "example": "Communities can take action together to protect urban birds.",
+        "exampleZh": "社区可以共同采取行动保护城市里的鸟类。"
+      },
+      {
+        "phrase": "put into action",
+        "meaning": "付诸实践；投入实施",
+        "origin": "把纸面蓝图放进真正的行动轨道（action）",
+        "example": "After months of sketching, they put their garden plan into action.",
+        "exampleZh": "画了几个月草图后，他们把花园计划付诸实践。"
+      },
+      {
+        "phrase": "actions speak louder than words",
+        "meaning": "事实胜于雄辩；行胜于言",
+        "origin": "拉丁 actus（做出的事）比空话更有力量",
+        "example": "Show up to help when it counts—actions speak louder than words.",
+        "exampleZh": "关键时刻现身帮忙——行胜于言。"
+      }
+    ]
+  },
+  {
+    "slug": "dicere-say",
+    "title": "一字一句说出口的预言、词典与裁决",
+    "root": "dicere / dict-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "说、宣告、指明（to say / to declare / to point out）",
+    "coreImage": "厚重翻开的词典、气象员提前说出的预报、法庭落槌宣告的真相",
+    "story": "拉丁语 dicere（词干 dict-）意为“说出、宣告”。把所有“说出口的词汇”收进一本工具书，就是 dictionary（词典）；在事情发生前就“提前说出来”（pre- 预先 + dict），是 predict（预测、预报）；用手指着“向里面点明”（in- + dic）关键线索，叫 indicate（表明、指示）；法庭陪审团最终“说出真相”（veri- 真实 + dict），便是 verdict（裁决）；嘴里“反着说”（contra- 相反 + dict）唱反调，叫 contradict（反驳、矛盾）；而古罗马法庭把债务人“判给”（ad- + dict）债主，竟演化成今天难以自拔的 addict（上瘾者）！",
+    "words": [
+      {
+        "word": "dictionary",
+        "partOfSpeech": "n.",
+        "meaning": "词典；字典",
+        "literal": "dictio（言语词汇）+ -ary（汇集之所）→ 汇集万千词汇的宝库",
+        "branch": "词汇言说",
+        "connection": "把人们口耳相传的词汇按字母顺序整理成册，翻开它就像请教一位博学的语言向导。",
+        "example": "An etymology dictionary reveals the surprising history behind everyday words.",
+        "exampleZh": "词源词典揭示了日常单词背后令人惊喜的历史。",
+        "imageUrl": "images/roots/dicere-say/dictionary.webp"
+      },
+      {
+        "word": "predict",
+        "partOfSpeech": "v.",
+        "meaning": "预测；预报；预言",
+        "literal": "pre-（提前）+ dicere（说）→ 事情发生前就先说出来",
+        "branch": "预言与裁决",
+        "connection": "气象卫星分析云图后提前说出明早有阵雨，天文学家算出百年后的日食时刻，全都是“提前道出”。",
+        "example": "Satellites help meteorologists predict coastal storms days in advance.",
+        "exampleZh": "卫星帮助气象学家提前数天预报沿海风暴。",
+        "imageUrl": "images/roots/dicere-say/predict.webp"
+      },
+      {
+        "word": "indicate",
+        "partOfSpeech": "v.",
+        "meaning": "表明；指出；暗示",
+        "literal": "in-（向内）+ dicare（指明宣告）→ 清晰地指给你看",
+        "branch": "指明方向",
+        "connection": "车尾闪烁的转向灯（indicator）告诉你车要往哪拐，树干密密的年轮“表明”哪一年雨水格外丰沛。",
+        "example": "Wide tree rings indicate summers with abundant rainfall and sunshine.",
+        "exampleZh": "宽阔的树木年轮表明那些夏天雨水充沛、阳光充足。",
+        "imageUrl": "images/roots/dicere-say/indicate.webp"
+      },
+      {
+        "word": "verdict",
+        "partOfSpeech": "n.",
+        "meaning": "裁决；判决；最终定论",
+        "literal": "verus（真实的）+ dict（说出口）→ 经过审理说出的真相结论",
+        "branch": "预言与裁决",
+        "connection": "不仅用于法庭庄严宣读裁决，朋友们尝完你新烤的面包竖起大拇指给出“最终评价”，也叫 verdict！",
+        "example": "After tasting all three soups, the judges reached a unanimous verdict.",
+        "exampleZh": "品尝完三款汤后，评委们达成了一致的最终评判。",
+        "imageUrl": "images/roots/dicere-say/verdict.webp"
+      },
+      {
+        "word": "contradict",
+        "partOfSpeech": "v.",
+        "meaning": "反驳；与……相矛盾；抵触",
+        "literal": "contra-（相反对着）+ dicere（说）→ 说出截然相反的话",
+        "branch": "词汇言说",
+        "connection": "两个证人的说法互相打架、新实验数据“推翻”旧猜想，字面画面就是两句话迎面相撞。",
+        "example": "New ocean measurements contradicted the older climate estimate.",
+        "exampleZh": "新的海洋测量数据与较早的气候估算相矛盾。",
+        "imageUrl": "images/roots/dicere-say/contradict.webp"
+      },
+      {
+        "word": "addict",
+        "partOfSpeech": "n. / v.",
+        "meaning": "上瘾的人；入迷者；使沉迷",
+        "literal": "ad-（交付给）+ dicere（宣判）→ 仿佛把自己完全交托出去",
+        "branch": "沉迷执念",
+        "connection": "古罗马法庭用 addictus 指“判给某人归其支配”，后来生动比喻一个人对咖啡、游戏或推理小说“彻底交出自己、难以割舍”。",
+        "example": "Short daily breaks help keep phone habits from turning anyone into an addict.",
+        "exampleZh": "每天短暂休息片刻有助于防止刷手机习惯让人沉迷上瘾。",
+        "imageUrl": "images/roots/dicere-say/addict.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "be addicted to",
+        "meaning": "对……上瘾；极其着迷于",
+        "origin": "ad-（归属于）+ dict（判给）→ 仿佛全心全意交付给某件事物",
+        "example": "My cousin is completely addicted to weekend crossword puzzles.",
+        "exampleZh": "我表哥完全迷上了周末填字游戏。"
+      },
+      {
+        "phrase": "in other words",
+        "meaning": "换句话说；也就是说",
+        "origin": "与 dicere（言说）相对照的日常表达，用更浅白的词重述同一含义",
+        "example": "The root means thread; in other words, a file was once tied by string.",
+        "exampleZh": "这个词根意思是细线；换句话说，档案最初是用线串起来的。"
+      }
+    ]
+  },
+  {
+    "slug": "cedere-go",
+    "title": "一步步向前走出的进程与成功",
+    "root": "cedere / cess-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "行走、前行、让步（to go / to move / to yield）",
+    "coreImage": "沿着台阶步步前进的脚步、一扇畅通推开的入口、不断推进的工序",
+    "story": "拉丁语 cedere（过去分词 cessus）意思是“迈步走动、退让”。“向前走下去”（pro- + ceed）就是 proceed（继续进行）；紧跟在前面稳稳“走到下面接棒”（sub- + ceed），演变成 succeed（成功、继承）；能“走近进去”（ad- + cess）的通道叫 access（进入权、通道）；一步步向前推进的整套流程是 process（过程）；而一路“走得太远超过界线”（ex- 向外 + ceed）是 exceed（超出）；最意想不到的是 necessary（必要的）——原意是“无处可退让（ne- 不 + cess 退让）”，所以非做不可！",
+    "words": [
+      {
+        "word": "proceed",
+        "partOfSpeech": "v.",
+        "meaning": "继续进行；行进；接着做",
+        "literal": "pro-（向前）+ cedere（走）→ 毫不迟疑向前迈进",
+        "branch": "稳步前行",
+        "connection": "检查完设备清单后，领队挥手示意“继续出发”（proceed），一步步朝下一站推进。",
+        "example": "After a quick water break, the hikers proceeded along the ridge.",
+        "exampleZh": "短暂喝水休息后，徒步者们沿着山脊继续前行。",
+        "imageUrl": "images/roots/cedere-go/proceed.webp"
+      },
+      {
+        "word": "succeed",
+        "partOfSpeech": "v.",
+        "meaning": "成功；实现目标；继任",
+        "literal": "sub-（紧随其后、自下而上）+ cedere（走）→ 顺理成章走到好结果",
+        "branch": "步入佳境",
+        "connection": "它同时保留了“接班继承”（succeed to the throne）与“水到渠成取得成功”两层含义——踏实走好每一步，成功就会紧随而来。",
+        "example": "Patience and teamwork helped the young bakers succeed on their first try.",
+        "exampleZh": "耐心与团队合作帮助年轻的烘焙师们首次尝试便获得成功。",
+        "imageUrl": "images/roots/cedere-go/succeed.webp"
+      },
+      {
+        "word": "access",
+        "partOfSpeech": "n. / v.",
+        "meaning": "通道；入口；使用权；访问",
+        "literal": "ad-（走向）+ cess（行进）→ 能够走近并进入的路径",
+        "branch": "畅通入口",
+        "connection": "无障碍坡道让轮椅顺畅进入博物馆，开源词典让每个人都能免费“走近获取”（have access to）知识。",
+        "example": "Public libraries give every student free access to books and archives.",
+        "exampleZh": "公共图书馆让每位学生都能免费获取书籍和档案。",
+        "imageUrl": "images/roots/cedere-go/access.webp"
+      },
+      {
+        "word": "process",
+        "partOfSpeech": "n. / v.",
+        "meaning": "过程；流程；加工；处理",
+        "literal": "pro-（向前）+ cess（行进）→ 一步接一步向前展开的历程",
+        "branch": "稳步前行",
+        "connection": "从一颗可可豆烘焙研磨到丝滑巧克力，或学习一门新语言点滴积累的全程，都是充满节奏感的 process。",
+        "example": "Learning a language is a rewarding process of small daily discoveries.",
+        "exampleZh": "学习一门语言是一个由每日微小发现组成的充实过程。",
+        "imageUrl": "images/roots/cedere-go/process.webp"
+      },
+      {
+        "word": "necessary",
+        "partOfSpeech": "adj.",
+        "meaning": "必要的；必需的；不可避免的",
+        "literal": "ne-（不可）+ cedere（退让避开）→ 没法退让绕开的刚需",
+        "branch": "不可或缺",
+        "connection": "古罗马人用 necesse 形容“退无可退、绝不能省去的事”，因此成了今天表达“必需的”最高频形容词！",
+        "example": "A sturdy raincoat is necessary when hiking in the misty highlands.",
+        "exampleZh": "在多雾的高地徒步时，一件结实的雨衣是必需品。",
+        "imageUrl": "images/roots/cedere-go/necessary.webp"
+      },
+      {
+        "word": "exceed",
+        "partOfSpeech": "v.",
+        "meaning": "超过；超越；突破预期",
+        "literal": "ex-（向外越过）+ cedere（走）→ 走出了原本划定的界线",
+        "branch": "步入佳境",
+        "connection": "车速超过限速线是 exceed the limit，一场演出精彩得“远远超出大家期待”（exceed expectations）也是同一个词。",
+        "example": "Turnout for the neighborhood book fair far exceeded our expectations.",
+        "exampleZh": "社区书市的到场人数远远超出了我们的预期。",
+        "imageUrl": "images/roots/cedere-go/exceed.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "have access to",
+        "meaning": "有机会接触/使用；能获取",
+        "origin": "ad-（朝向）+ cess（走近）→ 拥有走近并推开那扇门的路径",
+        "example": "Rural schools now have fast access to digital science labs.",
+        "exampleZh": "乡村学校如今也能快速使用数字科学实验室。"
+      },
+      {
+        "phrase": "in the process of",
+        "meaning": "正在……的过程中",
+        "origin": "pro-cess（向前行进的流程）→ 正处在这条展开的步调之中",
+        "example": "The museum is in the process of restoring an ancient star chart.",
+        "exampleZh": "博物馆正在修复一幅古老星图的过程中。"
+      },
+      {
+        "phrase": "succeed in",
+        "meaning": "成功做到……",
+        "origin": "sub-cedere（顺畅接续前行）→ 顺利走到目标结果里",
+        "example": "They succeeded in growing strawberries on a tiny sunlit balcony.",
+        "exampleZh": "他们成功在小小的向阳阳台上种出了草莓。"
+      }
+    ]
+  },
+  {
+    "slug": "movere-move",
+    "title": "从山峦位移到内心涟漪的律动",
+    "root": "movere / mot- (mob-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "移动、触动、推动（to move）",
+    "coreImage": "奔跑流动的画面、银幕上跃动的电影、从心底被轻轻拨动的情绪",
+    "story": "拉丁语 movere（过去分词 motus）意思是“移动、推动”。最日常的动词就是 move（移动、令人感动）；每秒二十四格“动起来的画面”（moving pictures）简称 movie（电影）；物体空间里的运行叫 motion（运动、提议）；从心底“向外涌动出来”（e- 向外 + mot）的喜怒哀乐，正是 emotion（情绪）；拨动天平指针瞬间移动的那一刹那，成了 moment（片刻、重要时刻）；而被“推到很远之外”（re- 向后退远 + mot）的宁静山村，便是 remote（遥远的、遥控器）！",
+    "words": [
+      {
+        "word": "move",
+        "partOfSpeech": "v. / n.",
+        "meaning": "移动；搬家；打动；一步棋",
+        "literal": "拉丁语 movere → 改变位置或拨动心弦",
+        "branch": "位移与触动",
+        "connection": "既能搬动屋里的家具，也能形容一段真挚音乐把你心底悄悄“推了一下”（感动）。",
+        "example": "Her heartfelt violin solo moved the entire hall to quiet applause.",
+        "exampleZh": "她真挚的小提琴独奏深深打动了全场观众，赢得阵阵掌声。",
+        "imageUrl": "images/roots/movere-move/move.webp"
+      },
+      {
+        "word": "movie",
+        "partOfSpeech": "n.",
+        "meaning": "电影；影片",
+        "literal": "moving pictures（会动的照片）的俏皮简称",
+        "branch": "光影流动",
+        "connection": "19 世纪末人们第一次看见静态照片连起来在银幕上奔跑时，惊喜地称它为“动片”，口语里很快缩成了 movie。",
+        "example": "We set up a projector in the courtyard for a classic outdoor movie.",
+        "exampleZh": "我们在庭院里架起投影仪，放了一场经典露天电影。",
+        "imageUrl": "images/roots/movere-move/movie.webp"
+      },
+      {
+        "word": "motion",
+        "partOfSpeech": "n.",
+        "meaning": "运动；移动；手势；会议动议",
+        "literal": "mot-（移动）+ -ion → 持续运动的状态",
+        "branch": "光影流动",
+        "connection": "从牛顿运动定律（laws of motion）到慢动作回放（slow motion），处处可见那股流淌不息的动感。",
+        "example": "The gentle rocking motion of the wooden boat lulled us to calm.",
+        "exampleZh": "木船轻柔摇曳的律动让我们渐渐平静下来。",
+        "imageUrl": "images/roots/movere-move/motion.webp"
+      },
+      {
+        "word": "emotion",
+        "partOfSpeech": "n.",
+        "meaning": "情感；情绪；感动",
+        "literal": "e-（向外）+ mot-（涌动）→ 内心向外翻涌而出的波澜",
+        "branch": "位移与触动",
+        "connection": "心理学家也惊叹词源的精准：情绪从来不是静止的概念，而是一股“推动我们行动与表达的内心能量”（e-motion）。",
+        "example": "Warm colors and soft brushstrokes filled the painting with quiet emotion.",
+        "exampleZh": "温暖的色调和柔和的笔触让这幅画充满了沉静的情感。",
+        "imageUrl": "images/roots/movere-move/emotion.webp"
+      },
+      {
+        "word": "moment",
+        "partOfSpeech": "n.",
+        "meaning": "片刻；瞬间；关键时刻",
+        "literal": "拉丁语 momentum（推动天平倾斜的一丝微力）→ 转瞬即逝的一刻",
+        "branch": "刹那瞬间",
+        "connection": "原本指能让天平瞬间晃动的一点重量（物理“动量” momentum 同源），由此引申为时间长河里闪光的一瞬。",
+        "example": "Wait a moment and watch the sunrise turn the clouds pale gold.",
+        "exampleZh": "稍等片刻，看日出把云朵染成淡金色。",
+        "imageUrl": "images/roots/movere-move/moment.webp"
+      },
+      {
+        "word": "remote",
+        "partOfSpeech": "adj. / n.",
+        "meaning": "遥远的；偏僻的；远程的；遥控器",
+        "literal": "re-（移向远方）+ motus（移动）→ 被远远挪开、相隔甚远的",
+        "branch": "远距之境",
+        "connection": "既形容山海之外人迹罕至的孤岛，也形容隔着距离远程办公（remote work）与躺在沙发上换台的遥控器！",
+        "example": "Researchers studied rare seabirds on a quiet remote island.",
+        "exampleZh": "研究人员在一座宁静的偏远小岛上研究珍稀海鸟。",
+        "imageUrl": "images/roots/movere-move/remote.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "at the moment",
+        "meaning": "此刻；眼下；目前",
+        "origin": "moment（指针微动的这一刹那）→ 就在眼前这一刻",
+        "example": "She is sketching bird wings at the moment and will call back soon.",
+        "exampleZh": "她此刻正在画鸟翅膀，稍后会回电话。"
+      },
+      {
+        "phrase": "for a moment",
+        "meaning": "片刻；一会儿",
+        "origin": "停留短短一瞬间（moment）",
+        "example": "He paused for a moment to listen to the rain on the roof.",
+        "exampleZh": "他停顿了片刻，倾听雨点敲打屋顶的声音。"
+      },
+      {
+        "phrase": "move on",
+        "meaning": "继续前行；翻篇放下",
+        "origin": "move（移动）+ on（向前）→ 迈开步子走向下一章",
+        "example": "After fixing the bug, the team happily moved on to the next feature.",
+        "exampleZh": "修好这个漏洞后，团队开心地继续推进下一个功能。"
+      }
+    ]
+  },
+  {
+    "slug": "vertere-turn",
+    "title": "轻轻一转身展现的万千宇宙与对话",
+    "root": "vertere / vers-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "转动、转向、转化（to turn）",
+    "coreImage": "倒转运行的齿轮、群星合为一体旋转的宇宙、两人你来我往转向彼此的聊天",
+    "story": "拉丁语 vertere（过去分词 versus）描绘“优雅地转身、翻转”。把故事“转换”成另一种语言或形态是 version（版本）；方向“往回转”（re- + verse）叫 reverse（倒转、相反）；把万千星辰“合成一个整体旋转”（uni- 单一 + verse）的宏大天地，居然就是 universe（宇宙）！大家朝“各自不同方向转开”（di- 分散 + verse）呈现百花齐放，叫 diverse（多样的）；朋友围坐“彼此转向、来回交流”（con- 一起 + vers）是 conversation（交谈）；而吸引路人把目光“转过来”（ad- 朝向 + vert）看你商品，正是 advertise（做广告）！",
+    "words": [
+      {
+        "word": "version",
+        "partOfSpeech": "n.",
+        "meaning": "版本；改写本；说法",
+        "literal": "vers-（转化）+ -ion → 经过改写或升级转出的新形态",
+        "branch": "转化演变",
+        "connection": "原本特指把一篇文章“转译”成另一语言，今天则广泛指软件的新版本、民谣的吉他改编版或不同人的叙述版本。",
+        "example": "The acoustic version of the song sounded warm in the small café.",
+        "exampleZh": "这首歌的原声吉他版本在小咖啡馆里听起来格外温暖。",
+        "imageUrl": "images/roots/vertere-turn/version.webp"
+      },
+      {
+        "word": "reverse",
+        "partOfSpeech": "v. / n. / adj.",
+        "meaning": "倒转；逆转；反面；倒车档",
+        "literal": "re-（向回）+ vers-（转）→ 掉头朝反方向旋转",
+        "branch": "方向翻转",
+        "connection": "汽车挂倒档、硬币翻到背面，或是植树造林“逆转”土地荒漠化，画面都是干净利落的 180 度掉头。",
+        "example": "Community reforestation helped reverse years of hillside soil loss.",
+        "exampleZh": "社区重新造林帮助逆转了多年来山坡水土流失的趋势。",
+        "imageUrl": "images/roots/vertere-turn/reverse.webp"
+      },
+      {
+        "word": "universe",
+        "partOfSpeech": "n.",
+        "meaning": "宇宙；万物全体",
+        "literal": "uni-（合一）+ vers-（转动）→ 汇成一体和谐运转的万物",
+        "branch": "宏大旋转",
+        "connection": "与希腊词根 cosmos 异曲同工：古罗马人把日月星辰“归于一统共同旋转”（universum）的整体命名为宇宙，大学 university（汇集万学于一体）也是它的亲戚！",
+        "example": "Telescopes let us glimpse galaxies formed early in our universe.",
+        "exampleZh": "望远镜让我们得以一瞥宇宙早期形成的星系。",
+        "imageUrl": "images/roots/vertere-turn/universe.webp"
+      },
+      {
+        "word": "diverse",
+        "partOfSpeech": "adj.",
+        "meaning": "多样的；迥异的；多元的",
+        "literal": "di-（向各处分开）+ vers-（转向）→ 朝不同方向绽放的万千风貌",
+        "branch": "多元绽放",
+        "connection": "热带雨林里有形态各异的植物、城市里有来自五湖四海的菜系与口音——各展所长、不千篇一律，就是 diverse。",
+        "example": "Coral reefs shelter an astonishingly diverse community of marine life.",
+        "exampleZh": "珊瑚礁庇护着一个多样性惊人的海洋生物群落。",
+        "imageUrl": "images/roots/vertere-turn/diverse.webp"
+      },
+      {
+        "word": "conversation",
+        "partOfSpeech": "n.",
+        "meaning": "交谈；聊天；对话",
+        "literal": "con-（共同）+ vers-（轮番转向）→ 彼此一来一回地畅聊",
+        "branch": "互动转向",
+        "connection": "好的聊天不是独角戏，而是像传接球一样你一句、我一句“轮流转向彼此”（con-vers），在往来间生出默契。",
+        "example": "Over hot dumplings, our dinner conversation drifted to childhood books.",
+        "exampleZh": "吃着热腾腾的饺子，我们的晚餐聊天自然聊到了童年读过的书。",
+        "imageUrl": "images/roots/vertere-turn/conversation.webp"
+      },
+      {
+        "word": "advertise",
+        "partOfSpeech": "v.",
+        "meaning": "做广告；宣传；登启事",
+        "literal": "ad-（朝向）+ vert-（转动目光）→ 让路人转过头来留意",
+        "branch": "方向翻转",
+        "connection": "橱窗里一盏亮眼的小灯、街角一张设计精巧的海报，核心目的都是温和地让行人的注意力“转向这里”。",
+        "example": "Local artisans advertised the autumn craft market on neighborhood boards.",
+        "exampleZh": "本地手工艺人在社区公告栏上宣传了秋日手作市集。",
+        "imageUrl": "images/roots/vertere-turn/advertise.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in reverse",
+        "meaning": "倒着；朝反方向；逆序",
+        "origin": "re-（向回）+ verse（转）→ 掉转方向反过来运行",
+        "example": "Watching the waterfall video in reverse looked strangely magical.",
+        "exampleZh": "倒着看瀑布视频显得奇妙极了。"
+      },
+      {
+        "phrase": "make conversation",
+        "meaning": "搭话寒暄；找话题聊天",
+        "origin": "让彼此来回“转向交流”（conversation）起来",
+        "example": "She smiled and made easy conversation with the new student.",
+        "exampleZh": "她微笑着和这位新同学轻松聊了起来。"
+      }
+    ]
+  },
+  {
+    "slug": "formare-shape",
+    "title": "揉塑万千形态的模具与舞台",
+    "root": "forma / form-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "形状、外形、塑形（shape / form / mold）",
+    "coreImage": "亲手塑形的陶土、把知识塑造成形装进脑海的通知、彻底蜕变的新模样",
+    "story": "拉丁语 forma 指清晰优美的“外形、轮廓”。最基础的就是 form（形式、表格、形成）；把消息“塑造成形放进你的头脑”（in- 向内 + form）里让你明白，就是 inform（通知、信息 information 之源）；从头到尾“彻底把一件事做成形”（per- 彻底 + form），是 perform（表演、执行）；跨过界线“彻底改变形状”（trans- 跨越 + form），叫 transform（改造、蜕变）；所有人穿上“完全统一的一套外形”（uni- 单一 + form），就是 uniform（制服、均匀的）；而像一块平整台面般供人站立发声的“平面之形”（plat 平 + form），正是 platform（站台、平台）！",
+    "words": [
+      {
+        "word": "form",
+        "partOfSpeech": "n. / v.",
+        "meaning": "形式；形状；表格；形成",
+        "literal": "拉丁语 forma → 事物呈现的外形与结构",
+        "branch": "基本形态",
+        "connection": "云朵在午后慢慢“聚合成形”，填一张报名“表格”（固定格式的纸），一首诗的“体裁”，全是清晰的外形框架。",
+        "example": "Morning mist slowly formed soft ribbons above the quiet lake.",
+        "exampleZh": "晨雾在宁静的湖面上缓缓聚成柔和的丝带。",
+        "imageUrl": "images/roots/formare-shape/form.webp"
+      },
+      {
+        "word": "inform",
+        "partOfSpeech": "v.",
+        "meaning": "通知；告知；启发塑造",
+        "literal": "in-（向脑海里）+ form（塑形）→ 让事实在对方心中成形",
+        "branch": "心智塑形",
+        "connection": "information（信息）为何带 form？因为杂乱的数据只有经过整理、在你脑海里“塑造出清晰形状”后，才真正成为有用的信息！",
+        "example": "Please inform the front desk if your arrival time changes.",
+        "exampleZh": "如果你的抵达时间有变，请通知前台。",
+        "imageUrl": "images/roots/formare-shape/inform.webp"
+      },
+      {
+        "word": "perform",
+        "partOfSpeech": "v.",
+        "meaning": "表演；演奏；执行；运转表现",
+        "literal": "per-（彻底完成）+ form（做成形）→ 把乐谱或任务完整呈现出来",
+        "branch": "呈现执行",
+        "connection": "音乐家把纸上乐谱完整演奏成动人乐声，太阳能电池板在阴天依然“表现出色”，都是把潜能彻底“做成形”。",
+        "example": "The youth choir will perform folk songs at the spring festival.",
+        "exampleZh": "青年合唱团将在春季艺术节上演唱民谣。",
+        "imageUrl": "images/roots/formare-shape/perform.webp"
+      },
+      {
+        "word": "transform",
+        "partOfSpeech": "v.",
+        "meaning": "彻底改变；改造；蜕变",
+        "literal": "trans-（跨越转变）+ form（形状）→ 从一种形态脱胎换骨为另一种",
+        "branch": "蜕变重塑",
+        "connection": "废弃铁轨改造成鲜花盛开的高架公园，毛毛虫破茧化蝶——跨越旧形态、焕发新生，就是 transform。",
+        "example": "Volunteers transformed the empty lot into a thriving pocket park.",
+        "exampleZh": "志愿者们把一块空地改造成了一座生机勃勃的口袋公园。",
+        "imageUrl": "images/roots/formare-shape/transform.webp"
+      },
+      {
+        "word": "uniform",
+        "partOfSpeech": "n. / adj.",
+        "meaning": "制服；校服；一致的；均匀的",
+        "literal": "uni-（单一、统一）+ form（样式）→ 保持同一种整齐外形",
+        "branch": "整齐划一",
+        "connection": "乐队成员穿上统一配色演出服一眼就能认出是一家人，物理里匀速运动叫 uniform motion——处处保持同一节奏与模样。",
+        "example": "The marching band looked sharp in their forest-green uniforms.",
+        "exampleZh": "行进乐队身穿深森绿色制服，显得精神抖擞。",
+        "imageUrl": "images/roots/formare-shape/uniform.webp"
+      },
+      {
+        "word": "platform",
+        "partOfSpeech": "n.",
+        "meaning": "站台；讲台；平台；操作系统平台",
+        "literal": "法语 plate（平坦的）+ forme（形状）→ 平整宽阔的高台",
+        "branch": "呈现执行",
+        "connection": "最初指建筑师画出的“平面图”与候车的高台，互联网时代延伸成供千万人分享作品与交流的数字“大平台”。",
+        "example": "Passengers waited calmly along the sunlit station platform.",
+        "exampleZh": "乘客们在阳光明媚的车站站台上平静候车。",
+        "imageUrl": "images/roots/formare-shape/platform.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in the form of",
+        "meaning": "以……的形式",
+        "origin": "披上某一种可见的“外形”（form）呈现出来",
+        "example": "The grant arrived in the form of new microscopes for the lab.",
+        "exampleZh": "这笔资助以给实验室添置新显微镜的形式到位了。"
+      },
+      {
+        "phrase": "keep someone informed",
+        "meaning": "随时通知某人最新进展",
+        "origin": "不断把新情况“塑造成形放进对方脑海”（inform）",
+        "example": "We will keep you informed as soon as the train schedule updates.",
+        "exampleZh": "列车时刻表一有更新，我们就会立刻通知你。"
+      }
+    ]
+  },
+  {
+    "slug": "press-push",
+    "title": "掌心按下去挤压出的表达与印记",
+    "root": "premere / press-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "按压、挤压、印下（to press）",
+    "coreImage": "印刷机稳稳压下的滚筒、像挤出果汁般倾吐心声的表达、在泥土上留下的清晰印痕",
+    "story": "拉丁语 premere（过去分词 pressus）就是直观的“用力按压”。轻轻按下按钮或报刊印刷机都叫 press（按压、新闻界）；把藏在心里的想法像榨出新鲜果汁一样“往外挤出来”（ex- 向外 + press），就是 express（表达，也指一往无前的“特快列车”）；在对方心里稳稳“按进一道深刻印痕”（in- 向内 + press），叫 impress（留下深刻印象）；把情绪重重“往下按低”（de- 向下 + press），成为 depress（使沮丧、萧条）；把体积“一起压紧”（com- 共同 + press）叫 compress（压缩）；而四面涌来的按压之力，正是 pressure（压力、气压）！",
+    "words": [
+      {
+        "word": "press",
+        "partOfSpeech": "v. / n.",
+        "meaning": "按；压；熨烫；印刷机；新闻界",
+        "literal": "拉丁语 pressare → 用力按压",
+        "branch": "按压印制",
+        "connection": "古登堡发明活字印刷机（printing press），靠重板把油墨“压”到纸页上，由此整个报纸杂志与新闻界都被称为 the press！",
+        "example": "Press the green button gently to start the espresso machine.",
+        "exampleZh": "轻按绿色按钮启动浓缩咖啡机。",
+        "imageUrl": "images/roots/press-push/press.webp"
+      },
+      {
+        "word": "express",
+        "partOfSpeech": "v. / adj. / n.",
+        "meaning": "表达；抒发；特快的；快递",
+        "literal": "ex-（向外）+ press（挤出）→ 把内心感受清晰吐露出来",
+        "branch": "情感倾吐",
+        "connection": "用画笔、音乐或真诚的话语把心中所想“挤出”分享给世界（甚至浓缩咖啡 espresso 也来自同一“高压萃取”家族！）。",
+        "example": "A warm handwritten note can express gratitude better than emojis.",
+        "exampleZh": "一张温暖的手写便签比表情符号更能表达谢意。",
+        "imageUrl": "images/roots/press-push/express.webp"
+      },
+      {
+        "word": "impress",
+        "partOfSpeech": "v.",
+        "meaning": "给……留下深刻印象；使钦佩；印刻",
+        "literal": "in-（向里面）+ press（按压）→ 像蜡封一样深深印进心坎",
+        "branch": "心灵印记",
+        "connection": "蜡封章在温热火漆上用力一按，立刻留下难以磨灭的纹章——精彩表现打动人心，正是在记忆里按下一枚漂亮印记。",
+        "example": "The student’s handmade wooden clock deeply impressed the judges.",
+        "exampleZh": "这名学生手工制作的木钟给评委们留下了极其深刻的印象。",
+        "imageUrl": "images/roots/press-push/impress.webp"
+      },
+      {
+        "word": "depress",
+        "partOfSpeech": "v.",
+        "meaning": "使沮丧；压低；按下；使萧条",
+        "literal": "de-（向下）+ press（按压）→ 重重往下压低",
+        "branch": "重压之下",
+        "connection": "既指物理上把琴键“按下去”，也比喻连日阴雨把人的心情“压得低沉”，经济学里还指市场低迷的大萧条（depression）。",
+        "example": "Weeks of grey drizzle can depress even the most cheerful gardener.",
+        "exampleZh": "连续几周的阴沉细雨甚至会让最乐观的园丁情绪低落。",
+        "imageUrl": "images/roots/press-push/depress.webp"
+      },
+      {
+        "word": "pressure",
+        "partOfSpeech": "n.",
+        "meaning": "压力；压强；大气压；紧迫感",
+        "literal": "press-（压）+ -ure → 持续施加在表面的推压之力",
+        "branch": "重压之下",
+        "connection": "高压锅里的水蒸气压、天气预报里的低气压，以及临近截止日期的心理重压（under pressure），全都是无形或有形的“挤压”。",
+        "example": "Deep breaths help athletes stay calm under intense game pressure.",
+        "exampleZh": "深呼吸能帮助运动员在紧张的比赛压力下保持冷静。",
+        "imageUrl": "images/roots/press-push/pressure.webp"
+      },
+      {
+        "word": "compress",
+        "partOfSpeech": "v.",
+        "meaning": "压缩；压紧；精简篇幅",
+        "literal": "com-（往一起）+ press（压）→ 把松散之物压成紧凑小块",
+        "branch": "按压印制",
+        "connection": "把蓬松的羽绒服塞进真空收纳袋，把一大堆照片打包成 ZIP 压缩包，或把长演讲精简成三分钟精华，都是“往一块儿压紧”。",
+        "example": "You can compress large photos before emailing them to the whole class.",
+        "exampleZh": "你可以先压缩大尺寸照片，再群发邮件给全班同学。",
+        "imageUrl": "images/roots/press-push/compress.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "under pressure",
+        "meaning": "承受压力；在重压之下",
+        "origin": "处在持续“按压”（pressure）的下方",
+        "example": "She thinks clearly and kindly even when working under pressure.",
+        "exampleZh": "即使在压力下工作，她也能清晰而友善地思考。"
+      },
+      {
+        "phrase": "make a good impression",
+        "meaning": "留下好印象",
+        "origin": "in-press（在心坎按进清晰美好的印记）",
+        "example": "Listening attentively always makes a good impression.",
+        "exampleZh": "认真倾听总能给人留下好印象。"
+      }
+    ]
+  },
+  {
+    "slug": "servare-keep",
+    "title": "像守护清泉与珍宝一样悉心照看",
+    "root": "servare (serv-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "守护、留存、留意观察（to keep safe / to watch over）",
+    "coreImage": "封存果香的玻璃果酱罐、仰望候鸟的望远镜、群山怀抱里澄澈蓄水的水库",
+    "story": "拉丁语 servare 描绘的是“悉心看护、完好保存”（注：与表示“仆人/服务”的拉丁词 servus 拼写相近但词源不同）。把历史建筑或夏日草莓“提前妥善护住”不让变质，是 preserve（保护、果酱）；把目光牢牢“守在对象身上”（ob- 对着 + serve）细看并遵守规则，就是 observe（观察、遵守）；提前“留回来”（re- + serve）专门为你留一张靠窗餐桌，叫 reserve（预订、自然保护区）；大家一起“节省爱护”（con- 共同 + serve）水源与森林，是 conserve（节约、保护）；而把山泉长久蓄存起来的大水库，正是 reservoir！",
+    "note": "词源辨析：表示“服务/理应得到”的 serve、service、deserve 源自拉丁语 servus（仆人），与 servare（保护、留存）拼写巧合，并非同源。",
+    "words": [
+      {
+        "word": "preserve",
+        "partOfSpeech": "v. / n.",
+        "meaning": "保护；保存；腌渍蜜饯；果酱",
+        "literal": "pre-（预先）+ servare（护住）→ 提前妥善护存免遭损毁",
+        "branch": "珍藏守护",
+        "connection": "博物馆用恒温展柜保护千年织锦，奶奶用白糖把夏日杏子熬成能吃到冬天的果酱（fruit preserves），都是在对抗时光流逝。",
+        "example": "Cool dry rooms help archives preserve delicate ancient maps.",
+        "exampleZh": "凉爽干燥的房间有助于档案馆保存脆弱的古地图。",
+        "imageUrl": "images/roots/servare-keep/preserve.webp"
+      },
+      {
+        "word": "observe",
+        "partOfSpeech": "v.",
+        "meaning": "观察；注意到；遵守（规则/节日）",
+        "literal": "ob-（对着）+ servare（留心看守）→ 聚精会神守望并恪守",
+        "branch": "细心守望",
+        "connection": "科学家守在望远镜前观察彗星（observatory 天文台同源），大家一起“守好”交通规则与传统节庆，都源于“用心看守”。",
+        "example": "Quiet patience lets birdwatchers observe shy kingfishers by the reed bank.",
+        "exampleZh": "安静的耐心让观鸟者能在芦苇岸边观察到害羞的翠鸟。",
+        "imageUrl": "images/roots/servare-keep/observe.webp"
+      },
+      {
+        "word": "reserve",
+        "partOfSpeech": "v. / n.",
+        "meaning": "预订；预留；自然保护区；储备",
+        "literal": "re-（向后留存）+ servare（保管）→ 单独留存下来以备专用",
+        "branch": "预留储备",
+        "connection": "提前给朋友留好两张音乐会前排座（make a reservation），或为大熊猫划出一整片不受打扰的野生保护区（nature reserve），都是“专程留好”。",
+        "example": "We reserved a sunny window table for grandma’s birthday lunch.",
+        "exampleZh": "我们为奶奶的生日午餐预订了一张向阳的靠窗餐桌。",
+        "imageUrl": "images/roots/servare-keep/reserve.webp"
+      },
+      {
+        "word": "conserve",
+        "partOfSpeech": "v.",
+        "meaning": "节约；保护（自然资源）；守恒",
+        "literal": "con-（共同完整）+ servare（守护）→ 完完整整护住不浪费",
+        "branch": "珍藏守护",
+        "connection": "随手关灯节水、保护湿地生物多样性，以及物理学里的“能量守恒”（conservation of energy），都在传递珍惜与留存。",
+        "example": "Collecting rooftop rainwater helps gardens conserve fresh city water.",
+        "exampleZh": "收集屋顶雨水有助于花园节约宝贵的城市淡水。",
+        "imageUrl": "images/roots/servare-keep/conserve.webp"
+      },
+      {
+        "word": "reservoir",
+        "partOfSpeech": "n.",
+        "meaning": "水库；蓄水池；知识宝库",
+        "literal": "法语 réservoir（源自 re- + servare）→ 专门用来长久蓄存之池",
+        "branch": "预留储备",
+        "connection": "山谷里一道大坝蓄住春雪融水滋养整座城市，脑海里日积月累的丰富词汇也是取之不尽的“语言水库”。",
+        "example": "Emerald hills reflected calmly across the mountain reservoir at dawn.",
+        "exampleZh": "黎明时分，翠绿的山峦平静地倒映在山间水库中。",
+        "imageUrl": "images/roots/servare-keep/reservoir.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "make a reservation",
+        "meaning": "预订（座位/房间/门票）",
+        "origin": "re-（留下来）+ servare（保管）→ 请对方提前为你留好位置",
+        "example": "Let’s make a reservation before the small noodle shop fills up.",
+        "exampleZh": "趁这家小面馆还没坐满，我们先订个位吧。"
+      },
+      {
+        "phrase": "in reserve",
+        "meaning": "备用；留着以备不时之需",
+        "origin": "妥善留存（reserve）在后方随时待命",
+        "example": "Always keep a spare flashlight battery in reserve when camping.",
+        "exampleZh": "露营时总要留一块备用手电筒电池以备不时之需。"
+      }
+    ]
+  },
+  {
+    "slug": "signum-mark",
+    "title": "一枚印记点亮的设计、信号与意义",
+    "root": "signum / sign-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "记号、标志、印章（mark / sign / token）",
+    "coreImage": "指明方向的路标、灯塔发出的闪光信号、建筑师纸上勾勒出的精妙设计",
+    "story": "拉丁语 signum 指一目了然的“记号、旗帜或印章”。街口的路牌和落笔签字都是 sign（标志、签名）；传递提示的红绿灯与无线电波叫 signal（信号）；把脑中构想“一笔一画标定落图”（de- + sign）的过程，正是设计行业的核心词 design（设计）；把具体任务“标名分派给你”（ad- + sign），叫 assign（分配、布置作业）；信纸末尾独一无二的手写名字是 signature（签名、招牌特色）；而“做出清晰标记、意义重大”（sign + facere 做）的事物，便是 significant（重要的、意义非凡的）！",
+    "words": [
+      {
+        "word": "sign",
+        "partOfSpeech": "n. / v.",
+        "meaning": "标志；迹象；手势；签名",
+        "literal": "拉丁语 signum → 用来传达信息的清晰记号",
+        "branch": "标记迹象",
+        "connection": "路边木牌是“标志”，枝头新芽是春天的“迹象”，在合同底部落笔写下名字则是留下一枚“个人印记”。",
+        "example": "First swallows returning north are a cheerful sign of spring.",
+        "exampleZh": "第一批北归的燕子是春天到来的欢快迹象。",
+        "imageUrl": "images/roots/signum-mark/sign.webp"
+      },
+      {
+        "word": "signal",
+        "partOfSpeech": "n. / v.",
+        "meaning": "信号；暗号；发信号示意",
+        "literal": "signum（记号）+ -al → 用来远距离传讯的标记",
+        "branch": "传讯指引",
+        "connection": "古代山头烽火、十字路口变换的交通灯，以及手机右上角满格的无线信号，都在用清晰记号传递指令。",
+        "example": "The lighthouse flashed a steady white signal across the foggy bay.",
+        "exampleZh": "灯塔穿过雾气弥漫的海湾闪烁出稳定的白色信号。",
+        "imageUrl": "images/roots/signum-mark/signal.webp"
+      },
+      {
+        "word": "design",
+        "partOfSpeech": "n. / v.",
+        "meaning": "设计；构思；图案；精心规划",
+        "literal": "de-（完整标出）+ signum（标记线条）→ 勾勒蓝图、赋予秩序",
+        "branch": "蓝图构思",
+        "connection": "从一把趁手的陶瓷茶壶到一座会呼吸的绿色建筑，所有好设计都始于在纸上“标定下第一笔清晰意图”。",
+        "example": "Good product design feels effortless the very first time you hold it.",
+        "exampleZh": "优秀的产品设计让你第一次拿在手里就觉得顺手自然。",
+        "imageUrl": "images/roots/signum-mark/design.webp"
+      },
+      {
+        "word": "assign",
+        "partOfSpeech": "v.",
+        "meaning": "分配；指派；布置（作业/任务）",
+        "literal": "ad-（指定给某人）+ signum（标记）→ 划上名字交给你负责",
+        "branch": "传讯指引",
+        "connection": "老师给各小组分工（assignment 作业/任务），或演出前为你分配靠前座位，字面就是“贴上你的名字标记”。",
+        "example": "Each student was assigned a different constellation to sketch.",
+        "exampleZh": "每位同学都被分配了一个不同的星座来绘制。",
+        "imageUrl": "images/roots/signum-mark/assign.webp"
+      },
+      {
+        "word": "signature",
+        "partOfSpeech": "n. / adj.",
+        "meaning": "签名；笔迹；招牌菜/标志性风格",
+        "literal": "sign-（签字标记）+ -ature → 独一无二的个人烙印",
+        "branch": "标记迹象",
+        "connection": "既指画作角落的艺术家签名，也指小馆里最拿手的“招牌菜”（signature dish）——一看就知道出自谁手！",
+        "example": "Warm rosemary focaccia is the small bakery’s signature bread.",
+        "exampleZh": "温热的迷迭香佛卡夏是这家小面包店的招牌面包。",
+        "imageUrl": "images/roots/signum-mark/signature.webp"
+      },
+      {
+        "word": "significant",
+        "partOfSpeech": "adj.",
+        "meaning": "重大的；显著的；意味深长的",
+        "literal": "signum（标志）+ facere（做出）→ 留下清晰印记、分量十足的",
+        "branch": "蓝图构思",
+        "connection": "同时串联了 signum（标记）与 facere（制作）：一件能留下鲜明印记的突破或变化，自然意义非凡。",
+        "example": "Restoring the wetland led to a significant return of migrating cranes.",
+        "exampleZh": "恢复湿地带来了迁徙鹤群数量的显著回升。",
+        "imageUrl": "images/roots/signum-mark/significant.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "sign up",
+        "meaning": "报名参加；注册加入",
+        "origin": "在公开名单上“签下名字记号”（sign）向上登记",
+        "example": "Over forty students signed up for the weekend astronomy walk.",
+        "exampleZh": "四十多位同学报名参加了周末天文夜行。"
+      },
+      {
+        "phrase": "by design",
+        "meaning": "刻意为之；出自精心设计",
+        "origin": "按预先勾勒好的蓝图（design）安排，而非偶然巧合",
+        "example": "The courtyard stays cool in July by design, thanks to shaded arches.",
+        "exampleZh": "得益于遮阳拱廊的刻意设计，庭院在七月依然凉爽。"
+      }
+    ]
+  },
+  {
+    "slug": "finire-end",
+    "title": "划定边界之后诞生的精致与无限",
+    "root": "finis / fin-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "边界、终点、极致（end / boundary / limit）",
+    "coreImage": "终点线前的彩带、用细尺划定清晰边界的定义、没有尽头的璀璨星海",
+    "story": "拉丁语 finis 意思是“边界、终点”。打磨到极致无懈可击的境界叫 fine（精美的、挺好；也指结束争端缴纳的“罚款”）；走到“终点”完成一件事是 finish（结束、润饰）；压轴登场的“最后一场”叫 final（最终的、决赛）；给一个模糊概念“划出清晰边界”（de- + fine），就是 define（定义）；把事物“关在边界之内”（con- + fine）叫 confine（限制）；而打破一切界线、“没有终点”（in- 否定 + finite）的浩瀚无垠，正是 infinite（无限的）！",
+    "words": [
+      {
+        "word": "fine",
+        "partOfSpeech": "adj. / n.",
+        "meaning": "精致的；晴朗的；很好的；罚款",
+        "literal": "拉丁语 finis → 打磨到极致、无须再改的完成品",
+        "branch": "精工极致",
+        "connection": "为什么“好”和“细微”都叫 fine？因为工匠把瓷器或丝线一路打磨到完美终点，就成了 fine art（美术）和 fine sand（细沙）；而结清纠纷的费用便成了“罚款”！",
+        "example": "Fine golden sand slipped softly through our fingers on the quiet beach.",
+        "exampleZh": "细腻的金沙在安静的海滩上从我们指缝间轻柔滑落。",
+        "imageUrl": "images/roots/finire-end/fine.webp"
+      },
+      {
+        "word": "finish",
+        "partOfSpeech": "v. / n.",
+        "meaning": "完成；结束；表面收尾光泽",
+        "literal": "finire → 走到终点画上圆满句号",
+        "branch": "终点收官",
+        "connection": "冲过百米赛道终点线（finish line），合上读完的最后书页，或给木桌刷上最后一层温润清漆，都是圆满收官。",
+        "example": "We cheered loudly as the youngest runner crossed the finish line.",
+        "exampleZh": "当最小的跑者冲过终点线时，我们放声欢呼。",
+        "imageUrl": "images/roots/finire-end/finish.webp"
+      },
+      {
+        "word": "final",
+        "partOfSpeech": "adj. / n.",
+        "meaning": "最后的；最终的；决赛；期末考",
+        "literal": "finis（终点）+ -al → 处于最末尾、一锤定音的",
+        "branch": "终点收官",
+        "connection": "一本书的终章、淘汰赛压轴对决的“决赛”，以及学期末的总结考试，全都是收束全局的 final。",
+        "example": "Both teams played brilliantly in the final match of the tournament.",
+        "exampleZh": "两支队伍在锦标赛的决赛中都发挥得非常出色。",
+        "imageUrl": "images/roots/finire-end/final.webp"
+      },
+      {
+        "word": "define",
+        "partOfSpeech": "v.",
+        "meaning": "下定义；界定边界；勾勒清晰轮廓",
+        "literal": "de-（彻底）+ finis（边界）→ 划清外沿让人一眼看明",
+        "branch": "划定边界",
+        "connection": "想向别人解释一个抽象词？最有效的方法就是“为它划出清清楚楚的边界”（de-fine），说明什么是它、什么不是它！",
+        "example": "A clear example often defines a tricky word better than a long rule.",
+        "exampleZh": "一个清晰的例句往往比冗长的规则更能界定一个难词。",
+        "imageUrl": "images/roots/finire-end/define.webp"
+      },
+      {
+        "word": "infinite",
+        "partOfSpeech": "adj.",
+        "meaning": "无限的；无穷尽的；极大的",
+        "literal": "in-（没有）+ finitus（界线）→ 没有边界与尽头的",
+        "branch": "超越界线",
+        "connection": "夜空中绵延的星群、数学里永不封顶的自然数，以及孩子脑海里天马行空的想象力，都是打破边界的 infinite。",
+        "example": "Standing under a desert night sky gives a quiet sense of infinite space.",
+        "exampleZh": "站在沙漠夜空下，会生出一种面对无限空间的静谧之感。",
+        "imageUrl": "images/roots/finire-end/infinite.webp"
+      },
+      {
+        "word": "confine",
+        "partOfSpeech": "v. / n.",
+        "meaning": "限制；局限在……范围内；禁闭",
+        "literal": "con-（共同围住）+ finis（边界）→ 约束在既定边界以内",
+        "branch": "划定边界",
+        "connection": "把讨论聚焦在核心议题之内，或者一场大雨把露营者暂时“留在帐篷里”，都体现了清晰边界的约束感。",
+        "example": "Let’s confine today’s workshop to sketching three simple icons.",
+        "exampleZh": "让我们把今天工作坊的范围限定在绘制三个简洁图标上。",
+        "imageUrl": "images/roots/finire-end/confine.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in the end",
+        "meaning": "最终；到头来",
+        "origin": "走到旅程终点（end / finis）时见分晓",
+        "example": "Everything felt tangled at first, yet it worked out nicely in the end.",
+        "exampleZh": "起初一切都显得一团乱，但最终还是顺利解决了。"
+      },
+      {
+        "phrase": "fine tune",
+        "meaning": "微调；精雕细琢",
+        "origin": "fine（极致细微）+ tune（调音）→ 做最后最精细的校准",
+        "example": "She spent an hour fine-tuning the lighting on her animation.",
+        "exampleZh": "她花了一小时微调动画里的光影效果。"
+      }
+    ]
+  },
+  {
+    "slug": "parare-ready",
+    "title": "整装待发的筹备、修缮与检阅",
+    "root": "parare (par- / -pair)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "准备、整理、使就绪（to make ready / to arrange）",
+    "coreImage": "出发前收拾妥当的行囊、修补如初的木椅、井然有序的实验仪器",
+    "story": "拉丁语 parare 意思是“提前备好、安排妥当”（注意：与表示“相等成对”的 par / pair / compare 不同源）。出发前“提前备齐”（pre- 预先 + pare）一切物资，就是 prepare（准备）；器物损坏后“重新整修好”（re- 再次 + pair），变成 repair（修理）；把不同物品“各自隔开摆好”（se- 分开 + parate），叫 separate（分开的、分离）；实验室里为做实验“配齐摆好”的成套装置（ad- + paratus）是 apparatus（仪器）；而列队整齐“准备亮相”的盛大游行，正是 parade（游行、检阅）！",
+    "note": "词源辨析：compare（比较）与 pair（一对）源自拉丁语 par（相等），而非 parare（准备）。",
+    "words": [
+      {
+        "word": "prepare",
+        "partOfSpeech": "v.",
+        "meaning": "准备；筹备；配制（饭菜）",
+        "literal": "pre-（提前）+ parare（备好）→ 事先安排妥当",
+        "branch": "提前筹备",
+        "connection": "出发露营前检查帐篷手电、开饭前洗菜切姜，都是把需要的一切“提前理顺就位”。",
+        "example": "We helped prepare fresh dumplings and ginger tea for our guests.",
+        "exampleZh": "我们帮忙为客人们准备了新鲜饺子和姜茶。",
+        "imageUrl": "images/roots/parare-ready/prepare.webp"
+      },
+      {
+        "word": "repair",
+        "partOfSpeech": "v. / n.",
+        "meaning": "修理；修补；修复",
+        "literal": "re-（再次）+ parare（使完好就绪）→ 重新修整恢复可用",
+        "branch": "修缮如初",
+        "connection": "给爆胎的单车补胎、给松动的旧木椅上胶加固，让受损之物“再次进入就绪状态”，这就是 repair。",
+        "example": "Our neighborhood hosts a free café to repair bicycles and lamps.",
+        "exampleZh": "我们社区开办了一家免费修理角，帮大家修自行车和台灯。",
+        "imageUrl": "images/roots/parare-ready/repair.webp"
+      },
+      {
+        "word": "separate",
+        "partOfSpeech": "v. / adj.",
+        "meaning": "分开；隔开；各自的；独立的",
+        "literal": "se-（各自分离）+ parare（安顿整理）→ 分头摆放到各自位置",
+        "branch": "分门别类",
+        "connection": "回收垃圾时把玻璃和纸张分开，或一条清溪把两座村落温柔隔开，都是“各自理顺归位”。",
+        "example": "A winding stone wall separates the vegetable patch from the orchard.",
+        "exampleZh": "一道蜿蜒的石墙把菜畦和果园隔了开来。",
+        "imageUrl": "images/roots/parare-ready/separate.webp"
+      },
+      {
+        "word": "parade",
+        "partOfSpeech": "n. / v.",
+        "meaning": "游行；盛装巡游；检阅",
+        "literal": "西班牙/法语 parada（源自 parare 整装列队）→ 盛装准备展示的队列",
+        "branch": "盛装亮相",
+        "connection": "原本指骑士与乐队在广场上“整装列队接受检阅”，今天演变为节日里花车与彩旗飘扬的欢乐巡游。",
+        "example": "Colorful paper dragons danced down Main Street in the spring parade.",
+        "exampleZh": "五彩斑斓的纸龙在春日游行中沿着主街欢快起舞。",
+        "imageUrl": "images/roots/parare-ready/parade.webp"
+      },
+      {
+        "word": "apparatus",
+        "partOfSpeech": "n.",
+        "meaning": "仪器；成套设备；器械",
+        "literal": "ad-（备齐）+ paratus（准备就绪）→ 为特定任务装配齐整的工具组",
+        "branch": "提前筹备",
+        "connection": "化学课上玻璃烧瓶与冷凝管组成的整套装置，体育馆里的单双杠器械，字面意思就是“全套备妥之物”。",
+        "example": "The chemistry lab unveiled new glass apparatus for water testing.",
+        "exampleZh": "化学实验室启用了用于水质检测的全新玻璃仪器装置。",
+        "imageUrl": "images/roots/parare-ready/apparatus.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "prepare for",
+        "meaning": "为……做准备",
+        "origin": "pre-（提前）+ parare（备齐）→ 提前把行囊与心态备妥",
+        "example": "Runners stretch carefully to prepare for a chilly morning race.",
+        "exampleZh": "跑者们认真拉伸，为清冷的晨跑比赛做准备。"
+      },
+      {
+        "phrase": "beyond repair",
+        "meaning": "无法修复；彻底损坏",
+        "origin": "超出了能“重新修整就绪”（repair）的限度",
+        "example": "Thankfully, the dropped cello was scratched but not beyond repair.",
+        "exampleZh": "幸好摔落的大提琴只是擦伤，并非无法修复。"
+      }
+    ]
+  },
+  {
+    "slug": "legere-gather",
+    "title": "拾穗挑选间读懂世界的智慧",
+    "root": "legere / lect- (lig-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "拾取、挑选、阅读（to gather / to choose / to read）",
+    "coreImage": "把散落贝壳收到一起的收藏盒、从花丛挑出最美一朵的手、朗读分享的讲台",
+    "story": "拉丁语 legere（过去分词 lectus）最初指弯腰“把散落在地上的麦穗与果子一一拾起”。把心爱之物“收到一起”（col- 共同 + lect）是 collect（收集）；把最好的“挑出来”（se- 分开 + lect）叫 select（挑选）；大家投票“选出代表”（e- 向外 + lect）是 elect（选举）；眼睛在纸页上逐字“拾取文字”朗读出来，就有了 lecture（讲座）和“值得一读的传奇” legend（传说）；而善于“在万物之间读懂门道”（inter- 在……之间 + lig）的人，正是 intelligent（聪慧的）！",
+    "words": [
+      {
+        "word": "collect",
+        "partOfSpeech": "v.",
+        "meaning": "收集；收藏；聚集；领取",
+        "literal": "com-（一起）+ legere（拾取）→ 把散落的宝贝聚到一处",
+        "branch": "拾取汇聚",
+        "connection": "漫步海滩捡起纹路各异的鹅卵石，或收集各国邮票——每一次弯腰拾起并收拢，都是 collect。",
+        "example": "She loves to collect vintage botanical postcards from flea markets.",
+        "exampleZh": "她喜欢在跳蚤市场上收集复古植物明信片。",
+        "imageUrl": "images/roots/legere-gather/collect.webp"
+      },
+      {
+        "word": "select",
+        "partOfSpeech": "v. / adj.",
+        "meaning": "挑选；精选；上等的",
+        "literal": "se-（分出）+ legere（拣选）→ 精挑细选单独挑出",
+        "branch": "精挑细选",
+        "connection": "果农从一整筐桃子里挑出最香甜饱满的那几颗，咖啡师挑选当季豆子，都是“分门别类精挑细选”。",
+        "example": "The curator selected twelve sunlit photographs for the main gallery.",
+        "exampleZh": "策展人为主展厅精选了十二张充满阳光的摄影作品。",
+        "imageUrl": "images/roots/legere-gather/select.webp"
+      },
+      {
+        "word": "elect",
+        "partOfSpeech": "v.",
+        "meaning": "选举；推选；决定选择",
+        "literal": "e-（向外）+ legere（挑选）→ 从众人当中投票推选出来",
+        "branch": "精挑细选",
+        "connection": "班级投票选出班长、市民选举市长（election），字面画面就是“把值得信赖的人从人群中挑选出来”。",
+        "example": "Students elected two library ambassadors for the new semester.",
+        "exampleZh": "同学们为新学期选举了两名图书馆大使。",
+        "imageUrl": "images/roots/legere-gather/elect.webp"
+      },
+      {
+        "word": "lecture",
+        "partOfSpeech": "n. / v.",
+        "meaning": "讲座；公开课；讲授",
+        "literal": "拉丁语 lectura → 站在讲台前“逐字诵读并讲解”",
+        "branch": "阅读传承",
+        "connection": "中世纪大学里书本稀缺，教授会捧着珍贵手抄本在课堂上高声“朗读”（legere）并解析，由此演变成了今天的 lecture！",
+        "example": "We attended an inspiring evening lecture on deep-sea coral reefs.",
+        "exampleZh": "我们参加了一场关于深海珊瑚礁的精彩晚间讲座。",
+        "imageUrl": "images/roots/legere-gather/lecture.webp"
+      },
+      {
+        "word": "legend",
+        "partOfSpeech": "n.",
+        "meaning": "传说；传奇人物；地图图例",
+        "literal": "拉丁语 legenda → “值得被反复阅读的故事”",
+        "branch": "阅读传承",
+        "connection": "原本指中世纪代代诵读的英雄传记，如今既指传奇故事，也指地图角落帮你“读懂符号”的图例（map legend）！",
+        "example": "Every coastal village has a favorite legend about an ancient lighthouse.",
+        "exampleZh": "每座海滨村庄都有一个关于古老灯塔的动人传说。",
+        "imageUrl": "images/roots/legere-gather/legend.webp"
+      },
+      {
+        "word": "intelligent",
+        "partOfSpeech": "adj.",
+        "meaning": "聪明的；有才智的；智能的",
+        "literal": "inter-（在……之间）+ legere（识别挑选）→ 能在纷繁线索间读懂联系的",
+        "branch": "洞见智慧",
+        "connection": "什么是真正的智慧？拉丁词源给出了最妙的答案：在看似杂乱的信息之间“读出内在脉络与关键所在”（inter-legere）！",
+        "example": "Octopuses are remarkably intelligent creatures that can solve jar puzzles.",
+        "exampleZh": "章鱼是极其聪明的生物，甚至能解开拧瓶盖的难题。",
+        "imageUrl": "images/roots/legere-gather/intelligent.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "collect one's thoughts",
+        "meaning": "整理思绪；定下心来",
+        "origin": "像弯腰拾穗（collect）一样把飘散的念头重新收拢到一起",
+        "example": "Take a quiet minute to collect your thoughts before stepping on stage.",
+        "exampleZh": "上台前静静花一分钟整理一下思绪。"
+      },
+      {
+        "phrase": "artificial intelligence",
+        "meaning": "人工智能（AI）",
+        "origin": "arti-（技艺造出）+ inter-legere（在万物间读懂规律的智慧）",
+        "example": "Artificial intelligence helps astronomers spot faint exoplanets faster.",
+        "exampleZh": "人工智能帮助天文学家更快发现微弱的系外行星。"
+      }
+    ]
+  },
+  {
+    "slug": "sentire-feel",
+    "title": "沿着感官与心意延伸的知觉之路",
+    "root": "sentire / sens-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "感受、察觉、心意方向（to feel / to perceive / to think）",
+    "coreImage": "灵敏捕捉微风与花香的感官、表达完整心意的一句话、彼此心照不宣的同意",
+    "story": "拉丁语 sentire（词干 sens-）既指五官的“感知”，也指由此生出的“判断与心意”。视觉听觉嗅觉与常识判断都叫 sense（感官、意义）；毫无道理的胡话叫 nonsense（废话、无稽之谈）；把一个完整心意清清楚楚说出来的一段话，就是 sentence（句子，也指法官宣判的“刑罚”）；对细微变化特别敏锐的叫 sensitive（敏感的、体贴的）；大家心意“感到一处去”（con- 共同 + sent）达成许可，是 consent（同意）；而随风飘进鼻尖的那一缕微香，正是 scent（气味、芬芳）！",
+    "words": [
+      {
+        "word": "sense",
+        "partOfSpeech": "n. / v.",
+        "meaning": "感官；感觉；常识；道理；察觉",
+        "literal": "拉丁语 sensus → 身体感知世界与大脑理解意义的能力",
+        "branch": "感知与常理",
+        "connection": "从五官感受（five senses）到幽默感（sense of humor），再到“合情合理”（make sense），核心都在“感知清楚”。",
+        "example": "Tracing a word back to its root image makes total sense immediately.",
+        "exampleZh": "把单词追溯回词根画面，一切立刻就说得通了。",
+        "imageUrl": "images/roots/sentire-feel/sense.webp"
+      },
+      {
+        "word": "sentence",
+        "partOfSpeech": "n. / v.",
+        "meaning": "句子；宣判；判刑",
+        "literal": "拉丁语 sententia → 心中所感所思形成的一句完整判断",
+        "branch": "心意表达",
+        "connection": "为什么“句子”和“宣判”共用一个词？因为古罗马人把法官深思熟虑说出的那句完整“见解”（sententia）既视为语言单位，也视为判决！",
+        "example": "A single vivid sentence can paint an entire autumn afternoon.",
+        "exampleZh": "仅仅一句生动的句子就能勾勒出整个秋日午后。",
+        "imageUrl": "images/roots/sentire-feel/sentence.webp"
+      },
+      {
+        "word": "sensitive",
+        "partOfSpeech": "adj.",
+        "meaning": "敏感的；灵敏的；善解人意的",
+        "literal": "sens-（感知）+ -itive → 对细微信号反应极其敏锐的",
+        "branch": "敏锐察觉",
+        "connection": "轻轻一碰就合拢叶片的含羞草、精准测出微弱光线的镜头传感器，以及总能察觉朋友低落的细心人，都是 sensitive。",
+        "example": "Mimosa leaves are so sensitive that they fold up at a gentle touch.",
+        "exampleZh": "含羞草的叶片非常敏感，轻轻一碰就会合拢。",
+        "imageUrl": "images/roots/sentire-feel/sensitive.webp"
+      },
+      {
+        "word": "consent",
+        "partOfSpeech": "n. / v.",
+        "meaning": "同意；准许；一致赞同",
+        "literal": "con-（共同）+ sentire（感受心意）→ 双方心意相通、点头同意",
+        "branch": "心意表达",
+        "connection": "不是勉强屈从，而是两颗心“感受到同一方向”（con-sent）之后郑重给出的认可与许可。",
+        "example": "Students needed parental consent before joining the overnight field trip.",
+        "exampleZh": "同学们参加过夜野外考察前需要获得家长同意。",
+        "imageUrl": "images/roots/sentire-feel/consent.webp"
+      },
+      {
+        "word": "nonsense",
+        "partOfSpeech": "n.",
+        "meaning": "胡说；无稽之谈；荒谬的话",
+        "literal": "non-（没有）+ sense（道理意义）→ 完全讲不通的奇谈",
+        "branch": "感知与常理",
+        "connection": "爱丽丝梦游仙境里俏皮荒诞的童谣就属于有趣的 nonsense poetry——故意打破常规逻辑让人会心一笑。",
+        "example": "Lewis Carroll turned playful nonsense rhymes into beloved classics.",
+        "exampleZh": "刘易斯·卡罗尔把俏皮荒诞的打油诗变成了深受喜爱的经典。",
+        "imageUrl": "images/roots/sentire-feel/nonsense.webp"
+      },
+      {
+        "word": "scent",
+        "partOfSpeech": "n. / v.",
+        "meaning": "气味；淡雅香气；踪迹",
+        "literal": "经古法语 sentir（闻到、嗅觉感知）→ 空气里飘来的微妙芬芳",
+        "branch": "敏锐察觉",
+        "connection": "原本拼作 sent（与 sense 完全同源），后来人们顺手加上了不发音的 c，专门用来描绘雨后青草、松针与柑橘花清雅的香气！",
+        "example": "Warm rain released the fresh scent of pine needles across the valley.",
+        "exampleZh": "暖雨在山谷间激发出清新的松针香气。",
+        "imageUrl": "images/roots/sentire-feel/scent.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "make sense",
+        "meaning": "讲得通；有道理；合乎情理",
+        "origin": "能被感官与常识清晰理解（sense）",
+        "example": "Once you see the root map, these six words make complete sense.",
+        "exampleZh": "一旦看到词根图谱，这六个词就完全讲得通了。"
+      },
+      {
+        "phrase": "common sense",
+        "meaning": "常识；基本判断力",
+        "origin": "众人共同拥有的基本感知与判断（sense）",
+        "example": "Checking the trail weather forecast is simple outdoor common sense.",
+        "exampleZh": "出门前查看步道天气预报是基本的户外常识。"
+      },
+      {
+        "phrase": "in a sense",
+        "meaning": "在某种意义上；从某种角度说",
+        "origin": "在某一种理解维度（sense）之内成立",
+        "example": "In a sense, every dictionary is a time capsule of human culture.",
+        "exampleZh": "从某种意义上说，每本词典都是人类文化的时间胶囊。"
+      }
+    ]
+  },
+  {
+    "slug": "cadere-fall",
+    "title": "一片落叶与骰子落下时的命运转折",
+    "root": "cadere / cas- (-cid-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "落下、降临、恰逢（to fall / to happen）",
+    "coreImage": "落进掌心的骰子、秋天悄然落下的叶片、意外发生的邂逅与时机",
+    "story": "拉丁语 cadere（过去分词 casus）描绘“轻轻落下、偶然降临”。事情“落定呈现的情形”叫 case（情况、案例）；骰子掷下“恰巧落出”的运气，成了 chance（机会、偶然）；意料之外突然“落到你头上”（ad- + cid）的碰撞，是 accident（意外事故）；平静日常里突然“落入其中”（in- + cid）插进来的一段插曲，叫 incident（事件）；天时地利“恰巧落到一起”（ob- + cas）的宝贵时刻，是 occasion（场合、契机）；而树叶与旧木随着岁月“渐渐衰落下来”（de- 向下 + cay），正是 decay（腐朽、衰减）！",
+    "note": "趣味辨析：表示“箱子、盒套”（如 suitcase）的 case 来自拉丁语 capsa（容器，与 capere 容纳同源），与表示“情况”的 case（cadere 落下）并非同源。",
+    "words": [
+      {
+        "word": "case",
+        "partOfSpeech": "n.",
+        "meaning": "情况；案例；诉讼案件",
+        "literal": "拉丁语 casus → 事情最终“落定”的局面",
+        "branch": "落定局面",
+        "connection": "万一发生某种情况说 in case，无论局势怎样落定都说 in any case，侦探梳理的案件也是摆在眼前的既定局面。",
+        "example": "Bring a light sweater in case the evening breeze turns cool.",
+        "exampleZh": "带件薄毛衣，以防傍晚微风转凉。",
+        "imageUrl": "images/roots/cadere-fall/case.webp"
+      },
+      {
+        "word": "chance",
+        "partOfSpeech": "n. / v.",
+        "meaning": "机会；可能性；偶然碰巧",
+        "literal": "古法语 cheance（源自 cadere）→ 骰子“落下”的点数与机缘",
+        "branch": "机缘巧合",
+        "connection": "古人掷骰子看它怎样落下决定输赢，由此把“偶然降临的好时机”叫作 chance（by chance 碰巧 / take a chance 试一试）。",
+        "example": "By pure chance, we bumped into our old music teacher at the station.",
+        "exampleZh": "纯属巧合，我们在车站偶遇了以前的音乐老师。",
+        "imageUrl": "images/roots/cadere-fall/chance.webp"
+      },
+      {
+        "word": "accident",
+        "partOfSpeech": "n.",
+        "meaning": "意外；事故；偶然之事",
+        "literal": "ad-（朝向）+ cadere（落下）→ 始料未及突然降临的事",
+        "branch": "突发降临",
+        "connection": "并非故意，而是像脚底一滑碰翻牛奶杯那样“意外掉下来”，所以无意间做成某事就说 by accident！",
+        "example": "Many tasty foods, like crispy potato chips, were invented by accident.",
+        "exampleZh": "许多美食，比如脆薯片，都是阴差阳错意外发明的。",
+        "imageUrl": "images/roots/cadere-fall/accident.webp"
+      },
+      {
+        "word": "incident",
+        "partOfSpeech": "n.",
+        "meaning": "事件；小插曲；风波",
+        "literal": "in-（落入其间）+ cadere（降临）→ 插入日常进程里的一段插曲",
+        "branch": "突发降临",
+        "connection": "比 accident 更中性：既可以是一场虚惊小风波，也可以是一次令人忍俊不禁的旅途奇遇插曲。",
+        "example": "The funny seagull incident became the favorite story of our seaside trip.",
+        "exampleZh": "那段搞笑的海鸥小插曲成了我们海边之旅最爱讲的故事。",
+        "imageUrl": "images/roots/cadere-fall/incident.webp"
+      },
+      {
+        "word": "occasion",
+        "partOfSpeech": "n.",
+        "meaning": "特别场合；时机；庆典时刻",
+        "literal": "ob-（迎面）+ casus（降临汇聚）→ 值得纪念的良辰契机",
+        "branch": "机缘巧合",
+        "connection": "毕业典礼、好友久别重逢或中秋赏月，都是时光正好“落到一起”的珍贵 occasion（短语 on occasion 偶尔）。",
+        "example": "Grandpa wore his favorite linen jacket for the graduation occasion.",
+        "exampleZh": "爷爷穿上他最爱的亚麻外套出席了这场毕业盛典。",
+        "imageUrl": "images/roots/cadere-fall/occasion.webp"
+      },
+      {
+        "word": "decay",
+        "partOfSpeech": "v. / n.",
+        "meaning": "腐烂；衰落；逐渐衰退；衰变",
+        "literal": "de-（向下）+ cadere（坠落）→ 随时间一点点垮塌分解",
+        "branch": "岁月落幕",
+        "connection": "森林里倒下的老树干慢慢分解回归泥土滋养新芽，牙齿不认真刷也会蛀坏（tooth decay），物理里还指放射性衰变。",
+        "example": "Fallen logs slowly decay and nourish mushrooms on the forest floor.",
+        "exampleZh": "倒下的木头慢慢分解腐朽，滋养着林地上的蘑菇。",
+        "imageUrl": "images/roots/cadere-fall/decay.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in case",
+        "meaning": "万一；以防",
+        "origin": "预先考虑某种可能“落定”的情况（case）",
+        "example": "Write down the bus route in case your phone runs out of battery.",
+        "exampleZh": "把公交路线记下来，以防手机没电。"
+      },
+      {
+        "phrase": "by chance",
+        "meaning": "偶然地；碰巧",
+        "origin": "如骰子落下（chance）般出于纯然巧合",
+        "example": "We discovered this quiet bookshop completely by chance.",
+        "exampleZh": "我们完全是碰巧发现了这家安静的书店。"
+      },
+      {
+        "phrase": "by accident",
+        "meaning": "无意间；意外地",
+        "origin": "非刻意安排，而是意外降临（accident）",
+        "example": "She discovered a lovely mint shade by mixing two paints by accident.",
+        "exampleZh": "她无意间把两种颜料混在一起，调出了一种迷人的薄荷色。"
+      }
+    ]
+  },
+  {
+    "slug": "claudere-close",
+    "title": "轻轻一关门分出的屋里与屋外",
+    "root": "claudere / claus- (-clud-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "关闭、合拢、围起（to close / to shut）",
+    "coreImage": "轻轻合上的木门、把大家温暖请进门里的包含、关上书卷得出的结论",
+    "story": "拉丁语 claudere（过去分词 clausus）就是“关上门、合拢”。直接经古法语进入英语成了最高频词 close（关闭、亲近的）；把人或条目“关进里面一起带上”（in- 向内 + clude），就是 include（包含、包括）；把不合适的一项“关在门外”（ex- 向外 + clude），是 exclude（排除）；把整场讨论“完整合拢收尾”（con- 全部 + clude），叫 conclude（总结、得出结论）；家里关上门收纳衣物的“小密室”是 closet（壁橱）；而文法与合同里自成一格“闭合收束”的句子段落，正是 clause（从句、条款）！",
+    "words": [
+      {
+        "word": "close",
+        "partOfSpeech": "v. / adj.",
+        "meaning": "关闭；结束；亲近的；接近的",
+        "literal": "拉丁语 clausus → 合拢没有缝隙",
+        "branch": "合拢与亲近",
+        "connection": "两扇门越关越紧，缝隙就越来越小——所以动词“关闭”（/kloʊz/）与形容词“距离很近、关系亲密”（/kloʊs/）竟然源自同一个画面！",
+        "example": "Please close the wooden shutters before the summer thunderstorm arrives.",
+        "exampleZh": "夏日雷阵雨到来前请关上木百叶窗。",
+        "imageUrl": "images/roots/claudere-close/close.webp"
+      },
+      {
+        "word": "include",
+        "partOfSpeech": "v.",
+        "meaning": "包含；包括；把……算在内",
+        "literal": "in-（向里面）+ claudere（关拢）→ 一起收进门里",
+        "branch": "门里与门外",
+        "connection": "一份博物馆通票“包含”特展与讲解器，团队聚会记得把新同学也热心“请进圈里”（include everyone）。",
+        "example": "The picnic basket includes sourdough bread, ripe figs, and iced tea.",
+        "exampleZh": "野餐篮里装着酸面包、熟无花果和冰茶。",
+        "imageUrl": "images/roots/claudere-close/include.webp"
+      },
+      {
+        "word": "exclude",
+        "partOfSpeech": "v.",
+        "meaning": "排除；把……拒之门外；不包括",
+        "literal": "ex-（向外）+ claudere（关闭）→ 挡在门外不算在内",
+        "branch": "门里与门外",
+        "connection": "做实验时剔除干扰数据、制定无过敏原菜单时“排除”坚果，字面画面就是礼貌地请它留在门外。",
+        "example": "The nut-free recipe excludes almonds so every classmate can enjoy it.",
+        "exampleZh": "这份无坚果食谱排除了杏仁，好让每位同学都能放心品尝。",
+        "imageUrl": "images/roots/claudere-close/exclude.webp"
+      },
+      {
+        "word": "conclude",
+        "partOfSpeech": "v.",
+        "meaning": "总结；得出结论；圆满结束",
+        "literal": "con-（全部合拢）+ claudere（关闭）→ 把所有线索收束定论",
+        "branch": "合拢收官",
+        "connection": "听完所有证据后合上笔记本说出结论（in conclusion），或一场音乐会在热烈的返场曲中“落下帷幕”，都是漂亮的收束。",
+        "example": "The festival concluded with a lantern walk along the quiet river.",
+        "exampleZh": "这场艺术节在静谧河畔的提灯漫步中圆满落幕。",
+        "imageUrl": "images/roots/claudere-close/conclude.webp"
+      },
+      {
+        "word": "closet",
+        "partOfSpeech": "n.",
+        "meaning": "壁橱；衣帽间；小储藏室",
+        "literal": "close（关合空间）+ -et（小巧）→ 关上门的小房间",
+        "branch": "合拢与亲近",
+        "connection": "中世纪指国王或学者关上门独处读书思考的“私密小书房”，后来演变为家里收纳外套与被褥的整洁壁橱。",
+        "example": "She tucked the winter blankets neatly on the top shelf of the closet.",
+        "exampleZh": "她把冬被整齐地收进了壁橱最上层的搁板。",
+        "imageUrl": "images/roots/claudere-close/closet.webp"
+      },
+      {
+        "word": "clause",
+        "partOfSpeech": "n.",
+        "meaning": "条款；从句；分句",
+        "literal": "拉丁语 clausula → 意思完整收束的一小节语句",
+        "branch": "合拢收官",
+        "connection": "无论是法律合同里单独编号的一条约定，还是英语语法里的定语从句（relative clause），都是一个自带主谓、收尾清晰的独立小单元。",
+        "example": "Always read every tiny clause before signing a rental agreement.",
+        "exampleZh": "签署租房协议前一定要逐条读清每一个细小条款。",
+        "imageUrl": "images/roots/claudere-close/clause.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "in conclusion",
+        "meaning": "总而言之；最后",
+        "origin": "con-clude（全部合拢收束）→ 把所有论点收尾归总",
+        "example": "In conclusion, seeing root connections makes vocabulary stick naturally.",
+        "exampleZh": "总而言之，看见词根联系能让词汇自然牢记于心。"
+      },
+      {
+        "phrase": "close to",
+        "meaning": "接近；亲近；几乎",
+        "origin": "两扇门合拢（close）时几乎没有缝隙的近距离",
+        "example": "Our trail came close to a calm emerald alpine lake.",
+        "exampleZh": "我们的步道走近了一片宁静的翠绿高山湖泊。"
+      }
+    ]
+  },
+  {
+    "slug": "solvere-loosen",
+    "title": "解开死结后迎来的豁然与自由",
+    "root": "solvere / solut- (PIE *lewh₁-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "解开、松绑、释放（to loosen / to untie）",
+    "coreImage": "把缠绕的绳结轻松解开、盐粒在温水里化开消融、挣脱一切束缚的彻底自由",
+    "story": "拉丁语 solvere 源自 se-（分开）+ *lewh₁-（松开，与英语原生词 loose“松散的”竟然同根！）。把一团乱麻似的数学谜题像解绳结一样“解开”，就是 solve（解决）；解开之后得到的答案或把糖融化在水里的液体，都叫 solution（解决方案、溶液）；把纠结一遍遍“彻底理顺解开”（re- 加强 + solve）下定决心，是 resolve（决心、化解）；让固体在水中“四散化开”（dis- 分散 + solve），叫 dissolve（溶解）；而彻底“松开一切限制与条件”（ab- 脱离 + solute），正是 absolute（绝对的、完全的）！",
+    "note": "跨语支彩蛋：英语本土词 loose（松开，源自古诺尔斯语 lauss）与拉丁词根 solvere 里的 -lu- 出自同一原始印欧词根 *lewh₁-（解绑、释放）！",
+    "words": [
+      {
+        "word": "solve",
+        "partOfSpeech": "v.",
+        "meaning": "解决；解答；破解",
+        "literal": "拉丁语 solvere → 把缠紧的绳结解开",
+        "branch": "解结破题",
+        "connection": "难题就像打了死结的鞋带，耐心地找准线头轻轻一抽，谜团随之松开——这就是 solve 最生动的画面。",
+        "example": "Working together helped the team solve the tricky geometry riddle.",
+        "exampleZh": "齐心协力帮团队解开了那道棘手的几何谜题。",
+        "imageUrl": "images/roots/solvere-loosen/solve.webp"
+      },
+      {
+        "word": "solution",
+        "partOfSpeech": "n.",
+        "meaning": "解决办法；答案；溶液",
+        "literal": "solut-（解开、化开）+ -ion → 难题解开的答案或物质化开的液体",
+        "branch": "解结破题",
+        "connection": "为什么数学里的“答案”和化学里的“盐水溶液”都叫 solution？因为两者都是把原本板结的一团彻底“化开理顺”！",
+        "example": "Adding a sheltered bike rack was a simple solution for the crowded entryway.",
+        "exampleZh": "增设一个遮雨自行车架是解决入口拥挤的简单方案。",
+        "imageUrl": "images/roots/solvere-loosen/solution.webp"
+      },
+      {
+        "word": "resolve",
+        "partOfSpeech": "v. / n.",
+        "meaning": "化解（分歧）；下定决心；毅力",
+        "literal": "re-（彻底）+ solvere（解开）→ 把纠葛解开、把犹豫放下定下心",
+        "branch": "决心化解",
+        "connection": "朋友间坦诚沟通化解误会叫 resolve a conflict，新年写下心愿清单坚定执行叫 New Year’s resolution。",
+        "example": "An honest chat over tea quickly resolved their scheduling mix-up.",
+        "exampleZh": "喝着茶坦诚聊了一会儿，很快化解了他们的日程误会。",
+        "imageUrl": "images/roots/solvere-loosen/resolve.webp"
+      },
+      {
+        "word": "absolute",
+        "partOfSpeech": "adj.",
+        "meaning": "绝对的；完全的；无条件的",
+        "literal": "ab-（完全脱离）+ solutus（松开束缚）→ 毫无条件牵绊、纯粹彻底的",
+        "branch": "彻底释放",
+        "connection": "物理里的“绝对零度”（absolute zero）与日常里满口赞叹的“完全正确”（absolutely!），都带着这份不受局限的彻底感。",
+        "example": "At midnight, absolute silence settled over the snow-covered valley.",
+        "exampleZh": "午夜时分，白雪覆盖的山谷归于彻底的宁静。",
+        "imageUrl": "images/roots/solvere-loosen/absolute.webp"
+      },
+      {
+        "word": "dissolve",
+        "partOfSpeech": "v.",
+        "meaning": "溶解；融化；消散；解散",
+        "literal": "dis-（四散分开）+ solvere（松解）→ 颗粒松开均匀融进水里",
+        "branch": "化开消融",
+        "connection": "一勺蜂蜜在热茶里慢慢旋转消失，清晨的薄雾在阳光下逐渐散去，都展现出温柔消融的画面。",
+        "example": "Stir the warm lemonade until every crystal of honey dissolves smoothly.",
+        "exampleZh": "搅拌温柠檬水，直到每一粒蜂蜜晶体都顺滑融化。",
+        "imageUrl": "images/roots/solvere-loosen/dissolve.webp"
+      },
+      {
+        "word": "loose",
+        "partOfSpeech": "adj. / v.",
+        "meaning": "松散的；宽松的；未系紧的；释放",
+        "literal": "古诺尔斯语 lauss（同源 PIE *lewh₁-）→ 解开束缚、轻松舒展的",
+        "branch": "彻底释放",
+        "connection": "和 solve、solution 隔着千年语支依然是一家子！穿一件宽松舒适的亚麻外套，或把系紧的丝带松一松，都是这份自在的松弛感。",
+        "example": "A loose linen shirt feels wonderfully breezy on humid summer afternoons.",
+        "exampleZh": "宽松的亚麻衬衫在闷热的夏日午后穿起来格外透气。",
+        "imageUrl": "images/roots/solvere-loosen/loose.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "at loose ends",
+        "meaning": "无所事事；闲着没着落",
+        "origin": "源自航海——船上散开没系牢的绳头（loose ends）四处晃荡",
+        "example": "With the exams finished early, he felt pleasantly at loose ends.",
+        "exampleZh": "考试提前结束了，他难得惬意地清闲下来。"
+      },
+      {
+        "phrase": "tie up loose ends",
+        "meaning": "收尾收口；把遗留细节处理妥当",
+        "origin": "把散落的绳头（loose ends）全部系整齐，画上圆满句号",
+        "example": "Let’s spend Friday afternoon tying up loose ends before our trip.",
+        "exampleZh": "我们周五下午把出发前剩下的零星收尾工作都处理妥当吧。"
+      }
+    ]
+  },
+  {
+    "slug": "regere-rule",
+    "title": "一把直尺划出的正直、规律与疆域",
+    "root": "regere / rect- (PIE *h₃reǵ-)",
+    "originLanguage": "拉丁语与原始印欧语 Latin / PIE",
+    "category": "拉丁源头",
+    "coreMeaning": "拉直、引导、治理（to keep straight / to guide / to rule）",
+    "coreImage": "笔直的木尺、校准到正轨的指南针、秩序井然的城邦疆域",
+    "story": "原始印欧语 *h₃reǵ- 的画面极其干净——“拉直、朝正前方笔直伸展”。它在本土古英语里长成了 right（正确的、权利、右边）；走进拉丁语 regere（拉直、治理），由“直尺”（regula）演化出 rule（规则、尺子）与 regular（规律的、常规的）；把歪斜的线条“全部扶正”（com- + rect）就是 correct（正确的、纠正）；“笔直引向目标”（di- + rect）叫 direct（直接的、导演）；由统治者划定治理的一方土地是 region（地区）；而拉丁语 rex（国王——“引路扶正者”）经法语柔和化，成了尊贵的 royal（皇家的）！",
+    "note": "印欧同源奇观：英语原生词 right、法语回流词 royal / rule，以及拉丁学术词 regular / correct / direct / region 全部长在“拉直引导”（*h₃reǵ-）这一棵大树上！",
+    "words": [
+      {
+        "word": "regular",
+        "partOfSpeech": "adj.",
+        "meaning": "规律的；定期的；常规的；匀称的",
+        "literal": "regula（直尺、准绳）+ -ar → 遵循稳定准绳与节律的",
+        "branch": "准绳规律",
+        "connection": "每天早起规律散步、每十五分钟一班的定时渡轮，以及几何学里边角匀称的正多边形（regular polygon），都按着一把稳稳的尺子运行。",
+        "example": "A regular sleep schedule makes morning focus feel effortless.",
+        "exampleZh": "规律的作息时间表让清晨集中注意力变得毫不费力。",
+        "imageUrl": "images/roots/regere-rule/regular.webp"
+      },
+      {
+        "word": "correct",
+        "partOfSpeech": "adj. / v.",
+        "meaning": "正确的；恰当的；纠正；批改",
+        "literal": "com-（彻底）+ rectus（笔直）→ 把歪斜之处完全扶直摆正",
+        "branch": "扶正校准",
+        "connection": "修剪小树苗帮它长直、批改作业把写偏的公式改回正轨，英语里的“正确”本质上就是“笔直不偏”。",
+        "example": "The compass helped us correct our bearing before crossing the meadow.",
+        "exampleZh": "指南针帮助我们在穿过草地前校准了前进方位。",
+        "imageUrl": "images/roots/regere-rule/correct.webp"
+      },
+      {
+        "word": "direct",
+        "partOfSpeech": "adj. / v.",
+        "meaning": "直接的；直达的；指引；执导",
+        "literal": "dis-（完全）+ rectus（拉直）→ 毫不绕弯、笔直指向目标",
+        "branch": "笔直指引",
+        "connection": "直达列车不绕弯路（direct train），电影导演（director）在片场统筹镜头方向，给迷路游客指路也叫 give directions。",
+        "example": "A new direct ferry connects the harbor directly to the lighthouse island.",
+        "exampleZh": "一班新的直达渡轮把海港直接连通到灯塔小岛。",
+        "imageUrl": "images/roots/regere-rule/direct.webp"
+      },
+      {
+        "word": "region",
+        "partOfSpeech": "n.",
+        "meaning": "地区；区域；地带",
+        "literal": "拉丁语 regio → 拉直线条划定出来的疆域范围",
+        "branch": "治理疆域",
+        "connection": "古罗马测量官先在地图上拉出笔直界线，再划定归属治理的一片山川平原，这就是今天的“地区、气候带”。",
+        "example": "This sunny coastal region is famous for olive groves and pottery.",
+        "exampleZh": "这片阳光充沛的沿海地区以橄榄林和陶器闻名。",
+        "imageUrl": "images/roots/regere-rule/region.webp"
+      },
+      {
+        "word": "royal",
+        "partOfSpeech": "adj.",
+        "meaning": "皇家的；王室的；盛大尊贵的",
+        "literal": "拉丁语 regalis（源自 rex 国王“扶正引路者”）经法语变为 royal",
+        "branch": "治理疆域",
+        "connection": "古代国王被称为“为城邦把正方向的人”（rex），经古法语柔化拼写后成了 royal（皇家植物园 Royal Botanic Gardens）。",
+        "example": "Peacocks strolled calmly across the lawns of the historic royal garden.",
+        "exampleZh": "孔雀在历史悠久的皇家花园草坪上悠闲漫步。",
+        "imageUrl": "images/roots/regere-rule/royal.webp"
+      },
+      {
+        "word": "rule",
+        "partOfSpeech": "n. / v.",
+        "meaning": "规则；尺子；惯例；统治",
+        "literal": "拉丁语 regula → 木匠手里的那把直尺",
+        "branch": "准绳规律",
+        "connection": "为什么“尺子”（ruler）和“规则/统治者”（rule / ruler）是同一个词？因为公平的规则就像一把透明直尺，衡量每个人都不偏不倚！",
+        "example": "A simple rule of thumb is to pack layers for mountain weather.",
+        "exampleZh": "一条简单的经验法则是山区出行要多带几层衣物。",
+        "imageUrl": "images/roots/regere-rule/rule.webp"
+      },
+      {
+        "word": "right",
+        "partOfSpeech": "adj. / n. / adv.",
+        "meaning": "正确的；正当的；权利；右边；恰好",
+        "literal": "古英语 riht（同源 PIE *h₃reǵ-）→ 笔直端正、不偏不倚",
+        "branch": "扶正校准",
+        "connection": "英语里最常用的本土词之一，竟与拉丁语 rect-（correct / direct）出自同一远古祖先：笔直的就是“正确的”，正理所在就是每个人的“权利”！",
+        "example": "Turn right at the stone fountain and you will see the bookshop right away.",
+        "exampleZh": "在石喷泉处右转，你马上就会看见那家书店。",
+        "imageUrl": "images/roots/regere-rule/right.webp"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "rule of thumb",
+        "meaning": "经验法则；实用大致原则",
+        "origin": "过去木匠与裁缝常用拇指宽度当作随身小直尺（rule）来粗略丈量",
+        "example": "As a rule of thumb, water potted herbs when the topsoil feels dry.",
+        "exampleZh": "根据经验法则，表层土壤摸起来发干时就该给盆栽香草浇水了。"
+      },
+      {
+        "phrase": "right away",
+        "meaning": "立刻；马上",
+        "origin": "right（笔直不绕弯）+ away（立刻动身）→ 直线出发毫不耽搁",
+        "example": "I spotted the shared root right away when I saw the two pictures.",
+        "exampleZh": "看到这两张插图时，我立刻认出了它们共同的词根。"
+      },
+      {
+        "phrase": "as a rule",
+        "meaning": "通常；一般来说；照例",
+        "origin": "遵循一贯的准绳与惯例（rule）",
+        "example": "As a rule, the coastal wind picks up around four in the afternoon.",
+        "exampleZh": "通常来说，海风会在下午四点左右变大。"
       }
     ]
   }

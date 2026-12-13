@@ -1,12 +1,12 @@
 import { escapeHtml, ICONS } from './icons.js';
 
-const VIEW_W = 1120;
-const VIEW_H = 740;
+const VIEW_W = 1180;
+const VIEW_H = 780;
 const CX = VIEW_W / 2;
 const CY = VIEW_H / 2 + 8;
 
-const DOMAIN_RX = 345;
-const DOMAIN_RY = 212;
+const DOMAIN_RX = 365;
+const DOMAIN_RY = 224;
 
 function rad(deg) {
   return (deg * Math.PI) / 180;
@@ -110,19 +110,37 @@ export function computeAtlasLayout(atlas, families) {
       let y = dcy;
       if (n <= 6) {
         const a = baseAngle + (idx / n) * Math.PI * 2 + 0.35;
-        const r = 74 + (idx % 2 === 0 ? 12 : -6);
-        x = dcx + Math.cos(a) * (r * 1.14);
-        y = dcy + Math.sin(a) * (r * 0.84);
-      } else {
-        if (idx === 0) {
-          x = dcx;
-          y = dcy;
+        const r = 76 + (idx % 2 === 0 ? 12 : -6);
+        x = dcx + Math.cos(a) * (r * 1.15);
+        y = dcy + Math.sin(a) * (r * 0.86);
+      } else if (n <= 10) {
+        const innerCount = Math.min(3, Math.floor(n / 3));
+        const outerCount = n - innerCount;
+        if (idx < innerCount) {
+          const a = baseAngle + (idx / innerCount) * Math.PI * 2 + 0.3;
+          x = dcx + Math.cos(a) * 44;
+          y = dcy + Math.sin(a) * 32;
         } else {
-          const ringCount = n - 1;
-          const a = baseAngle + ((idx - 1) / ringCount) * Math.PI * 2 + 0.25;
-          const r = 82 + (idx % 2 === 0 ? 10 : -5);
+          const j = idx - innerCount;
+          const a = baseAngle + (j / outerCount) * Math.PI * 2 + 0.15;
+          const r = 92 + (j % 2 === 0 ? 10 : -4);
+          x = dcx + Math.cos(a) * (r * 1.15);
+          y = dcy + Math.sin(a) * (r * 0.84);
+        }
+      } else {
+        // Larger domains (11-16 roots): 4-node inner ring + outer staggered ring
+        const innerCount = 4;
+        const outerCount = n - innerCount;
+        if (idx < innerCount) {
+          const a = baseAngle + (idx / innerCount) * Math.PI * 2 + Math.PI / 4;
+          x = dcx + Math.cos(a) * 48;
+          y = dcy + Math.sin(a) * 36;
+        } else {
+          const j = idx - innerCount;
+          const a = baseAngle + (j / outerCount) * Math.PI * 2 + 0.12;
+          const r = 102 + (j % 2 === 0 ? 12 : -6);
           x = dcx + Math.cos(a) * (r * 1.18);
-          y = dcy + Math.sin(a) * (r * 0.86);
+          y = dcy + Math.sin(a) * (r * 0.84);
         }
       }
 
@@ -1000,32 +1018,39 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
       a.word.localeCompare(b.word),
   );
 
-  // Place words on two concentric golden-ratio rings so labels never overlap
+  // Place words on three concentric rings when > 55 words participate so labels remain super legible
   const innerNodes = wordNodes.filter((n) => n.degree >= 2);
-  const outerNodes = wordNodes.filter((n) => n.degree < 2);
+  const restNodes = wordNodes.filter((n) => n.degree < 2);
+  const midNodes = restNodes.filter((_, i) => i % 2 === 0);
+  const outerNodes = restNodes.filter((_, i) => i % 2 === 1);
 
   const positioned = new Map();
   innerNodes.forEach((node, i) => {
     const a = (i / Math.max(1, innerNodes.length)) * Math.PI * 2 - Math.PI / 2;
-    const rx = 205;
-    const ry = 132;
     positioned.set(node.key, {
       ...node,
-      x: cx + Math.cos(a) * rx,
-      y: cy + Math.sin(a) * ry,
+      x: cx + Math.cos(a) * 188,
+      y: cy + Math.sin(a) * 118,
       ring: 'inner',
     });
   });
 
-  outerNodes.forEach((node, i) => {
-    const a = (i / Math.max(1, outerNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.08;
-    const stagger = i % 2 === 0 ? 1.0 : 0.86;
-    const rx = 455 * stagger;
-    const ry = 278 * stagger;
+  midNodes.forEach((node, i) => {
+    const a = (i / Math.max(1, midNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.05;
     positioned.set(node.key, {
       ...node,
-      x: cx + Math.cos(a) * rx,
-      y: cy + Math.sin(a) * ry,
+      x: cx + Math.cos(a) * 336,
+      y: cy + Math.sin(a) * 204,
+      ring: 'mid',
+    });
+  });
+
+  outerNodes.forEach((node, i) => {
+    const a = (i / Math.max(1, outerNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.12;
+    positioned.set(node.key, {
+      ...node,
+      x: cx + Math.cos(a) * 474,
+      y: cy + Math.sin(a) * 288,
       ring: 'outer',
     });
   });
