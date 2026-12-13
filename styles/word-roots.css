@@ -3769,3 +3769,227 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ==========================================================================
+   Origin-Grouped Multi-Sense & Multi-Origin (Homonymy) Panels
+   ========================================================================== */
+
+.origin-senses-panel {
+  border-radius: 15px;
+  border: 1px solid #dae6bf;
+  background: #f4f8e8;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.origin-senses-panel.is-multi-origin {
+  border-color: #e6c786;
+  background: #fff9eb;
+}
+
+.origin-senses-header {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: #3b633c;
+}
+
+.origin-senses-panel.is-multi-origin .origin-senses-header {
+  color: #9e6312;
+}
+
+.origin-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.origin-group {
+  padding: 9px 11px;
+  border-radius: 11px;
+  background: #fffef9;
+  border: 1px solid #e1e9d5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.origin-group.is-other-root,
+.origin-group.is-unlinked-root {
+  border-left: 3px solid #d99b26;
+}
+
+.origin-group.is-current-root {
+  border-left: 3px solid #2b6e4d;
+}
+
+.origin-group-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.origin-index {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #183d35;
+  color: #cef579;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.origin-group.is-other-root .origin-index,
+.origin-group.is-unlinked-root .origin-index {
+  background: #d99b26;
+  color: #fffef9;
+}
+
+.origin-group-head strong {
+  color: #163a31;
+  font-size: 12.5px;
+}
+
+.origin-jump-link {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  color: #215943;
+}
+
+.origin-jump-link:hover {
+  text-decoration: underline;
+}
+
+.origin-sense-items {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #365043;
+}
+
+.origin-sense-items li b {
+  color: #163a31;
+  margin-right: 6px;
+}
+
+.origin-sense-items li span {
+  font-size: 12px;
+  color: #5c7366;
+}
+
+/* Star Map Inspector Dark Mode Multi-Origin Box */
+.inspector-origins-box {
+  padding: 10px 12px;
+  border-radius: 13px;
+  background: rgba(206, 245, 121, 0.09);
+  border: 1px solid rgba(206, 245, 121, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inspector-origins-box.is-multi {
+  background: rgba(245, 199, 107, 0.1);
+  border-color: rgba(245, 199, 107, 0.36);
+}
+
+.inspector-origins-title {
+  font-size: 11px;
+  font-weight: 800;
+  color: #cef579;
+}
+
+.inspector-origins-box.is-multi .inspector-origins-title {
+  color: #f5c76b;
+}
+
+.inspector-origin-item strong {
+  display: block;
+  font-size: 11.5px;
+  color: #fffef9;
+  margin-bottom: 3px;
+}
+
+.inspector-origin-item ul {
+  margin: 0;
+  padding-left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #c2d7ca;
+}
+
+.inspector-origin-item li b {
+  color: #e6f6bd;
+}
+
+/* All Words Ledger Origin-Grouped Senses */
+.multi-origin-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fdf0d2;
+  border: 1px solid #e6c373;
+  color: #8a5b0c;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.ledger-senses-list {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ledger-sense-row {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #3d5649;
+}
+
+.ledger-sense-row b {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #183d35;
+  color: #cef579;
+  font-size: 10px;
+  margin-right: 5px;
+}
+
+.ledger-sense-row em {
+  font-style: normal;
+  font-weight: 700;
+  color: #163a31;
+  margin-right: 4px;
+}
+
+.ledger-sense-single {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #546c5f;
+}
+
+.ledger-reason-chip.is-multi-chip {
+  background: #e9f5ca;
+  border-color: #9ec26a;
+  color: #163a31;
+}
+
+.ledger-reason-chip.is-multi-chip.is-active {
+  background: #183d35;
+  border-color: #183d35;
+  color: #cef579;
+}

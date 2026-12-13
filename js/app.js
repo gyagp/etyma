@@ -45,6 +45,7 @@ const state = {
   atlas: null,
   membership: null,
   wordStatus: null,
+  wordSenses: {},
   wordIndex: new Map(),
   allCatalogWords: [],
   coreCatalogWords: [],
@@ -498,6 +499,7 @@ function renderStarMapProps(fullView) {
   return {
     atlas: state.atlas,
     families: state.families,
+    wordSenses: state.wordSenses,
     mode: state.mapMode,
     activeDomain: state.mapDomain,
     activeSubId: state.mapSubId,
@@ -705,11 +707,13 @@ function getFilteredLedgerWords() {
     if (sf === 'in-map' && info.status !== 'in-map') continue;
     if (sf === 'excluded' && info.status !== 'excluded') continue;
     if (sf === 'pending' && info.status !== 'pending') continue;
+    if (sf === 'multi-origin' && !state.wordSenses[word]?.multiOrigin) continue;
     if (
       sf !== 'all' &&
       sf !== 'in-map' &&
       sf !== 'excluded' &&
       sf !== 'pending' &&
+      sf !== 'multi-origin' &&
       info.code !== sf
     ) {
       continue;
@@ -817,8 +821,16 @@ function renderWordsLedgerPage() {
       </div>
 
       <!-- Fine-grained Exclusion Reason Filter Chips -->
-      <div class="ledger-reason-bar" aria-label="按未入图原因细分筛选">
-        <span class="small muted">细化原因：</span>
+      <div class="ledger-reason-bar" aria-label="按未入图原因或一词多源筛选">
+        <span class="small muted">快捷筛选：</span>
+        <button
+          type="button"
+          class="ledger-reason-chip is-multi-chip ${state.wordsStatusFilter === 'multi-origin' ? 'is-active' : ''}"
+          data-words-status="multi-origin"
+          title="展示不同历史来源碰巧同形的多源词（如 file / bank / case / bear / date / ring）"
+        >
+          ✦ 一词多源辨析（${Object.values(state.wordSenses).filter((e) => e.multiOrigin).length}）
+        </button>
         ${['func', 'abbrev', 'onomat', 'proper', 'loan', 'obscure']
           .map((code) => {
             const meta = reasons[code];
@@ -934,7 +946,17 @@ function renderWordsLedgerTable() {
                   <td class="ledger-reason-cell">
                     ${
                       info.family
-                        ? `<span class="ledger-root-tag" style="--dom-color:${info.domain?.color || '#183d35'}">${escapeHtml(info.family.root)}</span> ${escapeHtml(info.family.coreMeaning)}`
+                        ? `
+                      <div>
+                        <span class="ledger-root-tag" style="--dom-color:${info.domain?.color || '#183d35'}">${escapeHtml(info.family.root)}</span>
+                        ${escapeHtml(info.family.coreMeaning)}
+                        ${
+                          state.wordSenses[word]?.multiOrigin
+                            ? `<span class="multi-origin-pill" title="该拼写来自多个独立历史词源">多源同形 (${state.wordSenses[word].origins.length} 源)</span>`
+                            : ''
+                        }
+                      </div>
+                      ${renderCompactLedgerSenses(word)}`
                         : escapeHtml(info.reason)
                     }
                   </td>
@@ -1266,6 +1288,87 @@ function renderFamilyGrid(visibleFamilies) {
   `;
 }
 
+function renderCompactLedgerSenses(word) {
+  const entry = state.wordSenses[normalizeWord(word)];
+  if (!entry || !entry.origins?.length) return '';
+  if (entry.multiOrigin) {
+    return `
+      <div class="ledger-senses-list">
+        ${entry.origins
+          .map(
+            (o, idx) => `
+          <div class="ledger-sense-row">
+            <b>源 ${idx + 1}</b>
+            <em>${escapeHtml(o.root)}</em>
+            <span>→ ${escapeHtml(o.senses.map((s) => s.meaning).join('；'))}</span>
+          </div>`,
+          )
+          .join('')}
+      </div>
+    `;
+  }
+  const primary = entry.origins[0];
+  return `<div class="ledger-sense-single">常见义：${escapeHtml(primary.senses.map((s) => s.meaning).join('；'))}</div>`;
+}
+
+function renderOriginGroupedSenses(item, family) {
+  const lw = normalizeWord(item.word);
+  const entry = item.origins
+    ? { multiOrigin: Boolean(item.multiOrigin), origins: item.origins }
+    : state.wordSenses[lw];
+
+  if (entry && entry.origins?.length) {
+    return `
+      <div class="origin-senses-panel ${entry.multiOrigin ? 'is-multi-origin' : ''}">
+        <div class="origin-senses-header">
+          <span>${
+            entry.multiOrigin
+              ? `✦ 一词多源辨析（共 ${entry.origins.length} 个独立词源）`
+              : '✦ 同源多义脉络（按本源引申归类）'
+          }</span>
+        </div>
+        <div class="origin-groups">
+          ${entry.origins
+            .map(
+              (orig, idx) => `
+            <div class="origin-group ${orig.slug === family.slug ? 'is-current-root' : orig.slug ? 'is-other-root' : 'is-unlinked-root'}">
+              <div class="origin-group-head">
+                <span class="origin-index">${entry.multiOrigin ? `词源 ${idx + 1}` : '本源'}</span>
+                <strong>${escapeHtml(orig.root)}</strong>
+                ${
+                  orig.slug && orig.slug !== family.slug
+                    ? `<a class="origin-jump-link" href="#/roots/${escapeHtml(orig.slug)}">前往该词族 →</a>`
+                    : ''
+                }
+              </div>
+              <ul class="origin-sense-items">
+                ${orig.senses
+                  .map(
+                    (s) => `
+                  <li>
+                    <b>${escapeHtml(s.meaning)}</b>
+                    <span>${escapeHtml(s.path)}</span>
+                  </li>`,
+                  )
+                  .join('')}
+              </ul>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  return `
+    <p class="root-word-meaning">${escapeHtml(item.meaning)}</p>
+    <div class="root-literal-box">
+      <span>同源构词拆解</span>
+      <strong>${escapeHtml(item.literal)}</strong>
+    </div>
+  `;
+}
+
 function renderWordCardLinks(word, currentSlug) {
   if (!state.atlas?.wordLinks) return '';
   const links = getWordLinksForWord(state.atlas, word);
@@ -1551,12 +1654,7 @@ function renderDetail(slug) {
 
                   ${renderPronunciation(item.word)}
 
-                  <p class="root-word-meaning">${escapeHtml(item.meaning)}</p>
-
-                  <div class="root-literal-box">
-                    <span>字面拆解</span>
-                    <strong>${escapeHtml(item.literal)}</strong>
-                  </div>
+                  ${renderOriginGroupedSenses(item, family)}
 
                   <p class="root-word-connection">${escapeHtml(item.connection)}</p>
 
@@ -2117,16 +2215,21 @@ async function boot() {
   render();
 
   try {
-    const [rootsRes, atlasRes, statusRes, memberRes] = await Promise.all([
+    const [rootsRes, atlasRes, statusRes, memberRes, sensesRes] = await Promise.all([
       fetch('./data/word-roots.json'),
       fetch('./data/atlas.json'),
       fetch('./data/word-status.json'),
       fetch('./data/membership.json'),
+      fetch('./data/word-senses.json'),
     ]);
     if (!rootsRes.ok) throw new Error(`词源数据加载失败（HTTP ${rootsRes.status}）`);
     const families = await rootsRes.json();
     state.families = Array.isArray(families) ? families : [];
     state.wordIndex = buildWordIndex(state.families);
+
+    if (sensesRes.ok) {
+      state.wordSenses = await sensesRes.json();
+    }
 
     if (atlasRes.ok) {
       state.atlas = await atlasRes.json();

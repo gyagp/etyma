@@ -160,6 +160,7 @@ function linkCurvePath(a, b, cx = CX, cy = CY) {
 export function renderStarMap({
   atlas,
   families,
+  wordSenses = {},
   mode = 'galaxy',
   activeDomain = 'all',
   activeSubId = null,
@@ -403,6 +404,7 @@ export function renderStarMap({
                 ? renderSubConstellationZoom({
                     atlas,
                     families,
+                    wordSenses,
                     wordIndex,
                     domain: currentDomain,
                     sub: currentSub,
@@ -722,6 +724,7 @@ function renderMacroGalaxyOverview({ atlas, families, activeDomain }) {
 function renderSubConstellationZoom({
   atlas,
   families,
+  wordSenses = {},
   wordIndex,
   domain,
   sub,
@@ -939,13 +942,13 @@ function renderSubConstellationZoom({
       </div>
 
       <aside class="starmap-inspector" aria-label="当前词源与跨星座连线">
-        ${renderZoomedRootInspector({ atlas, families, wordIndex, selectedNode, selectedWord, selectedLinks })}
+        ${renderZoomedRootInspector({ atlas, families, wordSenses, wordIndex, selectedNode, selectedWord, selectedLinks })}
       </aside>
     </div>
   `;
 }
 
-function renderZoomedRootInspector({ atlas, families, wordIndex, selectedNode, selectedWord, selectedLinks }) {
+function renderZoomedRootInspector({ atlas, families, wordSenses = {}, wordIndex, selectedNode, selectedWord, selectedLinks }) {
   if (!selectedNode) return '';
   const familyBySlug = new Map(families.map((f) => [f.slug, f]));
   const family = selectedNode.family;
@@ -954,6 +957,9 @@ function renderZoomedRootInspector({ atlas, families, wordIndex, selectedNode, s
 
   if (satEntry) {
     const wLinks = getWordLinksForWord(atlas, satEntry.word);
+    const senseInfo = satEntry.origins
+      ? { multiOrigin: Boolean(satEntry.multiOrigin), origins: satEntry.origins }
+      : wordSenses[normWord(satEntry.word)];
     return `
       <div class="inspector-selected">
         ${
@@ -963,8 +969,36 @@ function renderZoomedRootInspector({ atlas, families, wordIndex, selectedNode, s
         }
         <div class="inspector-body">
           <div class="inspector-root-row"><h3>${escapeHtml(satEntry.word)}</h3><span>${escapeHtml(satEntry.partOfSpeech)}</span></div>
-          <p class="inspector-title">${escapeHtml(satEntry.meaning)}</p>
-          <div class="inspector-word-literal">${escapeHtml(satEntry.literal)}</div>
+          ${
+            senseInfo && senseInfo.origins?.length
+              ? `
+            <div class="inspector-origins-box ${senseInfo.multiOrigin ? 'is-multi' : ''}">
+              <span class="inspector-origins-title">${
+                senseInfo.multiOrigin
+                  ? `✦ 一词多源（${senseInfo.origins.length} 个独立词源）`
+                  : '✦ 同源多义（按本源归类）'
+              }</span>
+              ${senseInfo.origins
+                .map(
+                  (o, idx) => `
+                <div class="inspector-origin-item">
+                  <strong>${senseInfo.multiOrigin ? `源 ${idx + 1} · ` : ''}${escapeHtml(o.root)}</strong>
+                  <ul>
+                    ${o.senses
+                      .map(
+                        (s) =>
+                          `<li><b>${escapeHtml(s.meaning)}</b><span> — ${escapeHtml(s.path)}</span></li>`,
+                      )
+                      .join('')}
+                  </ul>
+                </div>`,
+                )
+                .join('')}
+            </div>`
+              : `
+            <p class="inspector-title">${escapeHtml(satEntry.meaning)}</p>
+            <div class="inspector-word-literal">${escapeHtml(satEntry.literal)}</div>`
+          }
           <p class="inspector-word-conn">${escapeHtml(satEntry.connection)}</p>
           <a class="button primary inspector-open-btn" href="#/roots/${escapeHtml(family.slug)}">查看完整词族（${selectedNode.wordTotal} 词） ${ICONS.arrowRight}</a>
           ${
