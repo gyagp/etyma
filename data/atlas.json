@@ -66,7 +66,21 @@
         "par-bear-parent",
         "qui-rest",
         "ser-grave-heavy",
-        "rid-laugh"
+        "rid-laugh",
+        "front-brow",
+        "dent-tooth",
+        "noc-harm",
+        "mort-die",
+        "nur-feed",
+        "sow-seed",
+        "terr-fear",
+        "b-bite-bitter",
+        "mus-mouse",
+        "warm-burn-core",
+        "body-organ-core",
+        "kin-family-core",
+        "sleep-health-core",
+        "animal-wild-core"
       ]
     },
     {
@@ -120,7 +134,16 @@
         "rad-ray",
         "silen-still",
         "show-look",
-        "seek-track"
+        "seek-track",
+        "trop-turn",
+        "thea-view",
+        "spac-space",
+        "hor-hour",
+        "gl-gold-glow",
+        "wh-white-wheat",
+        "bl-shine-flame",
+        "cold-ice-core",
+        "wind-air-core"
       ]
     },
     {
@@ -194,7 +217,16 @@
         "poe-make",
         "prec-pray",
         "phras-speak",
-        "reg-ger-carry"
+        "reg-ger-carry",
+        "lingu-tongue",
+        "ann-year",
+        "bol-throw",
+        "tru-tree",
+        "id-same",
+        "lit-letter",
+        "day-night-core",
+        "learn-book-core",
+        "speak-feel-core"
       ]
     },
     {
@@ -276,7 +308,11 @@
         "slip-slide",
         "sink-dip",
         "rap-seize",
-        "send-journey"
+        "send-journey",
+        "liqu-fluid",
+        "flict-strike",
+        "urg-drive",
+        "play-move-core"
       ]
     },
     {
@@ -351,7 +387,13 @@
         "plast-mold",
         "sec-cut",
         "shap-create",
-        "shelt-shield"
+        "shelt-shield",
+        "lab-work",
+        "ang-bend",
+        "tom-cut",
+        "typ-strike",
+        "tab-board",
+        "tool-craft-core"
       ]
     },
     {
@@ -438,7 +480,24 @@
         "sen-old",
         "rur-country",
         "sit-place-site",
-        "side-broad"
+        "side-broad",
+        "lim-threshold",
+        "lic-allow",
+        "vac-empty",
+        "urb-city",
+        "ult-beyond",
+        "tot-all",
+        "quad-four",
+        "dec-ten",
+        "cel-high",
+        "glob-ball",
+        "lig-bind",
+        "pau-few",
+        "b-cow-butter",
+        "home-house-core",
+        "land-sea-core",
+        "money-trade-core",
+        "quality-scale-core"
       ]
     }
   ],
@@ -2888,6 +2947,398 @@
       "type": "parallel",
       "bridge": "秩序、家园与烟火星域共振",
       "detail": "同属于「秩序、家园与烟火」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "lingu-tongue",
+      "to": "logos-word",
+      "type": "parallel",
+      "bridge": "舌尖语言（tongue / language）× 理性言辞（logic / dialogue）",
+      "detail": "从物理发声器官“舌头”（lingua / tongue）到承载理性与故事的言辞体系。"
+    },
+    {
+      "from": "lab-work",
+      "to": "work-erg",
+      "type": "parallel",
+      "bridge": "拉丁劳作实验（labor / laboratory / collaborate）× 希腊-日耳曼劳作（work / energy）",
+      "detail": "两大语言里最核心的“耕耘与协作”双柱。"
+    },
+    {
+      "from": "lim-threshold",
+      "to": "finire-end",
+      "type": "parallel",
+      "bridge": "门槛限度（limit / eliminate）× 终点界线（fine / define / infinite）",
+      "detail": "划定边界与突破上限的拉丁双尺。"
+    },
+    {
+      "from": "liqu-fluid",
+      "to": "flu-flow",
+      "type": "parallel",
+      "bridge": "澄澈液态（liquid / melt）× 奔涌流淌（flow / fluent / fluid）",
+      "detail": "描绘液态流动与融化的自然双星。"
+    },
+    {
+      "from": "lic-allow",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "获准执照与闲暇（license / leisure）× 放行许可（permit）",
+      "detail": "英语里关于“许可与自由时间”的优雅对照。"
+    },
+    {
+      "from": "flict-strike",
+      "to": "bat-beat",
+      "type": "parallel",
+      "bridge": "迎面碰撞（conflict / inflict）× 正面交锋（battle / debate）",
+      "detail": "意见与力量相撞时的张力双星。"
+    },
+    {
+      "from": "front-brow",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "额头前沿（front / confront / frontier）× 头颅首领（capital / chief）",
+      "detail": "人体头部延伸出的领导与前沿空间隐喻。"
+    },
+    {
+      "from": "ann-year",
+      "to": "chronos-time",
+      "type": "parallel",
+      "bridge": "拉丁年轮（annual / anniversary / millennium）× 希腊时间轴（chronicle / chronology）",
+      "detail": "按年轮丈量流逝岁月的古典双核。"
+    },
+    {
+      "from": "ang-bend",
+      "to": "metron-measure",
+      "type": "parallel",
+      "bridge": "弯折夹角（angle / triangle / ankle / anchor）× 几何尺规（geometry / diameter）",
+      "detail": "支撑现代几何学与航海的弯曲角度词根。"
+    },
+    {
+      "from": "tom-cut",
+      "to": "sec-cut",
+      "type": "parallel",
+      "bridge": "希腊切割至不可分（atom / anatomy）× 拉丁切割分段（section / insect）",
+      "detail": "从宏观昆虫分节到微观原子不可分割的科学双刃。"
+    },
+    {
+      "from": "vac-empty",
+      "to": "plen-full",
+      "type": "parallel",
+      "bridge": "腾空闲置（vacation / vacuum / avoid / waste）⟷ 盈满丰沛（full / plenty / complete）",
+      "detail": "空与满在生活节奏里的完美对称。"
+    },
+    {
+      "from": "urb-city",
+      "to": "polis-city",
+      "type": "parallel",
+      "bridge": "拉丁城垣（urban / suburb）× 希腊城邦（politics / policy / police）",
+      "detail": "古罗马都市与古希腊城邦的双城对话。"
+    },
+    {
+      "from": "urg-drive",
+      "to": "pel-drive",
+      "type": "parallel",
+      "bridge": "背后催促（urge / urgent）× 向前推动（impulse / propel / appeal）",
+      "detail": "驱动事情立刻往前走的紧迫动力。"
+    },
+    {
+      "from": "ult-beyond",
+      "to": "extr-outside",
+      "type": "parallel",
+      "bridge": "越过最远（ultimate / ultra）× 迈出常规（extra / extraordinary / extreme）",
+      "detail": "走向极限与非凡的拉丁空间双峰。"
+    },
+    {
+      "from": "tot-all",
+      "to": "all-whole",
+      "type": "parallel",
+      "bridge": "拉丁全部（total / totally）× 古英语全体（all / alone / always）",
+      "detail": "汇总全局的拉丁-日耳曼双标尺。"
+    },
+    {
+      "from": "typ-strike",
+      "to": "signum-mark",
+      "type": "parallel",
+      "bridge": "希腊压模印记（type / typical / prototype）× 拉丁标志设计（sign / design / signal）",
+      "detail": "赋予事物鲜明样式与辨识度的双核。"
+    },
+    {
+      "from": "trop-turn",
+      "to": "vertere-turn",
+      "type": "parallel",
+      "bridge": "希腊回转（tropical / trophy）× 拉丁转向（universe / reverse / version）",
+      "detail": "太阳折返点与宇宙合一旋转的古典天文回响。"
+    },
+    {
+      "from": "thea-view",
+      "to": "specere-look",
+      "type": "parallel",
+      "bridge": "希腊剧场与观照（theatre / theory）× 拉丁看台观察（spectator / perspective）",
+      "detail": "坐在看台看戏与静观宇宙规律，原来都是同一双凝视之眼！"
+    },
+    {
+      "from": "bol-throw",
+      "to": "jacere-throw",
+      "type": "parallel",
+      "bridge": "希腊投掷合符（symbol / problem / parliament）× 拉丁抛射（project / object / jet）",
+      "detail": "两座“投掷”大词根，分别投出象征与问题、项目与物体！"
+    },
+    {
+      "from": "tab-board",
+      "to": "plan-flat",
+      "type": "parallel",
+      "bridge": "平整木板（table / tablet）× 平展蓝图（plain / plane / plan / explain）",
+      "detail": "一块平整桌面承载着人类的饮食、书写与规划。"
+    },
+    {
+      "from": "spac-space",
+      "to": "rur-country",
+      "type": "parallel",
+      "bridge": "拉丁开阔太空（space / spacious）× 古英语房间余地（room / rural）",
+      "detail": "从身边一间屋子延伸到浩瀚无垠的宇宙太空。"
+    },
+    {
+      "from": "quad-four",
+      "to": "du-two",
+      "type": "parallel",
+      "bridge": "四方广场（square / quarter / squad）× 一分为二（two / twin / doubt）",
+      "detail": "几何与数理秩序里的二与四。"
+    },
+    {
+      "from": "tru-tree",
+      "to": "fid-trust",
+      "type": "parallel",
+      "bridge": "如橡树般真挚（tree / true / truth / trust）× 拉丁笃信（faith / confident）",
+      "detail": "古日耳曼人把忠诚真实比作岿然不动的大橡树（tree → true / trust）！"
+    },
+    {
+      "from": "dent-tooth",
+      "to": "b-bite-bitter",
+      "type": "parallel",
+      "bridge": "牙齿牙医（tooth / dentist / dandelion）× 咬开苦涩（bite / bit / bitter / boat）",
+      "detail": "从牙齿咬合延伸到计算机比特（bit）与独木舟（boat）！"
+    },
+    {
+      "from": "dec-ten",
+      "to": "cent-hundred",
+      "type": "parallel",
+      "bridge": "十指计数（ten / decade / december）× 百数标尺（century / percent / hundred）",
+      "detail": "十与百撑起的十进制历法与计数体系。"
+    },
+    {
+      "from": "cel-high",
+      "to": "cap-head-extra",
+      "type": "parallel",
+      "bridge": "高耸卓越（excel / excellent / hill / column）× 山峰堆积（mountain / amount / prominent）",
+      "detail": "仰望山丘与石柱生出的“卓越”赞美。"
+    },
+    {
+      "from": "glob-ball",
+      "to": "rot-wheel",
+      "type": "parallel",
+      "bridge": "圆球全球（globe / global / club）× 车轮旋转（rotate / roll / round）",
+      "detail": "球体与圆轮勾勒出的地球与社群意象。"
+    },
+    {
+      "from": "hor-hour",
+      "to": "tempus-time",
+      "type": "parallel",
+      "bridge": "时刻与地平线（hour / horizon / year）× 时节当代（temporary / time）",
+      "detail": "古希腊“时刻”（hour）与古英语“一年”（year）竟然是五千年前的远古同源！"
+    },
+    {
+      "from": "id-same",
+      "to": "sing-one",
+      "type": "parallel",
+      "bridge": "同一身份（identity / identical / item）× 相同合一（same / single / similar）",
+      "detail": "辨认“我是谁”与“何为相同”的逻辑双星。"
+    },
+    {
+      "from": "noc-harm",
+      "to": "harm-grief",
+      "type": "parallel",
+      "bridge": "拉丁无害无辜（innocent / annoy）× 古英语损伤（harm / harmless）",
+      "detail": "拉丁与古英语关于“伤害与纯真无害”的对照。"
+    },
+    {
+      "from": "lig-bind",
+      "to": "nect-bind",
+      "type": "parallel",
+      "bridge": "缔结盟约（league / ally / oblige / rely）× 绳扣互联（connect / nexus）",
+      "detail": "把个体绑成联盟与可信赖伙伴关系的拉丁双绳。"
+    },
+    {
+      "from": "mort-die",
+      "to": "bios-life",
+      "type": "parallel",
+      "bridge": "生死凡人（mortal / immortal / murder / mortgage）⟷ 鲜活生命（biology / survive）",
+      "detail": "直面生命有限，更映照出活着的珍贵与不朽。"
+    },
+    {
+      "from": "nur-feed",
+      "to": "panis-bread",
+      "type": "parallel",
+      "bridge": "滋养照护（nurse / nourish / nutrition）× 共分面包（companion / pasture / pastor）",
+      "detail": "人类彼此喂养与守护的生命温情。"
+    },
+    {
+      "from": "pau-few",
+      "to": "min-small",
+      "type": "parallel",
+      "bridge": "少与停顿（few / poor / pause）× 细微减少（minor / minute / menu）",
+      "detail": "少、小、轻、缓构成的克制美学。"
+    },
+    {
+      "from": "sow-seed",
+      "to": "flor-flower",
+      "type": "parallel",
+      "bridge": "播种农时（seed / sow / season）→ 繁花盛开（flower / flour / bloom）",
+      "detail": "春日播下种子（seed）带来四季更替（season），终迎来满园繁花（flower）！"
+    },
+    {
+      "from": "terr-fear",
+      "to": "fright-fear",
+      "type": "parallel",
+      "bridge": "拉丁震颤（terror / terrible / terrific）× 日耳曼敬畏（fright / awe / awesome / awful）",
+      "detail": "两组同时出现“恐惧反转成极致赞美”（terrific × awesome）的神奇语言镜像！"
+    },
+    {
+      "from": "lit-letter",
+      "to": "scribere-write",
+      "type": "parallel",
+      "bridge": "字母文学（letter / literature / literal）× 刻写底本（script / describe / inscribe）",
+      "detail": "由一颗颗字母连缀成人类璀璨的文学殿堂。"
+    },
+    {
+      "from": "gl-gold-glow",
+      "to": "lumin-light",
+      "type": "parallel",
+      "bridge": "日耳曼闪耀金黄（gold / yellow / glass / glad / glow）× 拉丁微光（luminous / illuminate）",
+      "detail": "从黄金玻璃到内心欢喜（glad），全都是“发光”的礼物！"
+    },
+    {
+      "from": "wh-white-wheat",
+      "to": "bl-shine-flame",
+      "type": "parallel",
+      "bridge": "洁白小麦（white / wheat）× 火焰空白与漆黑（flame / blank / black / bright）",
+      "detail": "白与黑、亮与暗在印欧语里的奇妙光影交错。"
+    },
+    {
+      "from": "b-cow-butter",
+      "to": "sal-salt",
+      "type": "parallel",
+      "bridge": "牧场黄油牛肉（cow / beef / butter）× 餐桌白盐（salary / salad / sauce）",
+      "detail": "一趟走遍古英语、法语与古希腊语的美食词源之旅！"
+    },
+    {
+      "from": "mus-mouse",
+      "to": "body-organ-core",
+      "type": "parallel",
+      "bridge": "皮下“小老鼠”（mouse / muscle）× 身体器官（body / hand / eye / bone）",
+      "detail": "古罗马人最可爱的身体命名：手臂鼓起的肌肉（muscle）原来叫“小老鼠”！"
+    },
+    {
+      "from": "warm-burn-core",
+      "to": "cold-ice-core",
+      "type": "parallel",
+      "bridge": "篝火温暖（warm / burn / brand / heat / fire）⟷ 霜雪清凉（cold / cool / freeze / ice / snow）",
+      "detail": "大自然冷与暖的永恒交替。"
+    },
+    {
+      "from": "wind-air-core",
+      "to": "spirare-breathe",
+      "type": "parallel",
+      "bridge": "风之眼与天空（wind / window / air / atmosphere / rain）× 呼吸气息（spirit / inspire）",
+      "detail": "窗外流动的风与胸膛里的一口呼吸。"
+    },
+    {
+      "from": "day-night-core",
+      "to": "ann-year",
+      "type": "parallel",
+      "bridge": "白昼与日记（day / diary / journal / journey / night / week）× 四季年轮（annual / anniversary）",
+      "detail": "日复一日的日记最终汇成年轮与远行。"
+    },
+    {
+      "from": "home-house-core",
+      "to": "dom-house",
+      "type": "parallel",
+      "bridge": "古英语家屋村镇（home / house / village / town / roof）× 拉丁家宅（domestic / domain / dome）",
+      "detail": "日耳曼与拉丁屋檐共同守护的人间烟火。"
+    },
+    {
+      "from": "land-sea-core",
+      "to": "aqua-water",
+      "type": "parallel",
+      "bridge": "山海原野（land / landscape / island / sea / ocean / beach）× 生命之水（water / marine / aquarium）",
+      "detail": "构成蔚蓝星球地理风貌的山与海。"
+    },
+    {
+      "from": "body-organ-core",
+      "to": "corp-body",
+      "type": "parallel",
+      "bridge": "古英语身体五官（body / eye / hand / face / blood / brain）× 拉丁实体（corporate / incorporate）",
+      "detail": "从血肉之躯生长出抽象语言与组织隐喻。"
+    },
+    {
+      "from": "kin-family-core",
+      "to": "fam-family",
+      "type": "parallel",
+      "bridge": "血亲与团队（man / woman / child / brother / sister / team）× 拉丁家庭（family / familiar）",
+      "detail": "从血缘家人到志同道合的现代团队。"
+    },
+    {
+      "from": "learn-book-core",
+      "to": "lit-letter",
+      "type": "parallel",
+      "bridge": "书板与笔墨（book / learn / paper / pen / pencil / map）× 字母文学（letter / literature）",
+      "detail": "山毛榉木板、鹅毛笔与莎草纸记录下整部人类文明。"
+    },
+    {
+      "from": "sleep-health-core",
+      "to": "hal-whole",
+      "type": "parallel",
+      "bridge": "安眠与舒逸（sleep / dream / ease / disease / sick）× 完整治愈（whole / heal / health）",
+      "detail": "好好睡一觉、恢复安适（ease）就是最朴素的疗愈。"
+    },
+    {
+      "from": "play-move-core",
+      "to": "way-road",
+      "type": "parallel",
+      "bridge": "奔跑骑行嬉戏（play / run / swim / ride / road / travel）× 远方道路（way / voyage / vehicle）",
+      "detail": "公路（road）原来就是骑马出行（ride）踩出来的路！"
+    },
+    {
+      "from": "animal-wild-core",
+      "to": "animus-breath",
+      "type": "parallel",
+      "bridge": "自然生灵（fish / horse / sheep / spider / wild）× 呼吸生命（animal / animation）",
+      "detail": "与人类共享大地江河的万千精灵。"
+    },
+    {
+      "from": "tool-craft-core",
+      "to": "art-join",
+      "type": "parallel",
+      "bridge": "手作器物（craft / tool / machine / wheel / key / lock）× 巧手装配（art / harmony / order）",
+      "detail": "工匠双手与工具不断拓展人类的创造边界。"
+    },
+    {
+      "from": "money-trade-core",
+      "to": "merc-trade",
+      "type": "parallel",
+      "bridge": "银行钱袋与归属（bank / budget / fee / wage / own / trade）× 拉丁商贸（market / commerce）",
+      "detail": "从牛羊（fee）与钱商长凳（bank）走出来的现代金融世界。"
+    },
+    {
+      "from": "speak-feel-core",
+      "to": "think-thank",
+      "type": "parallel",
+      "bridge": "言说与心声（speak / talk / word / feel / hope / wonder）× 思念致谢（think / thought / thank）",
+      "detail": "语言让内心细腻的情感被世界听见。"
+    },
+    {
+      "from": "quality-scale-core",
+      "to": "mag-great",
+      "type": "parallel",
+      "bridge": "日常大小四方（east / west / north / great / small / strong / weak）× 宏大标尺（major / master / much）",
+      "detail": "四方坐标与冷暖强弱，丈量出清晰立体的世界。"
     }
   ],
   "wordRelationTypes": {
@@ -3715,6 +4166,104 @@
       "type": "doublet",
       "label": "古诺尔斯语 agi（敬畏）走向相反的两极",
       "detail": "曾经两个词都表示“令人肃然敬畏”，后来 awesome 成了“太棒了”，awful 却滑向了“太糟了”！"
+    },
+    {
+      "from": "tongue",
+      "to": "language",
+      "type": "doublet",
+      "label": "PIE *dn̥ǵʰwéh₂s：古英语舌头 × 拉丁语言",
+      "detail": "舌头（tongue）与语言（language）在五千年前是完全相同的词——说话本就是灵巧动舌的艺术！"
+    },
+    {
+      "from": "tree",
+      "to": "true",
+      "type": "doublet",
+      "label": "PIE *dóru：坚实橡树 → 真实与信任（trust）",
+      "detail": "先民用“如橡树般岿然不动”比喻忠贞不二，于是 tree、true、truth 与 trust 长在同一棵古树上！"
+    },
+    {
+      "from": "mouse",
+      "to": "muscle",
+      "type": "doublet",
+      "label": "拉丁 musculus（小老鼠）→ 鼓起的肌肉",
+      "detail": "古罗马人把屈臂时皮下鼓起滑动的肌肉戏称为“小老鼠”，让 mouse 和 muscle 成为亲兄弟！"
+    },
+    {
+      "from": "cow",
+      "to": "butter",
+      "type": "doublet",
+      "label": "PIE *gʷṓws（牛）：母牛 × 牛肉（beef）× 黄油",
+      "detail": "牛（cow）、法语牛肉（beef）和希腊语“牛奶酪”（butter）在餐桌上奇迹重逢！"
+    },
+    {
+      "from": "white",
+      "to": "wheat",
+      "type": "doublet",
+      "label": "PIE *ḱweyt-（洁白）：白色 × 磨出白面的小麦",
+      "detail": "小麦 wheat 因其能磨出雪白细腻的面粉，直接得名自与 white 相同的“洁白”词根！"
+    },
+    {
+      "from": "gold",
+      "to": "glad",
+      "type": "doublet",
+      "label": "PIE *ǵʰelh₃-（闪耀）：黄金 × 玻璃（glass）× 欢喜",
+      "detail": "金色光芒、透亮玻璃（glass）和内心亮堂堂的喜悦（glad）竟源自同一颗闪耀词根！"
+    },
+    {
+      "from": "flame",
+      "to": "black",
+      "type": "semantic-shift",
+      "label": "PIE *bʰel-：炽热火焰与空白（blank）⟷ 烧焦漆黑",
+      "detail": "同一颗“燃烧闪光”词根，一面生出 flame / flash / blank，一面却形容炭火烧焦后的 black！"
+    },
+    {
+      "from": "theatre",
+      "to": "theory",
+      "type": "semantic-shift",
+      "label": "同出希腊“观看”（theasthai）：剧场 × 理论",
+      "detail": "在剧场（theatre）里看人间悲欢，在脑海（theory）里静观宇宙规律，本质都是专注地“看”！"
+    },
+    {
+      "from": "ride",
+      "to": "road",
+      "type": "doublet",
+      "label": "古英语骑马（ride）→ 骑行之路（road）",
+      "detail": "英语里 everyday word road（马路）原本就是古英语 rād——专门供人骑马前行（ride）的通道！"
+    },
+    {
+      "from": "owe",
+      "to": "own",
+      "type": "doublet",
+      "label": "古英语 āgan：拥有（own）⟷ 欠债（owe）",
+      "detail": "原本都是“持有、归属”，后来语义一分为二：握在自己手里叫 own，该还给别人叫 owe！"
+    },
+    {
+      "from": "seed",
+      "to": "season",
+      "type": "doublet",
+      "label": "PIE *seh₁-（播种）：种子 × 播种农时（季节）",
+      "detail": "四季更替的 season 源自拉丁语“播种的时节”（satio），与古英语的 seed（种子）血脉相连！"
+    },
+    {
+      "from": "hour",
+      "to": "year",
+      "type": "doublet",
+      "label": "PIE *yeh₁r-：古希腊小时（hour）× 古英语一年（year）",
+      "detail": "短短一小时（hour）与漫长一整年（year），在远古印欧语里原本都表示“一段流转的时令”！"
+    },
+    {
+      "from": "tooth",
+      "to": "dentist",
+      "type": "doublet",
+      "label": "PIE *h₃dónts（牙齿）：古英语 tooth × 拉丁 dent-",
+      "detail": "英语日常用原生词 tooth，专业医学用拉丁同源词 dentist / dental，连蒲公英 dandelion 也藏着它！"
+    },
+    {
+      "from": "ease",
+      "to": "disease",
+      "type": "semantic-shift",
+      "label": "舒适安逸（ease）⟷ 失去安逸（dis-ease 疾病）",
+      "detail": "英语里的“疾病”（disease）字面非常温柔直白：就是身体暂时失去了原有的舒适安逸（ease）！"
     }
   ],
   "pieSuperRoots": [
