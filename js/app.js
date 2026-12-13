@@ -1,11 +1,4 @@
 import { escapeHtml, ICONS } from './icons.js';
-import {
-  createReviewWord,
-  dueReviewWords,
-  gradeReviewWord,
-  loadReviewWords,
-  saveReviewWords,
-} from './review.js';
 import { lookupPhonetics, speakText } from './speech.js';
 
 const ROOT_CATEGORIES = ['全部', '拉丁源头', '古诺尔斯与日耳曼', '古希腊源头'];
@@ -24,13 +17,6 @@ const QUICK_SUGGESTIONS = [
   'skirt',
   'guest',
   'metaphor',
-];
-
-const REVIEW_GRADES = [
-  { grade: 1, label: '还没记住', hint: '稍后重来' },
-  { grade: 2, label: '有点模糊', hint: '缩短间隔' },
-  { grade: 3, label: '顺利想起', hint: '按计划巩固' },
-  { grade: 4, label: '非常熟悉', hint: '拉长间隔' },
 ];
 
 const state = {
@@ -55,8 +41,6 @@ const state = {
   quizIndex: 0,
   quizChoice: null,
   quizCorrect: 0,
-  reviewWords: loadReviewWords(),
-  reviewRevealed: false,
 };
 
 function normalizeWord(value) {
@@ -83,9 +67,6 @@ function parseRouteFromHash() {
   if (path === '/' || path === '/roots' || path === '/index.html') {
     return { page: 'catalog', slug: null };
   }
-  if (path === '/review') {
-    return { page: 'review', slug: null };
-  }
   const parts = path.split('/').slice(1);
   if (parts[0] === 'roots' && parts.length === 2 && isValidSlug(parts[1])) {
     return { page: 'detail', slug: parts[1] };
@@ -109,16 +90,13 @@ function syncRoute() {
   state.quizIndex = 0;
   state.quizChoice = null;
   state.quizCorrect = 0;
-  state.reviewRevealed = false;
   window.scrollTo(0, 0);
   updateDocumentTitle();
   render();
 }
 
 function updateDocumentTitle() {
-  if (state.route.page === 'review') {
-    document.title = '复习本 · Etyma';
-  } else if (state.route.page === 'detail') {
+  if (state.route.page === 'detail') {
     const family = state.families.find((f) => f.slug === state.route.slug);
     document.title = family ? `${family.root} · ${family.title} · Etyma` : `${state.route.slug} · Etyma`;
   } else {
@@ -219,7 +197,7 @@ function handleLookup(rawInput) {
     document.querySelector('.roots-controls')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     return;
   }
-  state.exploreError = `当前离线图鉴已收录 ${state.families.length} 组词族（${state.coverage.generatedWords} 个词），暂未收录 “${raw}”，试试点击下方热门词或输入词根/中文关键词筛选。`;
+  state.exploreError = `当前图鉴已收录 ${state.families.length} 组词族（${state.coverage.generatedWords} 个词），暂未收录 “${raw}”，试试点击下方热门词或输入词根/中文关键词筛选。`;
   render();
 }
 
@@ -259,9 +237,6 @@ function hydratePhonetics(rootEl) {
 }
 
 function renderHeader() {
-  const dueCount = dueReviewWords(state.reviewWords).length;
-  const catalogActive = state.route.page === 'catalog' || state.route.page === 'detail';
-  const reviewActive = state.route.page === 'review';
   return `
     <header class="etyma-header">
       <div class="etyma-header-inner">
@@ -271,14 +246,9 @@ function renderHeader() {
           <small>Visual Etymology Atlas</small>
         </a>
         <nav class="etyma-nav" aria-label="主导航">
-          <a href="#/" class="${catalogActive ? 'active' : ''}">
+          <a href="#/" class="active">
             ${ICONS.gitBranch}
             <span>寻根溯源</span>
-          </a>
-          <a href="#/review" class="${reviewActive ? 'active' : ''}">
-            ${ICONS.brain}
-            <span>复习本</span>
-            ${dueCount > 0 ? `<b class="nav-badge">${dueCount}</b>` : ''}
           </a>
         </nav>
       </div>
@@ -496,7 +466,6 @@ function renderDetail(slug) {
   const quizQuestions = buildRootQuiz(family);
   const currentQuiz = quizQuestions[state.quizIndex];
   const quizFinished = state.quizOpen && state.quizIndex >= quizQuestions.length;
-  const savedIds = new Set(state.reviewWords.map((w) => w.id.toLowerCase()));
 
   return `
     <div class="word-roots root-detail-page">
@@ -602,7 +571,6 @@ function renderDetail(slug) {
             ${family.words
               .map((item) => {
                 const norm = normalizeWord(item.word);
-                const saved = savedIds.has(norm);
                 const focused = state.highlightWord === norm;
                 return `
                 <article id="root-word-${escapeHtml(norm)}" class="root-word-card ${focused ? 'is-focused' : ''}">
@@ -623,15 +591,6 @@ function renderDetail(slug) {
                           <small>${escapeHtml(item.partOfSpeech)}</small>
                         </h3>
                       </div>
-                      <button
-                        type="button"
-                        class="root-save-btn ${saved ? 'is-saved' : ''}"
-                        ${saved ? 'disabled' : ''}
-                        data-save-family="${escapeHtml(family.slug)}"
-                        data-save-word="${escapeHtml(item.word)}"
-                      >
-                        ${saved ? `${ICONS.check} 已在复习本` : `${ICONS.plus} 加入复习`}
-                      </button>
                     </div>
 
                     ${renderPronunciation(item.word)}
@@ -759,151 +718,6 @@ function renderQuizSection(family, quizQuestions, currentQuiz, quizFinished) {
   `;
 }
 
-function renderReview() {
-  const words = state.reviewWords;
-  const due = dueReviewWords(words);
-  const current = due[0] || null;
-
-  return `
-    <div class="word-roots review-page">
-      <div class="root-detail-nav">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回词源图鉴
-        </button>
-        <span class="small muted">
-          已收藏 ${words.length} 词 · 当前到期 ${due.length} 词（本地间隔复习）
-        </span>
-      </div>
-
-      <div class="page-heading">
-        <p class="eyebrow">SPACED REPETITION BY ROOT IMAGE</p>
-        <h1>词源复习本</h1>
-        <p>看词想画面，用词根意象把记住的词连成牢固的记忆网络。</p>
-      </div>
-
-      ${
-        words.length === 0
-          ? `
-        <div class="roots-empty">
-          ${ICONS.brain}
-          <h2>复习本还是空的</h2>
-          <p>逛逛词源图谱，点击任意单词卡片上的「加入复习」即可在这里按科学节奏回顾。</p>
-          <button type="button" class="button primary" data-nav="/">去探索词源家族</button>
-        </div>`
-          : current
-            ? `
-        <section class="review-card">
-          <div class="review-card-top">
-            <span class="root-word-branch">词根：${escapeHtml(current.root)}</span>
-            <button type="button" class="text-button" data-nav="/roots/${escapeHtml(current.slug)}">
-              查看所属词族 →
-            </button>
-          </div>
-          <h2>${escapeHtml(current.word)}</h2>
-          ${renderPronunciation(current.word)}
-
-          ${
-            !state.reviewRevealed
-              ? `
-            <div class="review-prompt-box">
-              <p>先在脑海里回想：它和词根「${escapeHtml(current.root)}」之间的画面是什么？</p>
-              <button type="button" class="button primary" data-action="reveal-review">
-                ${ICONS.eye} 翻开词源与插图
-              </button>
-            </div>`
-              : `
-            <div class="review-answer">
-              ${
-                current.imageUrl
-                  ? `
-                <div class="review-answer-art">
-                  <img src="${assetUrl(current.imageUrl)}" alt="${escapeHtml(current.word)}" />
-                </div>`
-                  : ''
-              }
-              <div class="review-answer-copy">
-                <p class="root-word-meaning">${escapeHtml(current.meaning)}</p>
-                <div class="root-literal-box">
-                  <span>字面拆解</span>
-                  <strong>${escapeHtml(current.literal)}</strong>
-                </div>
-                <div class="root-word-example">
-                  <div>
-                    <p>${escapeHtml(current.example)}</p>
-                    <small>${escapeHtml(current.exampleZh)}</small>
-                  </div>
-                  ${renderAudioButton(current.example, '朗读例句')}
-                </div>
-              </div>
-              <div class="review-grades">
-                ${REVIEW_GRADES.map(
-                  (g) => `
-                  <button
-                    type="button"
-                    class="review-grade-btn grade-${g.grade}"
-                    data-grade-id="${escapeHtml(current.id)}"
-                    data-grade-value="${g.grade}"
-                  >
-                    <strong>${g.label}</strong>
-                    <span>${g.hint}</span>
-                  </button>`,
-                ).join('')}
-              </div>
-            </div>`
-          }
-        </section>`
-            : `
-        <div class="roots-empty">
-          ${ICONS.checkCircle}
-          <h2>本轮到期词已全部复习完！</h2>
-          <p>所有收藏的词源卡片都已安排好下一次最佳复习时间。</p>
-          <button type="button" class="button primary" data-nav="/">继续探索新词族</button>
-        </div>`
-      }
-
-      ${
-        words.length > 0
-          ? `
-        <section class="review-list-section">
-          <div class="section-heading">
-            <h2>已收藏词条（${words.length}）</h2>
-          </div>
-          <div class="review-saved-list">
-            ${words
-              .map(
-                (item) => `
-              <div class="review-saved-item">
-                <div>
-                  <strong>${escapeHtml(item.word)}</strong>
-                  <span>${escapeHtml(item.meaning)}</span>
-                  <small>
-                    词根 ${escapeHtml(item.root)} · 下次复习：${escapeHtml(new Date(item.card.due).toLocaleDateString())}
-                  </small>
-                </div>
-                <div class="review-saved-actions">
-                  <button type="button" class="text-button" data-nav="/roots/${escapeHtml(item.slug)}">
-                    看图谱
-                  </button>
-                  <button
-                    type="button"
-                    class="icon-button"
-                    aria-label="移出 ${escapeHtml(item.word)}"
-                    data-remove-review="${escapeHtml(item.id)}"
-                  >
-                    ${ICONS.trash}
-                  </button>
-                </div>
-              </div>`,
-              )
-              .join('')}
-          </div>
-        </section>`
-          : ''
-      }
-    </div>
-  `;
-}
-
 function renderNotFound() {
   return `
     <div class="word-roots">
@@ -923,7 +737,6 @@ function renderMain() {
   if (state.loadError) {
     return `<div class="word-roots"><div class="error">${escapeHtml(state.loadError)}</div></div>`;
   }
-  if (state.route.page === 'review') return renderReview();
   if (state.route.page === 'detail') return renderDetail(state.route.slug);
   if (state.route.page === 'not-found') return renderNotFound();
   return renderCatalog();
@@ -1026,52 +839,12 @@ function bindEvents() {
       return;
     }
 
-    const saveBtn = event.target.closest('[data-save-word]');
-    if (saveBtn) {
-      event.stopPropagation();
-      const slug = saveBtn.getAttribute('data-save-family');
-      const word = saveBtn.getAttribute('data-save-word');
-      const family = state.families.find((f) => f.slug === slug);
-      const item = family?.words.find((w) => w.word === word);
-      if (family && item) {
-        const id = item.word.trim().toLowerCase();
-        if (!state.reviewWords.some((w) => w.id === id)) {
-          state.reviewWords = [createReviewWord(family, item), ...state.reviewWords];
-          saveReviewWords(state.reviewWords);
-          render();
-        }
-      }
-      return;
-    }
-
     const quizOpt = event.target.closest('[data-quiz-option]');
     if (quizOpt && !state.quizChoice) {
       const chosen = quizOpt.getAttribute('data-quiz-option') || '';
       const answer = quizOpt.getAttribute('data-quiz-answer') || '';
       state.quizChoice = chosen;
       if (chosen === answer) state.quizCorrect += 1;
-      render();
-      return;
-    }
-
-    const gradeBtn = event.target.closest('[data-grade-id]');
-    if (gradeBtn) {
-      const id = gradeBtn.getAttribute('data-grade-id');
-      const grade = Number(gradeBtn.getAttribute('data-grade-value'));
-      state.reviewWords = state.reviewWords.map((w) =>
-        w.id === id ? gradeReviewWord(w, grade) : w,
-      );
-      saveReviewWords(state.reviewWords);
-      state.reviewRevealed = false;
-      render();
-      return;
-    }
-
-    const removeBtn = event.target.closest('[data-remove-review]');
-    if (removeBtn) {
-      const id = removeBtn.getAttribute('data-remove-review');
-      state.reviewWords = state.reviewWords.filter((w) => w.id !== id);
-      saveReviewWords(state.reviewWords);
       render();
       return;
     }
@@ -1100,9 +873,6 @@ function bindEvents() {
       } else if (action === 'next-quiz') {
         state.quizIndex += 1;
         state.quizChoice = null;
-        render();
-      } else if (action === 'reveal-review') {
-        state.reviewRevealed = true;
         render();
       }
       return;
