@@ -9,7 +9,8 @@ export type EtymaRoute =
 
 export function parseRoute(pathname: string): EtymaRoute {
   const path = pathname.replace(/\/+$/, '') || '/';
-  if (path === '/' || path === '/roots') return { page: 'catalog', slug: null };
+  if (path === '/' || path === '/roots' || path === '/index.html')
+    return { page: 'catalog', slug: null };
   if (path === '/review') return { page: 'review', slug: null };
   const parts = path.split('/').slice(1);
   if (parts[0] === 'roots' && parts.length === 2 && isValidRootSlug(parts[1])) {
@@ -25,13 +26,48 @@ export function routePath(route: EtymaRoute): string | null {
   return null;
 }
 
+function getBasePath(): string {
+  const base = import.meta.env.BASE_URL || '/';
+  if (!base.startsWith('/') || base === '/') return '';
+  return base.replace(/\/+$/, '');
+}
+
+function useHashMode(): boolean {
+  const base = import.meta.env.BASE_URL || '/';
+  return !base.startsWith('/') || (typeof window !== 'undefined' && window.location.hash.startsWith('#/'));
+}
+
+function readLocationPath(): string {
+  if (typeof window === 'undefined') return '/';
+  if (window.location.hash.startsWith('#/')) {
+    return window.location.hash.slice(1) || '/';
+  }
+  const base = getBasePath();
+  let path = window.location.pathname;
+  if (base && (path === base || path.startsWith(base + '/'))) {
+    path = path.slice(base.length) || '/';
+  }
+  return path;
+}
+
+export function routeHref(href: string): string {
+  const normalized = href.startsWith('/') ? href : `/${href}`;
+  if (useHashMode()) return `#${normalized}`;
+  const base = getBasePath();
+  return base ? `${base}${normalized === '/' ? '/' : normalized}` : normalized;
+}
+
 export function useRoute() {
-  const [pathname, setPathname] = useState(() => window.location.pathname);
+  const [pathname, setPathname] = useState(() => readLocationPath());
 
   useEffect(() => {
-    const onPopState = () => setPathname(window.location.pathname);
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    const sync = () => setPathname(readLocationPath());
+    window.addEventListener('popstate', sync);
+    window.addEventListener('hashchange', sync);
+    return () => {
+      window.removeEventListener('popstate', sync);
+      window.removeEventListener('hashchange', sync);
+    };
   }, []);
 
   useEffect(() => {
@@ -39,9 +75,23 @@ export function useRoute() {
   }, [pathname]);
 
   const go = useCallback((href: string, replace = false) => {
-    if (window.location.pathname !== href) {
-      window.history[replace ? 'replaceState' : 'pushState'](null, '', href);
-      setPathname(window.location.pathname);
+    const normalized = href.startsWith('/') ? href : `/${href}`;
+    if (useHashMode()) {
+      const targetHash = `#${normalized}`;
+      if (window.location.hash !== targetHash) {
+        if (replace) {
+          window.history.replaceState(null, '', targetHash);
+        } else {
+          window.location.hash = targetHash;
+        }
+      }
+      setPathname(normalized);
+      return;
+    }
+    const targetUrl = routeHref(normalized);
+    if (window.location.pathname !== targetUrl) {
+      window.history[replace ? 'replaceState' : 'pushState'](null, '', targetUrl);
+      setPathname(readLocationPath());
     }
   }, []);
 

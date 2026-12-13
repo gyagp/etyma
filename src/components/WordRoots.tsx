@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { curatedWordRoots } from '../data/word-roots';
 import { api } from '../lib/api';
+import { assetUrl } from '../lib/assets';
 import {
   buildRootQuiz,
   countUniqueRootWords,
@@ -40,9 +41,13 @@ const quickSuggestions = [
   'bankrupt',
   'courage',
   'wardrobe',
-  'street',
-  'symphony',
-  'illustrate',
+  'companion',
+  'cabbage',
+  'cosmetic',
+  'holiday',
+  'skirt',
+  'guest',
+  'metaphor',
 ];
 
 export function WordRoots({
@@ -87,8 +92,38 @@ export function WordRoots({
           if (res.coverage) setCoverage(res.coverage);
         }
       })
-      .catch(() => {
-        // Curated families remain available offline or without Worker API.
+      .catch(async () => {
+        // Curated families remain available on static hosting (e.g. GitHub Pages) without Worker API.
+        try {
+          const response = await fetch(assetUrl('/data/membership.json'), {
+            signal: controller.signal,
+          });
+          if (!response.ok || controller.signal.aborted) return;
+          const membership = (await response.json()) as Record<string, string[]>;
+          const keys = Object.keys(membership);
+          const uniqueWords = countUniqueRootWords(curatedWordRoots);
+          let coveredCatalogWords = 0;
+          let coveredCoreWords = 0;
+          for (const word of uniqueWords) {
+            const decks = membership[word];
+            if (decks) {
+              coveredCatalogWords++;
+              if (decks.includes('core')) coveredCoreWords++;
+            }
+          }
+          if (!controller.signal.aborted) {
+            setCoverage({
+              familyCount: curatedWordRoots.length,
+              generatedWords: uniqueWords.size,
+              coveredCatalogWords,
+              totalCatalogWords: keys.length,
+              coveredCoreWords,
+              totalCoreWords: keys.filter((k) => membership[k]?.includes('core')).length,
+            });
+          }
+        } catch {
+          // Keep fallback coverage counts.
+        }
       });
     return () => controller.abort();
   }, [families.length]);
@@ -192,7 +227,12 @@ export function WordRoots({
       setExploreInput('');
       go(`/roots/${res.family.slug}`);
     } catch (error) {
-      setExploreError(error instanceof Error ? error.message : '寻根未完成，请稍后重试。');
+      const msg = error instanceof Error ? error.message : '寻根未完成，请稍后重试。';
+      setExploreError(
+        msg.includes('服务暂时无法连接')
+          ? '当前静态站点暂不支持在线 AI 寻根；请在下方直接浏览或筛选已收录的 43 组词源家族（234 个同源词）。'
+          : msg,
+      );
     } finally {
       setExploring(false);
     }
@@ -607,11 +647,11 @@ export function WordRoots({
         </div>
         <div className="roots-hero-preview" aria-hidden="true">
           <div className="roots-preview-card">
-            <img src="/images/roots/filum-thread/file.webp" alt="" />
+            <img src={assetUrl('/images/roots/filum-thread/file.webp')} alt="" />
             <span>filum（细线）→ file · profile · filament</span>
           </div>
           <div className="roots-preview-card">
-            <img src="/images/roots/oddr-point/odd.webp" alt="" />
+            <img src={assetUrl('/images/roots/oddr-point/odd.webp')} alt="" />
             <span>oddr（尖角）→ odd · odds · oddity</span>
           </div>
         </div>

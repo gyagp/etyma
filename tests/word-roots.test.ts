@@ -103,9 +103,10 @@ describe('Etyma routing & curated word roots', () => {
     expect(parseRoute('/unknown').page).toBe('not-found');
   });
 
-  it('validates all 19 curated families and confirms all 98 static illustrations exist', () => {
-    expect(curatedWordRoots.length).toBeGreaterThanOrEqual(19);
+  it('validates all 43 curated families and confirms all 234 static illustrations exist', () => {
+    expect(curatedWordRoots.length).toBeGreaterThanOrEqual(43);
     const slugs = new Set<string>();
+    const uniqueWords = new Set<string>();
     let wordCount = 0;
     for (const family of curatedWordRoots) {
       expect(etymologyFamilySchema.safeParse(family).success, family.slug).toBe(true);
@@ -113,12 +114,15 @@ describe('Etyma routing & curated word roots', () => {
       slugs.add(family.slug);
       for (const word of family.words) {
         wordCount++;
+        const normalized = word.word.toLowerCase();
+        expect(uniqueWords.has(normalized), `duplicate word: ${word.word}`).toBe(false);
+        uniqueWords.add(normalized);
         expect(word.imageUrl).toBeTruthy();
         expect(existsSync(`public${word.imageUrl}`), `${family.slug}/${word.word}`).toBe(true);
       }
     }
-    expect(wordCount).toBe(98);
-    expect(formatCoverageRatio(98, 20360)).toBe('0.48%');
+    expect(wordCount).toBe(234);
+    expect(formatCoverageRatio(234, 20360)).toBe('1.1%');
   });
 
   it('filters families, groups semantic branches, and builds deterministic quizzes', () => {
@@ -259,7 +263,7 @@ describe('Etyma Worker API & Gemini exploration caching', () => {
       const list = await listRootFamilies(env);
       expect(list.families.some((f) => f.slug === 'aqua-water')).toBe(true);
       expect(list.coverage.familyCount).toBe(curatedWordRoots.length + 1);
-      expect(list.coverage.generatedWords).toBe(101);
+      expect(list.coverage.generatedWords).toBe(237);
       expect(list.coverage.totalCatalogWords).toBe(20360);
 
       const art1 = await generateRootWordArt(env, 'ip-1', 'aqua-water', 'aquarium');

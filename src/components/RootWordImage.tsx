@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Image as ImageIcon, RefreshCw } from 'lucide-react';
 import { api, apiImage } from '../lib/api';
+import { assetUrl } from '../lib/assets';
 import type { EtymologyWord } from '../lib/word-roots';
 import { Spinner } from './UI';
 
@@ -80,7 +81,7 @@ export function RootWordImage({
     return (
       <div className="root-art-frame">
         <img
-          src={item.imageUrl}
+          src={assetUrl(item.imageUrl)}
           alt={`${item.word}：${item.literal}`}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"

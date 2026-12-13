@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, Brain, CheckCircle2, Eye, Trash2 } from 'lucide-react';
 import { dueReviewWords, type ReviewWord } from '../lib/review';
+import { assetUrl } from '../lib/assets';
 import { AudioButton } from './UI';
 import { WordPronunciation } from './WordPronunciation';
 
@@ -80,7 +81,7 @@ export function ReviewDeck({
             <div className="review-answer">
               {current.imageUrl && (
                 <div className="review-answer-art">
-                  <img src={current.imageUrl} alt={current.word} />
+                  <img src={assetUrl(current.imageUrl)} alt={current.word} />
                 </div>
               )}
               <div className="review-answer-copy">

@@ -10,7 +10,7 @@ import {
   saveReviewWords,
   type ReviewWord,
 } from './lib/review';
-import { useRoute } from './lib/route';
+import { routeHref, useRoute } from './lib/route';
 import type { EtymologyFamily, EtymologyWord } from './lib/word-roots';
 
 export default function App() {
@@ -68,7 +68,7 @@ export default function App() {
     <div className="etyma-shell">
       <header className="etyma-header">
         <div className="etyma-header-inner">
-          <a href="/" className="etyma-brand" onClick={(e) => follow(e, '/')}>
+          <a href={routeHref('/')} className="etyma-brand" onClick={(e) => follow(e, '/')}>
             <span className="etyma-brand-mark">
               <GitBranch size={18} />
             </span>
@@ -79,7 +79,7 @@ export default function App() {
           </a>
           <nav className="etyma-nav" aria-label="主导航">
             <a
-              href="/"
+              href={routeHref('/')}
               className={route.page === 'catalog' || route.page === 'detail' ? 'active' : ''}
               onClick={(e) => follow(e, '/')}
             >
@@ -87,7 +87,7 @@ export default function App() {
               <span>寻根溯源</span>
             </a>
             <a
-              href="/review"
+              href={routeHref('/review')}
               className={route.page === 'review' ? 'active' : ''}
               onClick={(e) => follow(e, '/review')}
             >

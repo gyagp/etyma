@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 let key = process.env.GOOGLE_API_KEY || process.env.Google_API_KEY;
 if (!key) {
   try {
-    const local = await readFile('.dev.vars', 'utf8');
+    const local = (await readFile('.dev.vars', 'utf8')).replace(/^\uFEFF/, '');
     key = local.match(/^(?:GOOGLE_API_KEY|Google_API_KEY)\s*=\s*["']?([^\r\n"']+)/m)?.[1];
   } catch {}
 }

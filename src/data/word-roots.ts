@@ -1,6 +1,8 @@
 import type { EtymologyFamily } from '../lib/word-roots';
+import { latinRootsExpansion } from './roots-latin';
+import { greekAndGermanicRootsExpansion } from './roots-extra';
 
-export const curatedWordRoots: EtymologyFamily[] = [
+const baseWordRoots: EtymologyFamily[] = [
   {
     slug: 'filum-thread',
     title: '一根细线串起的世界',
@@ -1643,4 +1645,10 @@ export const curatedWordRoots: EtymologyFamily[] = [
       },
     ],
   },
+];
+
+export const curatedWordRoots: EtymologyFamily[] = [
+  ...baseWordRoots,
+  ...latinRootsExpansion,
+  ...greekAndGermanicRootsExpansion,
 ];
