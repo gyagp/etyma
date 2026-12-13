@@ -47,6 +47,7 @@ const state = {
   category: '全部',
   listDomain: 'all',
   filterQuery: '',
+  visibleLimit: 48,
   phraseQuery: '',
   phraseDomain: 'all',
   exploreInput: '',
@@ -709,9 +710,17 @@ function renderFamilyGrid(visibleFamilies) {
       </div>
     `;
   }
+  const hasFilter = Boolean(
+    state.filterQuery.trim() || state.category !== '全部' || state.listDomain !== 'all',
+  );
+  const showing = hasFilter
+    ? visibleFamilies
+    : visibleFamilies.slice(0, state.visibleLimit);
+  const remaining = visibleFamilies.length - showing.length;
   return `
-    <div class="roots-family-grid" id="roots-list-area">
-      ${visibleFamilies
+    <div id="roots-list-area">
+      <div class="roots-family-grid">
+      ${showing
         .map((family) => {
           const lead = family.words?.[0];
           const domain = state.domainBySlug.get(family.slug);
@@ -778,6 +787,20 @@ function renderFamilyGrid(visibleFamilies) {
         `;
         })
         .join('')}
+      </div>
+      ${
+        remaining > 0
+          ? `
+        <div class="roots-load-more">
+          <button type="button" class="button outline" data-action="load-more-families">
+            展开更多词源家族（剩余 ${remaining} 组）
+          </button>
+          <button type="button" class="text-button" data-action="load-all-families">
+            显示全部 ${visibleFamilies.length} 组
+          </button>
+        </div>`
+          : ''
+      }
     </div>
   `;
 }
@@ -1301,8 +1324,8 @@ function bindEvents() {
       const dir = zoomBtn.getAttribute('data-map-zoom');
       state.mapZoom =
         dir === 'in'
-          ? Math.min(2.4, Number((state.mapZoom + 0.35).toFixed(2)))
-          : Math.max(1, Number((state.mapZoom - 0.35).toFixed(2)));
+          ? Math.min(3.1, Number((state.mapZoom + 0.45).toFixed(2)))
+          : Math.max(1, Number((state.mapZoom - 0.45).toFixed(2)));
       updateStarMapOnly();
       return;
     }
@@ -1504,6 +1527,12 @@ function bindEvents() {
         state.listDomain = 'all';
         state.filterQuery = '';
         render();
+      } else if (action === 'load-more-families') {
+        state.visibleLimit += 60;
+        updateCatalogListOnly();
+      } else if (action === 'load-all-families') {
+        state.visibleLimit = state.families.length;
+        updateCatalogListOnly();
       } else if (action === 'clear-phrase-filter') {
         state.phraseDomain = 'all';
         state.phraseQuery = '';

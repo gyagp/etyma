@@ -1,12 +1,12 @@
 import { escapeHtml, ICONS } from './icons.js';
 
-const VIEW_W = 1360;
-const VIEW_H = 880;
+const VIEW_W = 1480;
+const VIEW_H = 940;
 const CX = VIEW_W / 2;
 const CY = VIEW_H / 2 + 8;
 
-const DOMAIN_RX = 425;
-const DOMAIN_RY = 258;
+const DOMAIN_RX = 465;
+const DOMAIN_RY = 285;
 
 function rad(deg) {
   return (deg * Math.PI) / 180;
@@ -126,33 +126,35 @@ export function computeAtlasLayout(atlas, families) {
     });
 
     const n = domain.slugs.length;
-    // Arrange 12..25 roots per domain into concentric clean rings (1 -> 5 -> remaining)
-    domain.slugs.forEach((slug, idx) => {
+    // Arrange up to 80+ roots per domain cleanly using a golden-angle sunflower spiral
+    // sorted by wordTotal descending so the brightest/biggest hubs sit near the heart of each nebula!
+    const sortedSlugs = [...domain.slugs]
+      .filter((s) => familyBySlug.has(s))
+      .sort(
+        (a, b) =>
+          getFamilyTotalWordCount(familyBySlug.get(b)) -
+          getFamilyTotalWordCount(familyBySlug.get(a)),
+      );
+    const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+    const maxRx = 186;
+    const maxRy = 132;
+
+    sortedSlugs.forEach((slug, idx) => {
       const family = familyBySlug.get(slug);
       if (!family) return;
       domainBySlug.set(slug, domain);
 
       let x = dcx;
       let y = dcy;
-      if (idx === 0) {
-        x = dcx;
-        y = dcy;
-      } else if (idx <= 5) {
-        const ringN = Math.min(5, n - 1);
-        const a = baseAngle + ((idx - 1) / ringN) * Math.PI * 2 + 0.25;
-        x = dcx + Math.cos(a) * 68;
-        y = dcy + Math.sin(a) * 48;
-      } else {
-        const outerN = n - 6;
-        const j = idx - 6;
-        const a = baseAngle + (j / Math.max(1, outerN)) * Math.PI * 2 + 0.14;
-        const stagger = j % 2 === 0 ? 1.08 : 0.88;
-        x = dcx + Math.cos(a) * (138 * stagger);
-        y = dcy + Math.sin(a) * (94 * stagger);
+      if (idx > 0) {
+        const frac = Math.sqrt(idx / Math.max(1, sortedSlugs.length - 1));
+        const a = baseAngle + idx * goldenAngle;
+        x = dcx + Math.cos(a) * (frac * maxRx);
+        y = dcy + Math.sin(a) * (frac * maxRy);
       }
 
-      x = Math.max(58, Math.min(VIEW_W - 58, x));
-      y = Math.max(54, Math.min(VIEW_H - 48, y));
+      x = Math.max(46, Math.min(VIEW_W - 46, x));
+      y = Math.max(46, Math.min(VIEW_H - 42, y));
 
       nodes.set(slug, {
         slug,
@@ -160,6 +162,7 @@ export function computeAtlasLayout(atlas, families) {
         domain,
         x,
         y,
+        rankInDomain: idx,
         label: shortRootLabel(family.root),
         wordTotal: getFamilyTotalWordCount(family),
         degree: 0,
@@ -200,7 +203,7 @@ export function getLinksForSlug(atlas, slug) {
 }
 
 function computeViewBox({ baseW, baseH, zoom, focusPoint }) {
-  const z = Math.max(1, Math.min(2.6, zoom || 1));
+  const z = Math.max(1, Math.min(3.2, zoom || 1));
   if (z <= 1.01) return `0 0 ${baseW} ${baseH}`;
   const vw = baseW / z;
   const vh = baseH / z;
@@ -680,15 +683,15 @@ function renderRootConstellationBody({
                 const dimmed = (activeDomain !== 'all' && activeDomain !== d.id) || !!pieSet;
                 return `
                 <g class="starmap-nebula ${dimmed ? 'is-dimmed' : ''}" data-map-domain="${escapeHtml(d.id)}">
-                  <ellipse cx="${d.cx.toFixed(1)}" cy="${d.cy.toFixed(1)}" rx="192" ry="136" fill="url(#nebula-${d.id})" />
+                  <ellipse cx="${d.cx.toFixed(1)}" cy="${d.cy.toFixed(1)}" rx="228" ry="158" fill="url(#nebula-${d.id})" />
                   <ellipse
                     cx="${d.cx.toFixed(1)}"
                     cy="${d.cy.toFixed(1)}"
-                    rx="154"
-                    ry="108"
+                    rx="198"
+                    ry="140"
                     fill="none"
                     stroke="${d.color}"
-                    stroke-opacity="${activeDomain === d.id ? '0.48' : '0.15'}"
+                    stroke-opacity="${activeDomain === d.id ? '0.52' : '0.16'}"
                     stroke-width="${activeDomain === d.id ? '1.5' : '1'}"
                     stroke-dasharray="4 6"
                   />
@@ -777,7 +780,7 @@ function renderRootConstellationBody({
               .join('')}
           </g>
 
-          <!-- 103 Root Star Nodes -->
+          <!-- Root Star Nodes with clean progressive label LOD (Level of Detail) -->
           <g class="starmap-nodes">
             ${Array.from(nodes.values())
               .map((node) => {
@@ -793,10 +796,20 @@ function renderRootConstellationBody({
                 else if (selectedNode || pairSet || pieSet || !inDomain) nodeClass = 'is-dimmed';
 
                 // Star magnitude reflects total connected common words + cross-root degree
-                const sizeBoost = Math.min(3.5, Math.log2(Math.max(2, node.wordTotal)) * 0.55);
-                const radius = isSelected ? 10 : Math.min(8.4, 3.8 + sizeBoost + node.degree * 0.28);
-                const haloRadius = radius + (isSelected ? 9 : 4);
-                const labelY = node.y + radius + 12;
+                const sizeBoost = Math.min(3.4, Math.log2(Math.max(2, node.wordTotal)) * 0.5);
+                const radius = isSelected ? 9.5 : Math.min(7.8, 3.0 + sizeBoost + node.degree * 0.22);
+                const haloRadius = radius + (isSelected ? 8.5 : 3.2);
+                const labelY = node.y + radius + 11;
+
+                // Level-of-detail labeling: show top hub labels at 100%, show more as user focuses domain or zooms in!
+                const showLabel =
+                  !isSelected &&
+                  (isNeighbor ||
+                    isPair ||
+                    isPie ||
+                    (mapZoom >= 1.75 && inDomain) ||
+                    (activeDomain !== 'all' && inDomain && node.rankInDomain < 26) ||
+                    (activeDomain === 'all' && node.rankInDomain < 9));
 
                 return `
                 <g
@@ -806,6 +819,7 @@ function renderRootConstellationBody({
                   role="button"
                   aria-label="${escapeHtml(`${node.family.root}：${node.family.title}（共 ${node.wordTotal} 个同源词）`)}"
                 >
+                  <title>${escapeHtml(`${node.family.root} · ${node.family.coreMeaning}（${node.wordTotal} 词）`)}</title>
                   <circle
                     class="starmap-node-halo"
                     cx="${node.x.toFixed(1)}"
@@ -820,11 +834,11 @@ function renderRootConstellationBody({
                     r="${radius.toFixed(1)}"
                     fill="${isSelected ? '#fffef9' : node.domain.color}"
                     stroke="${isSelected ? node.domain.color : '#0c221d'}"
-                    stroke-width="${isSelected ? '3' : '1.4'}"
+                    stroke-width="${isSelected ? '2.8' : '1.2'}"
                     ${isSelected || isPair || isPie ? 'filter="url(#star-glow)"' : ''}
                   />
                   ${
-                    !isSelected
+                    showLabel
                       ? `<text
                           class="starmap-node-label"
                           x="${node.x.toFixed(1)}"
@@ -1455,7 +1469,8 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
                     : activeNode
                       ? 'is-dimmed'
                       : '';
-                const r = isSelected ? 8.5 : node.degree >= 2 ? 6.2 : 4.6;
+                const r = isSelected ? 8.5 : node.degree >= 2 ? 6.0 : 4.4;
+                const showWordLabel = isSelected || isNeighbor || mapZoom >= 1.5 || node.degree >= 2 || wordNodes.length <= 95;
                 return `
                 <g
                   class="starmap-node ${cls}"
@@ -1464,11 +1479,12 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
                   role="button"
                   aria-label="${escapeHtml(`${node.word}（${node.item.meaning}）`)}"
                 >
+                  <title>${escapeHtml(`${node.word} · ${node.item.meaning}`)}</title>
                   <circle
                     class="starmap-node-halo"
                     cx="${node.x.toFixed(1)}"
                     cy="${node.y.toFixed(1)}"
-                    r="${(r + (isSelected ? 8 : 4)).toFixed(1)}"
+                    r="${(r + (isSelected ? 8 : 3.5)).toFixed(1)}"
                     fill="${node.domain.color}"
                   />
                   <circle
@@ -1478,15 +1494,19 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
                     r="${r.toFixed(1)}"
                     fill="${isSelected ? '#fffef9' : node.domain.color}"
                     stroke="${isSelected ? '#cef579' : '#081814'}"
-                    stroke-width="${isSelected ? '2.8' : '1.4'}"
+                    stroke-width="${isSelected ? '2.8' : '1.3'}"
                     ${isSelected ? 'filter="url(#word-glow)"' : ''}
                   />
-                  <text
-                    class="starmap-node-label"
-                    x="${node.x.toFixed(1)}"
-                    y="${(node.y + r + 12).toFixed(1)}"
-                    text-anchor="middle"
-                  >${escapeHtml(node.word)}</text>
+                  ${
+                    showWordLabel
+                      ? `<text
+                          class="starmap-node-label"
+                          x="${node.x.toFixed(1)}"
+                          y="${(node.y + r + 11.5).toFixed(1)}"
+                          text-anchor="middle"
+                        >${escapeHtml(node.word)}</text>`
+                      : ''
+                  }
                 </g>`;
               })
               .join('')}

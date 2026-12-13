@@ -3067,3 +3067,12 @@
     font-size: 13px;
   }
 }
+
+.roots-load-more {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}

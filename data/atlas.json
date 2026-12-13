@@ -22,7 +22,51 @@
         "spirare-breathe",
         "curr-love-care",
         "cur-heart-love",
-        "aqua-water"
+        "aqua-water",
+        "pleas-calm",
+        "lax-loose",
+        "crea-grow",
+        "suad-sweet",
+        "grand-big",
+        "al-nourish",
+        "ang-tight",
+        "anim-pain-punish",
+        "hap-luck",
+        "know-care",
+        "char-dear",
+        "grat-please",
+        "gust-taste",
+        "che-joy-face",
+        "breath-steam",
+        "live-life",
+        "grow-green",
+        "corp-body",
+        "hom-human",
+        "mat-mother",
+        "pat-father",
+        "aug-grow",
+        "san-whole-save",
+        "her-heir",
+        "sol-comfort-whole",
+        "phy-grow",
+        "sper-hope",
+        "nerv-sinew",
+        "joy-gaud",
+        "harm-grief",
+        "good-gather",
+        "fright-fear",
+        "bore-pierce",
+        "bath-warm",
+        "fav-favor",
+        "flor-flower",
+        "plan-plant",
+        "poll-wash",
+        "pot-drink",
+        "pat-suffer",
+        "par-bear-parent",
+        "qui-rest",
+        "ser-grave-heavy",
+        "rid-laugh"
       ]
     },
     {
@@ -46,7 +90,37 @@
         "audire-hear",
         "tact-touch",
         "clar-clear",
-        "sol-alone-sun"
+        "sol-alone-sun",
+        "cov-cover",
+        "son-sound",
+        "imag-copy",
+        "vest-track",
+        "bell-beauty",
+        "tact-distinguish",
+        "mov-emotion-extra",
+        "mir-wonder",
+        "ping-paint",
+        "electr-amber",
+        "clim-lean",
+        "broad-wide",
+        "sing-voice",
+        "nounc-report",
+        "par-appear",
+        "see-follow",
+        "high-deep",
+        "circ-search",
+        "ori-rise",
+        "mark-border",
+        "cand-glow",
+        "nois-sea-sick",
+        "foc-hearth",
+        "phan-show",
+        "fle-bend",
+        "vel-veil",
+        "rad-ray",
+        "silen-still",
+        "show-look",
+        "seek-track"
       ]
     },
     {
@@ -71,7 +145,56 @@
         "quaer-seek",
         "tempus-time",
         "nov-new",
-        "auto-self"
+        "auto-self",
+        "esse-be",
+        "fid-trust",
+        "put-think",
+        "cern-sift",
+        "real-thing",
+        "spond-pledge",
+        "sci-know",
+        "alt-other",
+        "dec-fit",
+        "test-witness",
+        "vol-wish",
+        "opt-choose",
+        "read-counsel",
+        "writ-carve",
+        "dram-act",
+        "char-engrave",
+        "pret-interpret",
+        "prob-test",
+        "amuse-muse",
+        "ever-age",
+        "after-back",
+        "think-thank",
+        "mon-warn",
+        "stud-zeal",
+        "ask-seek",
+        "rat-reckon",
+        "arg-bright-argue",
+        "brev-short",
+        "calc-pebble",
+        "ide-see",
+        "where-who",
+        "this-that-there",
+        "late-slow",
+        "card-paper",
+        "should-owe",
+        "must-measure",
+        "caus-cause",
+        "vinc-conquer",
+        "dur-hard",
+        "phil-love",
+        "nom-name",
+        "neg-deny",
+        "math-learn",
+        "myst-close",
+        "devot-vow",
+        "poe-make",
+        "prec-pray",
+        "phras-speak",
+        "reg-ger-carry"
       ]
     },
     {
@@ -101,7 +224,59 @@
         "jacere-throw",
         "pel-drive",
         "volv-roll",
-        "flu-flow"
+        "flu-flow",
+        "fund-pour",
+        "lat-carry",
+        "pet-seek",
+        "pass-step",
+        "sum-take",
+        "turb-whirl",
+        "cit-move",
+        "prope-near",
+        "ante-before",
+        "stri-hit",
+        "steer-firm",
+        "dance-stretch",
+        "rot-wheel",
+        "out-utter",
+        "cross-crux",
+        "tak-touch-take",
+        "get-seize",
+        "way-road",
+        "pot-power",
+        "turn-bend",
+        "fail-deceive",
+        "chang-bend",
+        "mov-try-rub",
+        "mov-drive-lead",
+        "draw-pull-drag",
+        "ris-rise",
+        "foll-full-follow",
+        "begin-open",
+        "it-go",
+        "viol-force",
+        "driv-push",
+        "bat-beat",
+        "sail-sea",
+        "retir-draw",
+        "riv-stream",
+        "threat-press",
+        "again-against",
+        "shock-shake",
+        "tempt-try",
+        "may-might",
+        "velop-wrap",
+        "merg-dip",
+        "err-wander",
+        "hod-way",
+        "fast-firm",
+        "lev-light-lift",
+        "sal-leap",
+        "shoot-shut",
+        "slip-slide",
+        "sink-dip",
+        "rap-seize",
+        "send-journey"
       ]
     },
     {
@@ -130,7 +305,53 @@
         "pars-part",
         "tendere-stretch",
         "sedere-sit",
-        "work-erg"
+        "work-erg",
+        "firm-strong",
+        "fort-strong",
+        "fund-bottom",
+        "plan-flat",
+        "man-stay",
+        "strang-press",
+        "var-change",
+        "art-join",
+        "bas-step",
+        "ser-join",
+        "tex-weave",
+        "cur-point-sharp",
+        "apt-fit",
+        "pract-do",
+        "break-shatter",
+        "skil-divide",
+        "pack-bundle",
+        "cloth-wrap",
+        "chem-pour",
+        "bar-block",
+        "tach-peg",
+        "mak-make",
+        "do-place",
+        "trah-use-util",
+        "prot-cover-roof",
+        "fend-strike",
+        "hel-cover",
+        "ste-star-spread-bed",
+        "ber-bright-carry-keep",
+        "jung-join",
+        "cid-cut",
+        "nect-bind",
+        "punct-point",
+        "cast-throw-fort",
+        "soft-smooth",
+        "thick-dense",
+        "crack-sound",
+        "curl-roll",
+        "knit-knot",
+        "vid-divide",
+        "oper-work",
+        "fig-shape",
+        "plast-mold",
+        "sec-cut",
+        "shap-create",
+        "shelt-shield"
       ]
     },
     {
@@ -160,7 +381,64 @@
         "loc-place",
         "mag-great",
         "min-small",
-        "terr-earth"
+        "terr-earth",
+        "polis-city",
+        "par-equal",
+        "mun-share",
+        "merc-trade",
+        "cent-hundred",
+        "centr-center",
+        "trib-give",
+        "clas-call",
+        "termin-bound",
+        "serv-slave",
+        "camp-field",
+        "cit-citizen",
+        "cresc-trust-judge",
+        "hab-custom",
+        "liber-free",
+        "pac-peace",
+        "equ-even",
+        "coqu-cook",
+        "sing-one",
+        "extr-outside",
+        "inter-inside",
+        "disc-plate",
+        "count-region",
+        "hon-honor",
+        "cheap-trade",
+        "crow-ring",
+        "under-below",
+        "over-above",
+        "all-whole",
+        "giv-give",
+        "dom-house",
+        "num-number",
+        "un-one",
+        "du-two",
+        "fort-chance",
+        "cap-head-extra",
+        "mov-arch-rule",
+        "dem-people",
+        "med-middle",
+        "long-far",
+        "help-aid",
+        "end-edge",
+        "cult-till",
+        "mar-marry",
+        "near-next",
+        "cele-crowd-honor",
+        "work-business",
+        "range-ring",
+        "pol-axis",
+        "mor-custom",
+        "fam-family",
+        "for-door",
+        "plac-flat-place",
+        "sen-old",
+        "rur-country",
+        "sit-place-site",
+        "side-broad"
       ]
     }
   ],
@@ -238,6 +516,24 @@
       "to": "kosmos-order",
       "headline": "东西方的两种宇宙",
       "teaser": "拉丁 universe（合一旋转）× 希腊 cosmos（秩序）"
+    },
+    {
+      "from": "for-door",
+      "to": "ghardh-enclose",
+      "headline": "推开一扇门 → 异域与森林",
+      "teaser": "door、foreign、forest 与 forum 竟全出自 PIE “门”"
+    },
+    {
+      "from": "mon-warn",
+      "to": "memor-mindful",
+      "headline": "记忆 × 缪斯 × 金钱",
+      "teaser": "memory、music 与 money 同出 PIE *men-（思索提醒）"
+    },
+    {
+      "from": "see-follow",
+      "to": "sequi-follow",
+      "headline": "看见 = 眼睛追随",
+      "teaser": "古英语 see 与拉丁 sequence / second 同源 *sekʷ-"
     }
   ],
   "links": [
@@ -982,6 +1278,1616 @@
       "type": "compound",
       "bridge": "autograph / autobiography（自己 auto- + 书写 graph）",
       "detail": "亲手写下名字是 autograph，亲笔写下自己的一生就是 autobiography——把 autos 与 graphein 紧密焊接！"
+    },
+    {
+      "from": "esse-be",
+      "to": "phy-grow",
+      "type": "parallel",
+      "bridge": "存在在场（esse / present）× 自然生长（physis / be）",
+      "detail": "英语动词 be 的变位竟由两个古老印欧词根拼合而成：is 来自 *h₁es-（esse），be 来自 *bʰuH-（physics / build）！"
+    },
+    {
+      "from": "fid-trust",
+      "to": "credere-trust",
+      "type": "parallel",
+      "bridge": "坚定信念（faith / confident）× 托付真心（credit）",
+      "detail": "拉丁语表达信任的双核：fidere 强调内心笃定忠诚（faith / federal），credere 强调把心托付出去（credit / incredible）。"
+    },
+    {
+      "from": "firm-strong",
+      "to": "fort-strong",
+      "type": "parallel",
+      "bridge": "稳固牢靠（confirm / farm）× 强健有力（force / comfort）",
+      "detail": "共同构筑拉丁语“稳固力量”网络，一个给消息敲定确认（confirm），一个给心灵送去力量与慰藉（comfort）。"
+    },
+    {
+      "from": "fund-pour",
+      "to": "flu-flow",
+      "type": "parallel",
+      "bridge": "倾倒熔融（fuse / confuse / refund）× 奔涌流淌（flow / fluent）",
+      "detail": "两种液体隐喻：fundere 像金属熔铸与倾倒汇合，fluere 像江河顺畅流动。"
+    },
+    {
+      "from": "fund-bottom",
+      "to": "bas-step",
+      "type": "parallel",
+      "bridge": "拉丁地基（foundation / profound）× 希腊基座（base / basic）",
+      "detail": "支撑大厦与思想的拉丁-希腊双基石。"
+    },
+    {
+      "from": "polis-city",
+      "to": "cit-citizen",
+      "type": "parallel",
+      "bridge": "希腊城邦（politics / police）× 拉丁市民（city / civil）",
+      "detail": "古典文明的双城记：希腊 polis 长出政治与政策，拉丁 civis 长出城市、公民与文明。"
+    },
+    {
+      "from": "lat-carry",
+      "to": "ferre-bear",
+      "type": "pie",
+      "bridge": "同一拉丁动词的两种形态（ferre → latus）",
+      "detail": "relate / translate 里的 -lat- 正是拉丁动词 ferre（transfer / prefer）的过去分词，血脉一体！"
+    },
+    {
+      "from": "par-equal",
+      "to": "equ-even",
+      "type": "parallel",
+      "bridge": "成对比较（pair / compare / peer）× 水平均等（equal / equation）",
+      "detail": "衡量公平与对等的拉丁双尺。"
+    },
+    {
+      "from": "pet-seek",
+      "to": "quaer-seek",
+      "type": "parallel",
+      "bridge": "竞逐奔赴（compete / appetite / repeat）× 追问探求（question / acquire）",
+      "detail": "主动奔向目标的两组核心拉丁动词。"
+    },
+    {
+      "from": "put-think",
+      "to": "rat-reckon",
+      "type": "parallel",
+      "bridge": "修剪清算（compute / count / reputation）× 推算条理（reason / ratio / rate）",
+      "detail": "拉丁语把“算清楚”与“想明白”完美融为一体的两大支柱。"
+    },
+    {
+      "from": "cern-sift",
+      "to": "sci-know",
+      "type": "parallel",
+      "bridge": "过筛分辨（certain / secret / crisis）× 切分知晓（science / conscious）",
+      "detail": "人类理性都始于“把混杂事物分辨清楚”。"
+    },
+    {
+      "from": "mun-share",
+      "to": "panis-bread",
+      "type": "parallel",
+      "bridge": "共担职责（common / community / communicate）× 共分面包（companion / company）",
+      "detail": "一个从城邦公共职责长出社区与交流，一个从同桌分食面包长出伙伴与公司。"
+    },
+    {
+      "from": "merc-trade",
+      "to": "cheap-trade",
+      "type": "parallel",
+      "bridge": "拉丁商贸（market / commerce）× 日耳曼集市（cheap / shop）",
+      "detail": "罗马商船与北海市集共同写就的商业词源史。"
+    },
+    {
+      "from": "pleas-calm",
+      "to": "grat-please",
+      "type": "parallel",
+      "bridge": "舒心愉悦（please / pleasure）× 感激赞同（grateful / agree）",
+      "detail": "英语里最有温度的礼貌与善意双星。"
+    },
+    {
+      "from": "lax-loose",
+      "to": "solvere-loosen",
+      "type": "parallel",
+      "bridge": "松弛释放（relax / release）× 解开死结（solve / loose）",
+      "detail": "卸下紧绷与解开难题的一对松弛镜像。"
+    },
+    {
+      "from": "cent-hundred",
+      "to": "num-number",
+      "type": "parallel",
+      "bridge": "百数标尺（century / percent / hundred）× 秩序计数（number / economy）",
+      "detail": "人类量化时间与财富的数字星座。"
+    },
+    {
+      "from": "centr-center",
+      "to": "kyklos-circle",
+      "type": "parallel",
+      "bridge": "圆规针尖（center / concentrate）× 圆环车轮（cycle / bicycle）",
+      "detail": "古希腊几何的一对搭档：先扎稳圆心（kentron），再画出完美圆环（kyklos）。"
+    },
+    {
+      "from": "trib-give",
+      "to": "dare-give",
+      "type": "parallel",
+      "bridge": "部落奉献（contribute / distribute）× 递出馈赠（data / donate / tradition）",
+      "detail": "分享与给予的两座拉丁丰碑。"
+    },
+    {
+      "from": "cov-cover",
+      "to": "prot-cover-roof",
+      "type": "parallel",
+      "bridge": "掀开幕布（cover / discover）× 撑起屋檐（protect / detect）",
+      "detail": "盖上便是遮蔽保护，掀开便是发现与侦破！"
+    },
+    {
+      "from": "plan-flat",
+      "to": "plac-flat-place",
+      "type": "parallel",
+      "bridge": "拉丁平整（plain / plan / explain）× 希腊宽平（place / plate / flat）",
+      "detail": "平展桌面上诞生的规划、解释、广场与餐盘。"
+    },
+    {
+      "from": "real-thing",
+      "to": "ver-true",
+      "type": "parallel",
+      "bridge": "实在事物（real / reality / republic）× 确凿真实（very / verify）",
+      "detail": "求真务实的拉丁哲学双核。"
+    },
+    {
+      "from": "man-stay",
+      "to": "sedere-sit",
+      "type": "parallel",
+      "bridge": "长久留存（remain / permanent）× 安稳落座（sit / reside / settle）",
+      "detail": "描绘定居、恒久与安稳的静态双星。"
+    },
+    {
+      "from": "strang-press",
+      "to": "tendere-stretch",
+      "type": "parallel",
+      "bridge": "束紧压力（strict / stress / straight）× 拉紧伸展（tense / attention / extend）",
+      "detail": "绷紧琴弦的两种力学表达。"
+    },
+    {
+      "from": "pass-step",
+      "to": "grad-step",
+      "type": "parallel",
+      "bridge": "跨步经过（pass / passenger / expand）× 拾级迈步（grade / progress / graduate）",
+      "detail": "一步步走出来的旅途与成长。"
+    },
+    {
+      "from": "spond-pledge",
+      "to": "devot-vow",
+      "type": "parallel",
+      "bridge": "立誓回应（respond / responsible）× 许愿奉献（vote / vow / devote）",
+      "detail": "古罗马契约仪式里诞生的责任、投票与挚爱奉献。"
+    },
+    {
+      "from": "var-change",
+      "to": "chang-bend",
+      "type": "parallel",
+      "bridge": "斑斓多变（vary / variety / various）× 互换流转（change / exchange）",
+      "detail": "世界永不停歇的变化双韵。"
+    },
+    {
+      "from": "art-join",
+      "to": "tex-weave",
+      "type": "parallel",
+      "bridge": "巧手装配（art / article / harmony / order）× 经纬编织（text / context / technology）",
+      "detail": "人类创造艺术、文本与科技的两大印欧匠艺词根！"
+    },
+    {
+      "from": "clas-call",
+      "to": "vocare-call",
+      "type": "parallel",
+      "bridge": "号角分班（class / classic / council）× 开口呼唤（voice / vocabulary / advocate）",
+      "detail": "声音召唤出的班级秩序与言语世界。"
+    },
+    {
+      "from": "crea-grow",
+      "to": "aug-grow",
+      "type": "parallel",
+      "bridge": "孕育生长（create / creature / increase）× 培育壮大（author / authority / autumn）",
+      "detail": "创造者（creator）与作者（author）背后，竟都是“让生命成长壮大”！"
+    },
+    {
+      "from": "termin-bound",
+      "to": "finire-end",
+      "type": "parallel",
+      "bridge": "田埂界石（term / determine）× 划定终点（fine / define / infinite）",
+      "detail": "为概念与目标立下清晰边界的拉丁双柱。"
+    },
+    {
+      "from": "sum-take",
+      "to": "capere-take",
+      "type": "parallel",
+      "bridge": "拿取耗用（assume / consume / example）× 抓取容纳（capture / accept / concept）",
+      "detail": "英语最高频的两大拉丁“拿取”动词体系。"
+    },
+    {
+      "from": "serv-slave",
+      "to": "servare-keep",
+      "type": "parallel",
+      "bridge": "形似异源对照：效劳（serve / deserve）× 守护（preserve / observe）",
+      "detail": "这对拼写酷似的邻居最容易混淆：把它们放进星图对照，从此一眼分清！"
+    },
+    {
+      "from": "son-sound",
+      "to": "phone-sound",
+      "type": "parallel",
+      "bridge": "拉丁声响（sound / person / resonate）× 希腊声波（telephone / symphony）",
+      "detail": "声音穿越面具成了“人”（person），穿越电线成了“电话”（telephone）。"
+    },
+    {
+      "from": "suad-sweet",
+      "to": "pleas-calm",
+      "type": "parallel",
+      "bridge": "甘甜劝说（sweet / persuade）× 舒心愉悦（please / pleasure）",
+      "detail": "语言最温柔的说服力。"
+    },
+    {
+      "from": "imag-copy",
+      "to": "mir-wonder",
+      "type": "parallel",
+      "bridge": "影像想象（image / imagine / imitate）× 明镜惊叹（mirror / admire / smile）",
+      "detail": "镜子与想象力共同映照出的内心画卷。"
+    },
+    {
+      "from": "alt-other",
+      "to": "var-change",
+      "type": "parallel",
+      "bridge": "另一选择（alter / alternative / else）× 多彩变化（vary / various）",
+      "detail": "跳出单一路径、拥抱多元可能。"
+    },
+    {
+      "from": "bell-beauty",
+      "to": "dec-fit",
+      "type": "parallel",
+      "bridge": "悦目动人（beauty / beautiful）× 得体雅致（decorate / decent）",
+      "detail": "拉丁语审美的两条温润支流。"
+    },
+    {
+      "from": "camp-field",
+      "to": "terr-earth",
+      "type": "parallel",
+      "bridge": "开阔原野（camp / campus / champion）× 厚实陆地（territory / terrace）",
+      "detail": "人类在大地上安营扎寨与建起校园的故事。"
+    },
+    {
+      "from": "ser-join",
+      "to": "nect-bind",
+      "type": "parallel",
+      "bridge": "首尾串列（series / insert / desert）× 绳扣互联（connect / nexus）",
+      "detail": "编串成列与交织成网的连接双核。"
+    },
+    {
+      "from": "tact-distinguish",
+      "to": "punct-point",
+      "type": "parallel",
+      "bridge": "针尖刻记（distinguish / instinct / style）× 笔尖落点（point / appoint / punctual）",
+      "detail": "用微小落点划分清晰轮廓与风格的拉丁双针。"
+    },
+    {
+      "from": "turb-whirl",
+      "to": "shock-shake",
+      "type": "parallel",
+      "bridge": "旋涡扰动（disturb / trouble / turbine）× 震动摇晃（shock / shake）",
+      "detail": "打破平静的动荡能量。"
+    },
+    {
+      "from": "cit-move",
+      "to": "movere-move",
+      "type": "parallel",
+      "bridge": "唤起激动（excite / cite / recite）× 拨动位移（move / emotion / motion）",
+      "detail": "让人心里一动、兴致盎然的动力双星。"
+    },
+    {
+      "from": "test-witness",
+      "to": "prob-test",
+      "type": "parallel",
+      "bridge": "证人见证（test / contest / protest）× 试金核验（prove / approve / improve）",
+      "detail": "检验真相与公开发声的双重力量。"
+    },
+    {
+      "from": "cresc-trust-judge",
+      "to": "valere-strong",
+      "type": "parallel",
+      "bridge": "定价赏识（price / prize / appreciate）× 内在份量（value / valid / available）",
+      "detail": "看见事物真正价值的两种拉丁表达。"
+    },
+    {
+      "from": "prope-near",
+      "to": "near-next",
+      "type": "parallel",
+      "bridge": "拉丁靠近（approach / approximate / proper）× 古英语近邻（near / next / neighbor）",
+      "detail": "一步步走近身旁的跨语支呼应。"
+    },
+    {
+      "from": "vol-wish",
+      "to": "opt-choose",
+      "type": "parallel",
+      "bridge": "顺从本心（will / well / volunteer）× 慧眼挑选（option / adopt / optimist）",
+      "detail": "自由意志与主动选择的光明双星。"
+    },
+    {
+      "from": "hab-custom",
+      "to": "mor-custom",
+      "type": "parallel",
+      "bridge": "沿袭习俗（custom / customer / costume）× 社群公德（moral / morale）",
+      "detail": "日常习惯沉淀为社会风尚与品德。"
+    },
+    {
+      "from": "mov-emotion-extra",
+      "to": "nounc-report",
+      "type": "parallel",
+      "bridge": "高声探测与掌声（explore / applaud / explode）× 广场宣告（announce / pronounce）",
+      "detail": "充满声音表现力的拉丁动词族。"
+    },
+    {
+      "from": "grand-big",
+      "to": "mag-great",
+      "type": "parallel",
+      "bridge": "年长宏伟（grand / grandfather）× 宏大更多（major / master / much）",
+      "detail": "宏大意象的拉丁双巨头。"
+    },
+    {
+      "from": "liber-free",
+      "to": "cur-heart-love",
+      "type": "parallel",
+      "bridge": "拉丁自由（liberty / liberal / deliver）× 日耳曼自由（free / friend / love）",
+      "detail": "英语里同时拥有拉丁 liberty 与古英语 freedom 两套自由词族！"
+    },
+    {
+      "from": "pac-peace",
+      "to": "pend-hang",
+      "type": "parallel",
+      "bridge": "结清言和（peace / pay / Pacific）× 称重付账（spend / expensive / depend）",
+      "detail": "古人付账原来同时连着“平息安宁”（pay）和“天平称重”（spend）！"
+    },
+    {
+      "from": "cur-point-sharp",
+      "to": "oddr-point",
+      "type": "parallel",
+      "bridge": "锋利尖锐（acid / acute / edge）× 凸出尖角（odd / odds）",
+      "detail": "尖端意象跨语支的绝妙呼应。"
+    },
+    {
+      "from": "apt-fit",
+      "to": "art-join",
+      "type": "parallel",
+      "bridge": "贴合适配（adapt / attitude / couple）× 巧手接合（art / harmony）",
+      "detail": "恰到好处的契合之美。"
+    },
+    {
+      "from": "al-nourish",
+      "to": "grow-green",
+      "type": "parallel",
+      "bridge": "滋养长成（adult / old / world）× 抽芽青翠（grow / green / grass）",
+      "detail": "生命从幼苗长成参天大树与完整世界。"
+    },
+    {
+      "from": "ante-before",
+      "to": "end-edge",
+      "type": "pie",
+      "bridge": "PIE *h₂énts（前端边界 → 拉丁 ante 在前 × 古英语 end 尽头）",
+      "detail": "同一颗原始印欧“边界前沿”词根，在拉丁语指向最前面的 advance / ancient，在古英语指向另一端尽头的 end / weekend！"
+    },
+    {
+      "from": "ang-tight",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "胸口发紧（anxious / anger）× 细腻感受（sympathy / empathy）",
+      "detail": "人类情绪在身体与心灵的真实映照。"
+    },
+    {
+      "from": "anim-pain-punish",
+      "to": "pat-suffer",
+      "type": "parallel",
+      "bridge": "痛楚惩戒（pain / punish / penalty）× 忍耐承受（patient / passion）",
+      "detail": "直面苦痛与淬炼耐心的对话。"
+    },
+    {
+      "from": "ping-paint",
+      "to": "graph-write",
+      "type": "parallel",
+      "bridge": "涂色作画（paint / picture / depict）× 刻画描绘（photograph / geography）",
+      "detail": "用颜料与光线记录世界的艺术双璧。"
+    },
+    {
+      "from": "coqu-cook",
+      "to": "panis-bread",
+      "type": "parallel",
+      "bridge": "炉火烹调（cook / kitchen / cookie / biscuit）× 温热面包（companion / pantry）",
+      "detail": "人间烟火味最浓的餐桌双星。"
+    },
+    {
+      "from": "electr-amber",
+      "to": "lumin-light",
+      "type": "parallel",
+      "bridge": "琥珀静电（electric / electronic）× 暗夜微光（illuminate / luminous）",
+      "detail": "人类点亮黑夜的科技与诗意。"
+    },
+    {
+      "from": "pract-do",
+      "to": "agere-act",
+      "type": "parallel",
+      "bridge": "希腊实践（practice / practical / pragmatic）× 拉丁行动（act / active / action）",
+      "detail": "从动手实践到持续行动的跨语支呼应。"
+    },
+    {
+      "from": "hap-luck",
+      "to": "cadere-fall",
+      "type": "parallel",
+      "bridge": "维京好运（happen / happy / perhaps）× 拉丁骰子落下（chance / accident）",
+      "detail": "英语谈论机缘巧合的两大风味来源。"
+    },
+    {
+      "from": "sing-one",
+      "to": "un-one",
+      "type": "parallel",
+      "bridge": "同为“一”（same / single / similar）× 合一单位（one / unit / unique）",
+      "detail": "“一”与“相同”的哲学双生根。"
+    },
+    {
+      "from": "clim-lean",
+      "to": "slip-slide",
+      "type": "parallel",
+      "bridge": "倾斜斜坡（climate / incline / decline / climb）× 顺滑斜坡（slope / slide / slip）",
+      "detail": "倾角、坡度与滑行的空间力学。"
+    },
+    {
+      "from": "read-counsel",
+      "to": "legere-gather",
+      "type": "parallel",
+      "bridge": "古英语解意阅读（read / ready / riddle）× 拉丁拾穗阅读（lecture / legend / collect）",
+      "detail": "两大文明对“阅读”最迷人的隐喻：一个叫揣摩解谜，一个叫拾起麦穗！"
+    },
+    {
+      "from": "writ-carve",
+      "to": "scribere-write",
+      "type": "parallel",
+      "bridge": "日耳曼刻符（write / writer）× 拉丁刻写（script / describe）",
+      "detail": "无论北欧卢恩符文还是古罗马蜡板，人类最初的“写”全都是用力刻划！"
+    },
+    {
+      "from": "break-shatter",
+      "to": "rupt-break",
+      "type": "parallel",
+      "bridge": "古英语折断（break / breakfast / fragile）× 拉丁冲破（erupt / interrupt / bankrupt）",
+      "detail": "英语最常用的两大“打破”词根，一个破开清晨空腹，一个砸断钱庄长凳！"
+    },
+    {
+      "from": "know-care",
+      "to": "curr-love-care",
+      "type": "parallel",
+      "bridge": "古英语挂念（care / careful）× 拉丁照料（cure / secure / curious）",
+      "detail": "拼写与意思惊人相似、却各自独立生长的“关怀双星”！"
+    },
+    {
+      "from": "stri-hit",
+      "to": "bat-beat",
+      "type": "parallel",
+      "bridge": "敲击挥笔（strike / stroke / striking）× 交锋击打（battle / debate / battery）",
+      "detail": "充满冲击力的动作双族。"
+    },
+    {
+      "from": "skil-divide",
+      "to": "skeran-cut",
+      "type": "parallel",
+      "bridge": "维京分辨技艺（skill / scale）× 利刃裁剪（shear / share / shirt / skirt）",
+      "detail": "敏锐分辨与精准裁剪练就的工匠精神。"
+    },
+    {
+      "from": "steer-firm",
+      "to": "regere-rule",
+      "type": "parallel",
+      "bridge": "海上掌舵（steer / steel / stern）× 直尺引路（direct / rule / right）",
+      "detail": "在风浪与陆地上稳稳把正方向的领航双星。"
+    },
+    {
+      "from": "pack-bundle",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "整装打包（pack / package / backpack）× 绳结捆束（bind / bundle / bond）",
+      "detail": "把散落行囊收拢齐整的实用双星。"
+    },
+    {
+      "from": "broad-wide",
+      "to": "ster-spread",
+      "type": "parallel",
+      "bridge": "宽阔播撒（broad / broadcast / abroad）× 平铺延展（street / straw / strew）",
+      "detail": "向四面八方舒展铺开的空间画面。"
+    },
+    {
+      "from": "dram-act",
+      "to": "agere-act",
+      "type": "parallel",
+      "bridge": "希腊舞台行动（drama / dramatic）× 拉丁驱动表演（act / action）",
+      "detail": "戏剧本质上就是人类行动的艺术镜像。"
+    },
+    {
+      "from": "chem-pour",
+      "to": "solvere-loosen",
+      "type": "parallel",
+      "bridge": "炼金熔合（chemistry / chemical）× 溶解化开（dissolve / solution）",
+      "detail": "物质转化与融合的科学双核。"
+    },
+    {
+      "from": "char-engrave",
+      "to": "scribere-write",
+      "type": "parallel",
+      "bridge": "希腊刻印品格（character / characteristic）× 拉丁铭刻（inscribe / script）",
+      "detail": "刻在纸上是字符，刻在生命里就是性格。"
+    },
+    {
+      "from": "char-dear",
+      "to": "cur-heart-love",
+      "type": "parallel",
+      "bridge": "拉丁珍爱（charity / cherish）× 日耳曼挚爱（love / believe / friend）",
+      "detail": "人间善意与爱意最温柔的交汇。"
+    },
+    {
+      "from": "sing-voice",
+      "to": "phone-sound",
+      "type": "parallel",
+      "bridge": "歌声吟诵（sing / song / accent / chant）× 声波交响（symphony / microphone）",
+      "detail": "从清唱民谣到宏大交响的音乐光谱。"
+    },
+    {
+      "from": "extr-outside",
+      "to": "inter-inside",
+      "type": "parallel",
+      "bridge": "门外非凡（extra / extreme / strange）⟷ 深入内部（enter / internal / intimate）",
+      "detail": "拉丁语内外空间最工整的一组镜面坐标！"
+    },
+    {
+      "from": "pret-interpret",
+      "to": "lat-carry",
+      "type": "parallel",
+      "bridge": "口译阐释（interpret / interpreter）× 笔译跨海（translate / relation）",
+      "detail": "架起跨文化理解的两座翻译桥梁。"
+    },
+    {
+      "from": "disc-plate",
+      "to": "plac-flat-place",
+      "type": "parallel",
+      "bridge": "圆盘书桌（disc / dish / desk / discuss）× 平底瓷盘与广场（plate / place / plaza）",
+      "detail": "日常餐桌与书桌背后藏着的古希腊几何身影。"
+    },
+    {
+      "from": "rot-wheel",
+      "to": "kyklos-circle",
+      "type": "parallel",
+      "bridge": "拉丁车轮（rotate / roll / role / control / round）× 希腊车轮（cycle / bicycle / recycle）",
+      "detail": "人类最伟大的发明“轮子”，在拉丁语和希腊语里各自转出庞大的现代词库！"
+    },
+    {
+      "from": "count-region",
+      "to": "regere-rule",
+      "type": "parallel",
+      "bridge": "迎面乡野（country / countryside / encounter）× 划定疆域（region / royal）",
+      "detail": "从乡野风光到广袤国度的地理双星。"
+    },
+    {
+      "from": "par-appear",
+      "to": "phan-show",
+      "type": "parallel",
+      "bridge": "拉丁现身（appear / transparent）× 希腊显现（phenomenon / fantasy / emphasis）",
+      "detail": "让隐藏事物清晰现身的古典视觉双核。"
+    },
+    {
+      "from": "bar-block",
+      "to": "claudere-close",
+      "type": "parallel",
+      "bridge": "横木阻挡（bar / barrier / embarrass）× 关门合拢（close / include / exclude）",
+      "detail": "划出阻隔与边界的日常意象。"
+    },
+    {
+      "from": "amuse-muse",
+      "to": "memor-mindful",
+      "type": "pie",
+      "bridge": "PIE *men-（思索铭记 → 缪斯 music / museum × 记忆 memory / mind）",
+      "detail": "古希腊神话里缪斯女神的母亲正是“记忆女神”——music、museum 与 memory、mind 在五千年前本出一源！"
+    },
+    {
+      "from": "hon-honor",
+      "to": "dec-fit",
+      "type": "parallel",
+      "bridge": "荣誉诚实（honor / honest）× 体面尊严（decent / dignity）",
+      "detail": "立身处世的品格双星。"
+    },
+    {
+      "from": "che-joy-face",
+      "to": "joy-gaud",
+      "type": "parallel",
+      "bridge": "眉开眼笑（cheer / cheerful / chair）× 欢喜珠宝（joy / enjoy / jewel）",
+      "detail": "带来好心情的两组欢快词族。"
+    },
+    {
+      "from": "crow-ring",
+      "to": "range-ring",
+      "type": "parallel",
+      "bridge": "花冠圆环（crown / curve / crowd）× 圆环队列（ring / range / arrange / rank）",
+      "detail": "由圆环与排列生出的秩序之美。"
+    },
+    {
+      "from": "tach-peg",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "钉牢木桩（attach / attack / stake）× 系紧绳结（bind / bond / bundle）",
+      "detail": "固定、依恋与进攻的日耳曼动作图谱。"
+    },
+    {
+      "from": "ever-age",
+      "to": "tempus-time",
+      "type": "parallel",
+      "bridge": "漫长时代（ever / every / age / eternal）× 时节节拍（temporary / temperature / time）",
+      "detail": "横跨古英语与拉丁语的宏大时间网络。"
+    },
+    {
+      "from": "under-below",
+      "to": "over-above",
+      "type": "parallel",
+      "bridge": "下方深处（under / down / below）⟷ 凌空上方（over / above / super / summit）",
+      "detail": "撑起三维垂直空间的上下对称轴。"
+    },
+    {
+      "from": "out-utter",
+      "to": "inter-inside",
+      "type": "parallel",
+      "bridge": "推门向外（out / outside / outcome）⟷ 步入内部（in / enter / internal）",
+      "detail": "由内而外最直观的空间对仗。"
+    },
+    {
+      "from": "cross-crux",
+      "to": "way-road",
+      "type": "parallel",
+      "bridge": "十字路口（cross / across / crucial / cruise）× 远方道路（way / voyage / obvious）",
+      "detail": "旅途、交汇与关键抉择的地理双星。"
+    },
+    {
+      "from": "after-back",
+      "to": "ante-before",
+      "type": "parallel",
+      "bridge": "身后午后（after / afternoon / back）⟷ 前方先机（advance / advantage / ancient）",
+      "detail": "时间轴上的前与后。"
+    },
+    {
+      "from": "all-whole",
+      "to": "hal-whole",
+      "type": "parallel",
+      "bridge": "全体独自（all / alone / always）× 完整治愈（whole / heal / holiday）",
+      "detail": "古英语表达“整体与圆满”的一对支柱。"
+    },
+    {
+      "from": "breath-steam",
+      "to": "spirare-breathe",
+      "type": "parallel",
+      "bridge": "日耳曼呼吸与麦香（breath / bread / brew）× 拉丁呼吸与灵感（spirit / inspire）",
+      "detail": "古英语里呼吸与烤面包发酵同源，拉丁语里呼吸与灵感精神同源！"
+    },
+    {
+      "from": "mak-make",
+      "to": "facere-make",
+      "type": "parallel",
+      "bridge": "古英语巧手制作（make / match / mate）× 拉丁造物（fact / factory / perfect）",
+      "detail": "日常“制作”与学术“创造”的双引擎。"
+    },
+    {
+      "from": "do-place",
+      "to": "ponere-place",
+      "type": "parallel",
+      "bridge": "PIE *dʰeh₁-（do / deed / theme / thesis）× 拉丁安放（position / compose / propose）",
+      "detail": "把想法放定下来化为行动与论题。"
+    },
+    {
+      "from": "tak-touch-take",
+      "to": "capere-take",
+      "type": "parallel",
+      "bridge": "维京拿取（take / mistake / undertake）× 拉丁抓取（capture / accept / concept）",
+      "detail": "维京日常动词与拉丁学术词根的奇妙对照。"
+    },
+    {
+      "from": "giv-give",
+      "to": "dare-give",
+      "type": "parallel",
+      "bridge": "日耳曼赠予（give / gift / forgive）× 拉丁交付（data / date / donate / tradition）",
+      "detail": "礼物、宽恕、数据与传统，都从一双递出的手开始。"
+    },
+    {
+      "from": "get-seize",
+      "to": "capere-take",
+      "type": "parallel",
+      "bridge": "抓住领悟（get / forget / comprehend / surprise）× 接纳容纳（capture / receive）",
+      "detail": "用手“抓住”永远是人类形容“理解”最直观的动作！"
+    },
+    {
+      "from": "see-follow",
+      "to": "sequi-follow",
+      "type": "pie",
+      "bridge": "PIE *sekʷ-（追随 → 古英语 see 看见 × 拉丁 sequence / pursue 跟随）",
+      "detail": "眼睛追随着物体移动就叫“看见”（see），脚步追随在后就叫“跟随”（sequence / second）——五千年前是同一个词！"
+    },
+    {
+      "from": "think-thank",
+      "to": "memor-mindful",
+      "type": "parallel",
+      "bridge": "思念致谢（think / thought / thank）× 铭记回忆（memory / mind / remember）",
+      "detail": "因为把善意留在心头反复思念，思考（think）才长出了感谢（thank）。"
+    },
+    {
+      "from": "live-life",
+      "to": "bios-life",
+      "type": "parallel",
+      "bridge": "古英语存留活着（live / life / alive / leave）× 古希腊生命（biology / symbiosis）",
+      "detail": "跨越日耳曼与古希腊的生命礼赞。"
+    },
+    {
+      "from": "dom-house",
+      "to": "ghardh-enclose",
+      "type": "parallel",
+      "bridge": "屋檐家宅（domestic / domain / dome）× 篱笆花园（garden / yard / courtyard）",
+      "detail": "从一间木屋到一圈花园的家园建筑史。"
+    },
+    {
+      "from": "corp-body",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "躯体集团（corporate / incorporate）× 头颅首领（capital / captain / chief）",
+      "detail": "现代商业词汇几乎整套借用了人体隐喻！"
+    },
+    {
+      "from": "du-two",
+      "to": "un-one",
+      "type": "parallel",
+      "bridge": "一分为二（two / twin / doubt / between）⟷ 合众为一（one / unit / unique）",
+      "detail": "数字一与二撑起的团结与思辨。"
+    },
+    {
+      "from": "hom-human",
+      "to": "terr-earth",
+      "type": "parallel",
+      "bridge": "泥土之子（human / humble）× 厚实大地（territory / terrace）",
+      "detail": "拉丁语里“人类”（homo）和“谦逊”（humble）都来自脚下的泥土（humus）。"
+    },
+    {
+      "from": "mat-mother",
+      "to": "pat-father",
+      "type": "parallel",
+      "bridge": "母质矩阵（mother / material / matter / matrix）× 父辈范式（father / patriot / pattern）",
+      "detail": "父母两字在拉丁语里分别孕育出“物质材料”与“范式榜样”！"
+    },
+    {
+      "from": "pot-power",
+      "to": "valere-strong",
+      "type": "parallel",
+      "bridge": "潜能可能（power / possible / potential）× 强健价值（value / valid / available）",
+      "detail": "支撑现代能动性与价值的拉丁双核。"
+    },
+    {
+      "from": "san-whole-save",
+      "to": "hal-whole",
+      "type": "parallel",
+      "bridge": "拉丁完好平安（safe / save / salute）× 古英语完整健康（whole / heal / health）",
+      "detail": "人类对“平安完整”的双语祈愿。"
+    },
+    {
+      "from": "fort-chance",
+      "to": "ferre-bear",
+      "type": "pie",
+      "bridge": "PIE *bher-（带来 → 拉丁 fortune 命运带来的福气 × transfer / birth）",
+      "detail": "幸运女神 Fortuna 的名字竟与 birth、fertile、transfer 同根——命运正是“生活带给你的一切”！"
+    },
+    {
+      "from": "mon-warn",
+      "to": "memor-mindful",
+      "type": "pie",
+      "bridge": "PIE *men-（思索提醒 → money / monitor / monument × memory / mind / remember）",
+      "detail": "连“金钱”（money）都和“记忆”（memory）出自同一颗古老的思考词根 *men-！"
+    },
+    {
+      "from": "cap-head-extra",
+      "to": "over-above",
+      "type": "parallel",
+      "bridge": "高山堆积（mountain / amount / prominent）× 峰顶超越（summit / super / over）",
+      "detail": "仰望高峰生出的数量与卓越隐喻。"
+    },
+    {
+      "from": "mov-arch-rule",
+      "to": "prim-first",
+      "type": "parallel",
+      "bridge": "希腊开端统领（archive / archaeology / hierarchy）× 拉丁第一先导（prime / primary / first）",
+      "detail": "探寻起点与秩序的希腊-拉丁双翼。"
+    },
+    {
+      "from": "dem-people",
+      "to": "polis-city",
+      "type": "parallel",
+      "bridge": "城邦民众（democracy / epidemic / pandemic）× 城邦治理（politics / policy / police）",
+      "detail": "古希腊公共生活的双子星座。"
+    },
+    {
+      "from": "stud-zeal",
+      "to": "ducere-lead",
+      "type": "parallel",
+      "bridge": "热忱钻研（study / student / studio）× 引导潜能（educate / conduct）",
+      "detail": "好学的热忱与启发潜能的教育。"
+    },
+    {
+      "from": "med-middle",
+      "to": "centr-center",
+      "type": "parallel",
+      "bridge": "拉丁居中（middle / medium / media / immediate）× 希腊圆心（center / concentrate）",
+      "detail": "居中连接与向心聚焦的空间双核。"
+    },
+    {
+      "from": "long-far",
+      "to": "high-deep",
+      "type": "parallel",
+      "bridge": "水平延展（long / length / belong）× 垂直纵深（high / height / deep / depth）",
+      "detail": "共同构筑日常物理空间的长、高、深。"
+    },
+    {
+      "from": "turn-bend",
+      "to": "vertere-turn",
+      "type": "parallel",
+      "bridge": "车床绕行（turn / return / tour）× 翻转宇宙（version / reverse / universe）",
+      "detail": "英语日常“转”与学术“转”的绝佳双拍。"
+    },
+    {
+      "from": "trah-use-util",
+      "to": "work-erg",
+      "type": "parallel",
+      "bridge": "物尽其用（use / useful / usual / utility）× 能量运作（work / energy / organize）",
+      "detail": "实干与效用的经典搭档。"
+    },
+    {
+      "from": "fend-strike",
+      "to": "ward-watch",
+      "type": "parallel",
+      "bridge": "拉丁盾挡（defend / fence / offend）× 日耳曼守望（ward / guard / aware）",
+      "detail": "守护安全与划定防线的双语呼应。"
+    },
+    {
+      "from": "circ-search",
+      "to": "quaer-seek",
+      "type": "parallel",
+      "bridge": "绕圈巡查（search / research / circle）× 追问探求（question / inquire / acquire）",
+      "detail": "科学探索的两种姿态：绕遍四周仔细搜寻，打破砂锅一路追问。"
+    },
+    {
+      "from": "fail-deceive",
+      "to": "cedere-go",
+      "type": "parallel",
+      "bridge": "失足落空（fail / fault / default）⟷ 顺畅成功（succeed / proceed）",
+      "detail": "探索路上必经的尝试、失误与抵达。"
+    },
+    {
+      "from": "mov-try-rub",
+      "to": "filum-thread",
+      "type": "parallel",
+      "bridge": "搓捻筛验（try / trial / thread / throw）× 细线串连（file / profile / filament）",
+      "detail": "古英语 thread（捻成的线）与拉丁 filum（细线）的跨语支呼应。"
+    },
+    {
+      "from": "ask-seek",
+      "to": "seek-track",
+      "type": "parallel",
+      "bridge": "开口探问（ask / answer / swear）× 循迹追寻（seek / sake）",
+      "detail": "日耳曼原生词里直率的提问与追寻。"
+    },
+    {
+      "from": "hel-cover",
+      "to": "cov-cover",
+      "type": "parallel",
+      "bridge": "PIE *ḱel- 遮蔽（hall / cell / color / conceal）× 拉丁遮盖（cover / discover）",
+      "detail": "竟然连“大厅”（hall）、“细胞”（cell）和“颜色”（color）都长在“温柔遮盖”这同一棵古树上！"
+    },
+    {
+      "from": "ste-star-spread-bed",
+      "to": "sedere-sit",
+      "type": "parallel",
+      "bridge": "平放躺定（lie / lay / layer / law / fellow）× 安稳落座（sit / set / settle / president）",
+      "detail": "古英语里坐（sit/set）与躺（lie/lay）构成最工整的姿势动词对称。"
+    },
+    {
+      "from": "her-heir",
+      "to": "gen-birth",
+      "type": "parallel",
+      "bridge": "代代继承（heir / heritage / inherit）× 血脉世代（generation / gene / nature）",
+      "detail": "把基因与文化传递给下一代的传承双星。"
+    },
+    {
+      "from": "sol-comfort-whole",
+      "to": "crea-grow",
+      "type": "pie",
+      "bridge": "谷神 Ceres（cereal 麦片）× 生长创造（create / creature / increase）",
+      "detail": "清晨碗里的麦片（cereal）和激发灵感的创造（create），都来自古罗马孕育丰收的同一词根！"
+    },
+    {
+      "from": "mov-drive-lead",
+      "to": "ducere-lead",
+      "type": "parallel",
+      "bridge": "古英语领路装载（lead / leader / load）× 拉丁引水领路（educate / conduct / produce）",
+      "detail": "两大语言里最核心的“引路者”对照。"
+    },
+    {
+      "from": "ber-bright-carry-keep",
+      "to": "tenere-hold",
+      "type": "parallel",
+      "bridge": "古英语握守（hold / keep / uphold）× 拉丁握持（contain / maintain / sustain）",
+      "detail": "日耳曼与拉丁“稳稳握住”的一对双星。"
+    },
+    {
+      "from": "draw-pull-drag",
+      "to": "trahere-draw",
+      "type": "parallel",
+      "bridge": "古英语拉画（draw / drawer / drag / draft）× 拉丁牵画（tractor / attract / portrait）",
+      "detail": "两种语言不约而同把“拉动”和“画画”用同一个词根表达！"
+    },
+    {
+      "from": "ris-rise",
+      "to": "ori-rise",
+      "type": "parallel",
+      "bridge": "古英语日出升起（rise / raise / sunrise）× 拉丁日出起源（origin / orient）",
+      "detail": "清晨太阳升起处，既是日出（sunrise），也是东方（orient）与起源（origin）！"
+    },
+    {
+      "from": "foll-full-follow",
+      "to": "sequi-follow",
+      "type": "parallel",
+      "bridge": "古英语跟随（follow / follower）× 拉丁跟随（sequence / second / pursue）",
+      "detail": "日常追随与学术序列的完美呼应。"
+    },
+    {
+      "from": "help-aid",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "伸手相助（help / aid）× 托举支持（support）",
+      "detail": "并肩扶持的温暖双星。"
+    },
+    {
+      "from": "begin-open",
+      "to": "it-go",
+      "type": "parallel",
+      "bridge": "推门启程（begin / open / start）× 迈步开端（initial / exit / transit）",
+      "detail": "开启每一段新旅程的入口双核。"
+    },
+    {
+      "from": "caus-cause",
+      "to": "rat-reckon",
+      "type": "parallel",
+      "bridge": "因果事由（cause / because / excuse）× 理性条理（reason / rational）",
+      "detail": "回答“为什么”的两大思维支柱。"
+    },
+    {
+      "from": "vinc-conquer",
+      "to": "cedere-go",
+      "type": "parallel",
+      "bridge": "以理折服（victory / convince）× 步入成功（succeed / exceed）",
+      "detail": "赢得胜利与说服人心的进取双星。"
+    },
+    {
+      "from": "velop-wrap",
+      "to": "plicare-fold",
+      "type": "parallel",
+      "bridge": "拆封展开（develop / envelope）× 层层折叠（simple / complex / display）",
+      "detail": "把包裹着的潜能一步步展开呈现！"
+    },
+    {
+      "from": "vid-divide",
+      "to": "pars-part",
+      "type": "parallel",
+      "bridge": "一分为二（divide / individual / device）× 切分一份（part / partner / department）",
+      "detail": "拆解整体与尊重最小个体（individual）的智慧。"
+    },
+    {
+      "from": "dur-hard",
+      "to": "firm-strong",
+      "type": "parallel",
+      "bridge": "持久坚韧（during / endure / durable）× 稳固牢靠（firm / confirm）",
+      "detail": "经得起时间检验的韧性与稳固。"
+    },
+    {
+      "from": "oper-work",
+      "to": "work-erg",
+      "type": "parallel",
+      "bridge": "拉丁协作作品（operate / cooperate / opera）× 希腊-日耳曼劳作（work / energy / organize）",
+      "detail": "从音乐歌剧到团队协作的创造力双峰。"
+    },
+    {
+      "from": "fig-shape",
+      "to": "formare-shape",
+      "type": "parallel",
+      "bridge": "揉捏陶土（figure / fiction / dough / lady）× 模具塑形（form / inform / transform）",
+      "detail": "赋予万物形象与故事的两大塑形词根。"
+    },
+    {
+      "from": "merg-dip",
+      "to": "aqua-water",
+      "type": "parallel",
+      "bridge": "破水浮现（emerge / emergency / merge / immerse）× 生命之水（water / marine / aquarium）",
+      "detail": "水中潜行与破水而出的鲜活画面。"
+    },
+    {
+      "from": "err-wander",
+      "to": "faran-travel",
+      "type": "parallel",
+      "bridge": "漫步走偏（error / erratic）× 渡口前行（fare / ferry / farewell）",
+      "detail": "旅途中的直行与偶发岔路。"
+    },
+    {
+      "from": "foc-hearth",
+      "to": "centr-center",
+      "type": "parallel",
+      "bridge": "壁炉焦点（focus / fuel）× 圆规圆心（center / concentrate）",
+      "detail": "把光热与注意力聚于一点的专注双星！"
+    },
+    {
+      "from": "hod-way",
+      "to": "way-road",
+      "type": "parallel",
+      "bridge": "希腊路径方法（method / period / episode）× 日耳曼-拉丁道路（way / vehicle / voyage）",
+      "detail": "所有“方法”（method）的本义，原来都是找到一条好走的路！"
+    },
+    {
+      "from": "phil-love",
+      "to": "cur-heart-love",
+      "type": "parallel",
+      "bridge": "希腊挚爱智慧（philosophy / philanthropy）× 日耳曼-拉丁热爱（love / amateur / friend）",
+      "detail": "横跨三大语源的爱与智慧交响。"
+    },
+    {
+      "from": "plast-mold",
+      "to": "fig-shape",
+      "type": "parallel",
+      "bridge": "希腊模塑（plastic / plaster）× 拉丁揉捏（figure / fiction / dough）",
+      "detail": "人类双手的柔韧塑形艺术。"
+    },
+    {
+      "from": "pol-axis",
+      "to": "rot-wheel",
+      "type": "parallel",
+      "bridge": "希腊转轴极点（pole / polar / pulley）× 拉丁车轮（rotate / roll / control）",
+      "detail": "有轴（pole）才有轮转（rotate），共同驱动天地旋转。"
+    },
+    {
+      "from": "nom-name",
+      "to": "gno-know",
+      "type": "parallel",
+      "bridge": "呼唤真名（name / noun / anonymous / synonym）× 辨认认知（know / recognize / note）",
+      "detail": "叫出名字是认识万物（know）的第一步。"
+    },
+    {
+      "from": "neg-deny",
+      "to": "dicere-say",
+      "type": "parallel",
+      "bridge": "摇头说不（no / negative / deny / negotiate）× 开口宣告（dictionary / predict / verdict）",
+      "detail": "肯定宣告与否定商榷的语言张力。"
+    },
+    {
+      "from": "myst-close",
+      "to": "claudere-close",
+      "type": "parallel",
+      "bridge": "希腊闭唇秘仪（mystery / mysterious / myth）× 拉丁合门（close / conclude / closet）",
+      "detail": "轻掩的门扉与未揭的面纱同样引人入胜。"
+    },
+    {
+      "from": "fam-family",
+      "to": "dom-house",
+      "type": "parallel",
+      "bridge": "同屋家人（family / familiar）× 家宅穹顶（domestic / domain / dome）",
+      "detail": "构筑温暖家庭记忆的拉丁双星。"
+    },
+    {
+      "from": "fav-favor",
+      "to": "grat-please",
+      "type": "parallel",
+      "bridge": "善意偏爱（favor / favorite）× 优雅感激（grace / grateful / agree）",
+      "detail": "人与人之间彼此善待的美好回响。"
+    },
+    {
+      "from": "fast-firm",
+      "to": "firm-strong",
+      "type": "parallel",
+      "bridge": "日耳曼紧固疾驰（fast / fasten / steadfast）× 拉丁坚固（firm / confirm）",
+      "detail": "稳稳扣牢与疾驰前行的力量对照。"
+    },
+    {
+      "from": "flor-flower",
+      "to": "grow-green",
+      "type": "parallel",
+      "bridge": "绽放繁花（flower / flourish / flour / bloom）× 抽芽青翠（grow / green / grass）",
+      "detail": "从嫩芽破土到繁花盛开与麦粉飘香的春日画卷。"
+    },
+    {
+      "from": "for-door",
+      "to": "ghardh-enclose",
+      "type": "parallel",
+      "bridge": "迈出家门（door / foreign / forest / forum）× 围起庭院（garden / yard / courtyard）",
+      "detail": "推开院门（door），门内是花园庭院，门外便是森林、广场与异国远方！"
+    },
+    {
+      "from": "plan-plant",
+      "to": "pes-foot",
+      "type": "parallel",
+      "bridge": "脚掌踏土栽苗（plant / transplant）× 双脚远征（pedal / pioneer / pedestrian）",
+      "detail": "连“植物”（plant）最初都藏着农夫轻轻踩实泥土的那只脚掌！"
+    },
+    {
+      "from": "poe-make",
+      "to": "facere-make",
+      "type": "parallel",
+      "bridge": "希腊语言造物（poem / poet / poetry）× 拉丁手工造物（fact / factory / perfect）",
+      "detail": "在古希腊，写诗（poiein）和木匠造物用的是同一个动词“创造”！"
+    },
+    {
+      "from": "poll-wash",
+      "to": "aqua-water",
+      "type": "parallel",
+      "bridge": "水冲洗涤（pollute / dilute / laundry）× 清澈水源（water / marine / hydrate）",
+      "detail": "清水既能洗净衣物，也提醒我们守护水源不被污染。"
+    },
+    {
+      "from": "prec-pray",
+      "to": "spond-pledge",
+      "type": "parallel",
+      "bridge": "低声祈愿（pray / prayer / precarious）× 庄严许诺（respond / responsible）",
+      "detail": "心怀敬意发出的祈求与郑重回响。"
+    },
+    {
+      "from": "phras-speak",
+      "to": "logos-word",
+      "type": "parallel",
+      "bridge": "精妙措辞（phrase / paraphrase）× 理性言辞（logic / dialogue / prologue）",
+      "detail": "古希腊语言艺术的两颗明珠。"
+    },
+    {
+      "from": "par-bear-parent",
+      "to": "gen-birth",
+      "type": "parallel",
+      "bridge": "养育父母（parent / parental）× 血脉诞生（generation / nature / kind）",
+      "detail": "延续人类世代的温暖双星。"
+    },
+    {
+      "from": "qui-rest",
+      "to": "silen-still",
+      "type": "parallel",
+      "bridge": "安息清净（quiet / quit / quite）× 静默无声（silent / silence）",
+      "detail": "在喧嚣世界里辟出一方宁静的听觉双星。"
+    },
+    {
+      "from": "fle-bend",
+      "to": "mir-wonder",
+      "type": "parallel",
+      "bridge": "光影折返（reflect / flexible）× 镜面惊叹（mirror / admire / smile）",
+      "detail": "镜子（mirror）把光线折返（reflect），让我们看见世界与自己。"
+    },
+    {
+      "from": "lev-light-lift",
+      "to": "ser-grave-heavy",
+      "type": "parallel",
+      "bridge": "轻盈抬升（relief / elevator / relevant）⟷ 沉重引力（serious / gravity / grief）",
+      "detail": "轻与重在物理与情感上最诗意的一组对称！"
+    },
+    {
+      "from": "sal-leap",
+      "to": "movere-move",
+      "type": "parallel",
+      "bridge": "跃起反跳（result / resilient / salmon）× 律动位移（move / motion / emotion）",
+      "detail": "充满弹性与生机的生命跃动。"
+    },
+    {
+      "from": "vel-veil",
+      "to": "cov-cover",
+      "type": "parallel",
+      "bridge": "掀开薄纱（veil / reveal / revelation）× 揭开幕布（cover / discover）",
+      "detail": "reveal 与 discover 构成人类探索真相最美的一对近义双星！"
+    },
+    {
+      "from": "sec-cut",
+      "to": "cid-cut",
+      "type": "parallel",
+      "bridge": "锯切分段（section / insect / segment）× 一刀斩断（decide / precise / scissors）",
+      "detail": "拉丁语两把精准刻刀：一把把世界切分成板块与昆虫三节，一把斩断犹豫做出决定！"
+    },
+    {
+      "from": "sen-old",
+      "to": "al-nourish",
+      "type": "parallel",
+      "bridge": "资深长老（senior / senate / sir）× 岁月长成（old / elder / adult / world）",
+      "detail": "时间沉淀出的资历与智慧。"
+    },
+    {
+      "from": "shap-create",
+      "to": "formare-shape",
+      "type": "parallel",
+      "bridge": "古英语塑形（shape / landscape / -ship）× 拉丁塑形（form / transform）",
+      "detail": "英语塑造外形与抽象关系的双语主力。"
+    },
+    {
+      "from": "shoot-shut",
+      "to": "jacere-throw",
+      "type": "parallel",
+      "bridge": "古英语疾射关栓（shoot / shut / shuttle）× 拉丁抛射（project / reject / jet）",
+      "detail": "一箭离弦与光束投射的动态呼应。"
+    },
+    {
+      "from": "sink-dip",
+      "to": "merg-dip",
+      "type": "parallel",
+      "bridge": "古英语沉入（sink / sunken）× 拉丁潜浮（emerge / submerge / immerse）",
+      "detail": "水下的下沉与破水浮现。"
+    },
+    {
+      "from": "rid-laugh",
+      "to": "mir-wonder",
+      "type": "parallel",
+      "bridge": "开怀大笑（ridiculous / ridicule）× 惊奇微笑（smile / mirror / admire）",
+      "detail": "脸上绽放的笑意与幽默感。"
+    },
+    {
+      "from": "rad-ray",
+      "to": "lumin-light",
+      "type": "parallel",
+      "bridge": "辐条射线与根（radio / ray / root / radical）× 温暖微光（illuminate / luminous）",
+      "detail": "向四方发散的光芒与深扎土层的词根！"
+    },
+    {
+      "from": "rap-seize",
+      "to": "currere-run",
+      "type": "parallel",
+      "bridge": "疾速急流（rapid / rapture）× 奔涌溪流（current / currency / course）",
+      "detail": "描绘速度与奔流的拉丁双拍。"
+    },
+    {
+      "from": "reg-ger-carry",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "举止记册（register / gesture / suggest / digest）× 搬运汇报（report / support / transport）",
+      "detail": "拉丁语“携带”三大词根（portare / ferre / gerere）至此全部会师星图！"
+    },
+    {
+      "from": "rur-country",
+      "to": "count-region",
+      "type": "parallel",
+      "bridge": "开阔乡野与房间（rural / rustic / room）× 迎面国度（country / countryside）",
+      "detail": "田园牧歌与广袤乡野的双重画卷。"
+    },
+    {
+      "from": "sit-place-site",
+      "to": "loc-place",
+      "type": "parallel",
+      "bridge": "立足处境（site / situation / website）× 大地坐标（local / locate / allocate）",
+      "detail": "从物理选址到现代网站的坐标双星。"
+    },
+    {
+      "from": "shelt-shield",
+      "to": "prot-cover-roof",
+      "type": "parallel",
+      "bridge": "古英语避风盾牌（shelter / shield / shell）× 拉丁屋檐保护（protect / deck）",
+      "detail": "遮风挡雨的贴心守护双星。"
+    },
+    {
+      "from": "show-look",
+      "to": "specere-look",
+      "type": "parallel",
+      "bridge": "古英语展示（show / showcase）× 拉丁观看（spectator / spectrum / inspect）",
+      "detail": "看与被看的舞台双面。"
+    },
+    {
+      "from": "side-broad",
+      "to": "broad-wide",
+      "type": "parallel",
+      "bridge": "并肩侧面（side / beside / seaside）× 宽阔播撒（broad / broadcast / wide）",
+      "detail": "古英语最具构词活力的空间伙伴。"
+    },
+    {
+      "from": "send-journey",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "古英语寄送（send / sender）× 拉丁派送（mission / message / transmit）",
+      "detail": "一封信在古英语和拉丁语里的两种出发方式。"
+    },
+    {
+      "from": "ide-see",
+      "to": "videre-see",
+      "type": "pie",
+      "bridge": "PIE *weyd-（看见 → 希腊 idea / ideal × 拉丁 video / vision × 古英语 wise）",
+      "detail": "脑海里的“点子”（idea）、屏幕上的“视频”（video）和“智慧”（wise），在五千年前都是同一双“看见世界”的眼睛！"
+    },
+    {
+      "from": "where-who",
+      "to": "this-that-there",
+      "type": "parallel",
+      "bridge": "好奇发问（who / what / where / quality）⟷ 精准指明（the / this / that / there）",
+      "detail": "一问一指，搭起人类语言最基础的逻辑坐标系！"
+    },
+    {
+      "from": "good-gather",
+      "to": "sing-one",
+      "type": "parallel",
+      "bridge": "契合汇聚（good / gather / together）× 相同聚集（same / similar / assemble）",
+      "detail": "美好的事物总让人愿意聚到一起。"
+    },
+    {
+      "from": "soft-smooth",
+      "to": "thick-dense",
+      "type": "parallel",
+      "bridge": "轻柔顺滑（soft / software）× 厚实浓密（thick / thickness）",
+      "detail": "古英语最具触感的材质对照。"
+    },
+    {
+      "from": "late-slow",
+      "to": "ever-age",
+      "type": "parallel",
+      "bridge": "放慢压轴（late / last / let）× 绵延岁月（ever / age / eternal）",
+      "detail": "体验时间快慢与终点的日耳曼节奏。"
+    },
+    {
+      "from": "again-against",
+      "to": "vertere-turn",
+      "type": "parallel",
+      "bridge": "重逢相对（again / against）× 掉头逆转（reverse / versus）",
+      "detail": "迎面相遇与再次折返的动作对称。"
+    },
+    {
+      "from": "work-business",
+      "to": "work-erg",
+      "type": "parallel",
+      "bridge": "忙碌正事（busy / business）× 劳作能量（work / energy / organize）",
+      "detail": "日常职场与创造活力的日耳曼双翼。"
+    },
+    {
+      "from": "fright-fear",
+      "to": "ang-tight",
+      "type": "parallel",
+      "bridge": "惊恐敬畏（fright / awe / awesome / awful）× 焦虑愤怒（anxious / anger）",
+      "detail": "人类面对未知时最真实的心跳波动。"
+    },
+    {
+      "from": "bore-pierce",
+      "to": "punct-point",
+      "type": "parallel",
+      "bridge": "单调钻孔（bore / boring / bother）× 精准落点（point / punctual）",
+      "detail": "一个慢慢磨穿令人犯困，一个精准点破直击要害！"
+    },
+    {
+      "from": "card-paper",
+      "to": "scribere-write",
+      "type": "parallel",
+      "bridge": "莎草图纸（card / chart / cartoon）× 刻写文本（script / describe）",
+      "detail": "承载人类文字、地图与漫画的纸页双星。"
+    },
+    {
+      "from": "tempt-try",
+      "to": "mov-try-rub",
+      "type": "parallel",
+      "bridge": "拉丁试探（attempt / tempt）× 古法语筛验（try / trial）",
+      "detail": "迈出第一步去尝试的两套常用表达。"
+    },
+    {
+      "from": "crack-sound",
+      "to": "break-shatter",
+      "type": "parallel",
+      "bridge": "咔嚓裂开（crack / crash）× 折断突破（break / breakthrough / fragile）",
+      "detail": "自带音效的破裂动作双拍。"
+    },
+    {
+      "from": "curl-roll",
+      "to": "volv-roll",
+      "type": "parallel",
+      "bridge": "轻轻卷曲（curl / curly）× 卷动演化（evolve / volume / revolution）",
+      "detail": "从一缕卷发到一卷古书的曲线之美。"
+    },
+    {
+      "from": "should-owe",
+      "to": "habere-have",
+      "type": "parallel",
+      "bridge": "日耳曼欠债应当（shall / should）× 拉丁欠债义务（debt / due / duty）",
+      "detail": "英语的 should 和拉丁语的 duty/debt 不约而同都源自“欠着应当履行的责任”！"
+    },
+    {
+      "from": "may-might",
+      "to": "pot-power",
+      "type": "parallel",
+      "bridge": "古英语力量可能（may / might / maybe / main）× 拉丁力量可能（power / possible / potential）",
+      "detail": "英语里“力量”自然演化为“可能”的跨语支奇迹！"
+    },
+    {
+      "from": "must-measure",
+      "to": "modus-measure",
+      "type": "parallel",
+      "bridge": "古英语尺度必须（must / meet）× 拉丁尺度分寸（mode / model / modern）",
+      "detail": "恰到好处的空间与必然相遇。"
+    },
+    {
+      "from": "knit-knot",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "编织成网（knit / knot / net / internet）× 绳结系牢（bind / bond / band）",
+      "detail": "古人打结织成的渔网（net），今天竟成了连接全人类的 internet！"
+    },
+    {
+      "from": "it-go",
+      "to": "venire-come",
+      "type": "parallel",
+      "bridge": "走出去（exit / initial / transit）⟷ 迎面走来（event / invent / adventure）",
+      "detail": "一去一来织就人生所有出发与抵达。"
+    },
+    {
+      "from": "jung-join",
+      "to": "nect-bind",
+      "type": "parallel",
+      "bridge": "套轭结合（join / joint / yoga）× 绳扣互联（connect / nexus）",
+      "detail": "连接万物与身心的两座古老桥梁。"
+    },
+    {
+      "from": "mar-marry",
+      "to": "fam-family",
+      "type": "parallel",
+      "bridge": "缔结婚约（marry / marriage / wedding）× 温暖家庭（family / familiar）",
+      "detail": "由相爱携手走入同一屋檐的家庭篇章。"
+    },
+    {
+      "from": "nerv-sinew",
+      "to": "filum-thread",
+      "type": "parallel",
+      "bridge": "弓弦神经（nerve / nervous / neuron / needle）× 细线串连（file / filament）",
+      "detail": "如细丝般精密传递信号的自然造物。"
+    },
+    {
+      "from": "nois-sea-sick",
+      "to": "sail-sea",
+      "type": "parallel",
+      "bridge": "海船导航与喧嚣（navy / navigate / noise）× 扬帆远航（sail / sailor）",
+      "detail": "人类驶向星辰大海留下的航海语言遗产。"
+    },
+    {
+      "from": "riv-stream",
+      "to": "flu-flow",
+      "type": "parallel",
+      "bridge": "河岸抵达与溯源（river / arrive / rival / derive）× 江河流淌（flow / fluent / influence）",
+      "detail": "顺着河岸与水流，看懂“抵达”、“对手”和“词源衍生”（derive）怎样从同一条河里流出来！"
+    },
+    {
+      "from": "harm-grief",
+      "to": "ser-grave-heavy",
+      "type": "parallel",
+      "bridge": "损伤无害（harm / harmless）× 沉重悲痛（grief / grave / serious）",
+      "detail": "学会远离伤害、珍视安康的温暖提醒。"
+    },
+    {
+      "from": "threat-press",
+      "to": "press-push",
+      "type": "parallel",
+      "bridge": "古英语紧逼（threat / threaten / thrust）× 拉丁按压（press / pressure / express）",
+      "detail": "感受无形压迫与释放表达的力量对比。"
+    },
+    {
+      "from": "gust-taste",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "身体与生命星域共振",
+      "detail": "同属于「身体与生命」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "sper-hope",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "身体与生命星域共振",
+      "detail": "同属于「身体与生命」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "bath-warm",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "身体与生命星域共振",
+      "detail": "同属于「身体与生命」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "pot-drink",
+      "to": "caput-head",
+      "type": "parallel",
+      "bridge": "身体与生命星域共振",
+      "detail": "同属于「身体与生命」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "vest-track",
+      "to": "videre-see",
+      "type": "parallel",
+      "bridge": "视听、光与星辰星域共振",
+      "detail": "同属于「视听、光与星辰」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "mark-border",
+      "to": "videre-see",
+      "type": "parallel",
+      "bridge": "视听、光与星辰星域共振",
+      "detail": "同属于「视听、光与星辰」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "cand-glow",
+      "to": "videre-see",
+      "type": "parallel",
+      "bridge": "视听、光与星辰星域共振",
+      "detail": "同属于「视听、光与星辰」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "arg-bright-argue",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "心灵、时间与书写星域共振",
+      "detail": "同属于「心灵、时间与书写」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "brev-short",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "心灵、时间与书写星域共振",
+      "detail": "同属于「心灵、时间与书写」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "calc-pebble",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "心灵、时间与书写星域共振",
+      "detail": "同属于「心灵、时间与书写」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "math-learn",
+      "to": "pathos-feeling",
+      "type": "parallel",
+      "bridge": "心灵、时间与书写星域共振",
+      "detail": "同属于「心灵、时间与书写」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "dance-stretch",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "行进、流动与承载星域共振",
+      "detail": "同属于「行进、流动与承载」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "viol-force",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "行进、流动与承载星域共振",
+      "detail": "同属于「行进、流动与承载」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "driv-push",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "行进、流动与承载星域共振",
+      "detail": "同属于「行进、流动与承载」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "retir-draw",
+      "to": "portare-carry",
+      "type": "parallel",
+      "bridge": "行进、流动与承载星域共振",
+      "detail": "同属于「行进、流动与承载」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "cloth-wrap",
+      "to": "filum-thread",
+      "type": "parallel",
+      "bridge": "造物、连结与破立星域共振",
+      "detail": "同属于「造物、连结与破立」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "cast-throw-fort",
+      "to": "filum-thread",
+      "type": "parallel",
+      "bridge": "造物、连结与破立星域共振",
+      "detail": "同属于「造物、连结与破立」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "cult-till",
+      "to": "metron-measure",
+      "type": "parallel",
+      "bridge": "秩序、家园与烟火星域共振",
+      "detail": "同属于「秩序、家园与烟火」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
+    },
+    {
+      "from": "cele-crowd-honor",
+      "to": "metron-measure",
+      "type": "parallel",
+      "bridge": "秩序、家园与烟火星域共振",
+      "detail": "同属于「秩序、家园与烟火」具身认知星域，从不同历史语源共同描绘人类这一核心体验领域。"
     }
   ],
   "wordRelationTypes": {
@@ -1655,6 +3561,160 @@
       "type": "semantic-shift",
       "label": "展开古羊皮卷 → 生物演化与书卷",
       "detail": "同出拉丁 volvere（卷动展开）：卷成一轴的书是 volume，生命蓝图在亿万年间徐徐“向外展开”便是 evolve！"
+    },
+    {
+      "from": "think",
+      "to": "thank",
+      "type": "doublet",
+      "label": "日耳曼温情双生：反复思念 → 由衷感谢",
+      "detail": "古英语里把他人善意长久放在心里思索（think），自然就生出了真挚的 thank（感谢）！"
+    },
+    {
+      "from": "flower",
+      "to": "flour",
+      "type": "doublet",
+      "label": "同音同源：盛开的花 × 小麦最精之花（面粉）",
+      "detail": "面粉 flour 最初拼写就是 flower（小麦磨出的“精华之花”），18 世纪才分出拼写，至今读音完全一样！"
+    },
+    {
+      "from": "door",
+      "to": "foreign",
+      "type": "doublet",
+      "label": "PIE *dʰwer-（家门）：门内 × 门外异乡",
+      "detail": "每天推开的 door 和“外国的” foreign、“森林” forest、“论坛” forum 竟然全出自“门”这一词根！"
+    },
+    {
+      "from": "school",
+      "to": "study",
+      "type": "semantic-shift",
+      "label": "古希腊“闲暇”（school）× 拉丁“热忱”（study）",
+      "detail": "学校最初不是苦差事——希腊语 school 原意是“闲暇”，拉丁语 study 原意是“兴致勃勃的热忱”！"
+    },
+    {
+      "from": "money",
+      "to": "memory",
+      "type": "doublet",
+      "label": "PIE *men-：提醒女神铸币坊 × 记忆",
+      "detail": "古罗马在“提醒女神”朱诺·莫涅塔神庙旁铸钱，让 money 与 monitor、monument、memory 成了远古一家人！"
+    },
+    {
+      "from": "idea",
+      "to": "video",
+      "type": "doublet",
+      "label": "PIE *weyd-：心灵看见（idea）× 肉眼看见（video）",
+      "detail": "希腊语 idea（脑海蓝图）、拉丁语 video（我看见）与古英语 wise（智慧）共享同一双远古眼睛！"
+    },
+    {
+      "from": "river",
+      "to": "arrive",
+      "type": "semantic-shift",
+      "label": "河岸（ripa）→ 帆船靠岸抵达（arrive）",
+      "detail": "arrive 字面就是 ad-（朝向）+ ripa（河岸），而隔河共用同一溪水的邻居竟然叫 rival（对手）！"
+    },
+    {
+      "from": "arrive",
+      "to": "rival",
+      "type": "semantic-shift",
+      "label": "同出拉丁“河岸”：靠岸抵达 × 隔河对手",
+      "detail": "两条船靠上岸叫 arrive，住在同一条溪流两岸因用水暗自较劲的邻人叫 rival！"
+    },
+    {
+      "from": "poison",
+      "to": "potion",
+      "type": "doublet",
+      "label": "同出拉丁 potio（一口药水）的明暗分叉",
+      "detail": "奇幻故事里的魔药 potion 与让人色变的毒药 poison，在拉丁语里原本是完全相同的“一口饮品”！"
+    },
+    {
+      "from": "music",
+      "to": "memory",
+      "type": "doublet",
+      "label": "PIE *men-：缪斯之乐 × 记忆女神",
+      "detail": "古希腊神话里缪斯女神由记忆女神所生，语言学上 music、museum 与 memory 也的确同源 *men-！"
+    },
+    {
+      "from": "patient",
+      "to": "passion",
+      "type": "semantic-shift",
+      "label": "同出拉丁 pati（承受）：耐心病人 × 炽热激情",
+      "detail": "静心承受等待叫 patient（耐心/病人），心头承受着炙热情感奔涌就成了 passion（激情）！"
+    },
+    {
+      "from": "cell",
+      "to": "color",
+      "type": "doublet",
+      "label": "PIE *ḱel-（遮盖）：细胞小室 × 表面色彩",
+      "detail": "修道士隐居小屋（cell，后指生物细胞与手机）、大厅（hall）与覆盖表面的颜色（color）竟同出一源！"
+    },
+    {
+      "from": "focus",
+      "to": "fuel",
+      "type": "semantic-shift",
+      "label": "壁炉火塘（focus）× 添进炉膛的柴火（fuel）",
+      "detail": "摄影和学习里的“专注焦点”（focus）原本就是家里的壁炉火塘，给它添柴的就是 fuel！"
+    },
+    {
+      "from": "live",
+      "to": "leave",
+      "type": "doublet",
+      "label": "PIE *leyp-（留存）：继续活着 × 留在原地离开",
+      "detail": "古英语里“留在这个世界继续活”（live）与“把东西留在身后走开”（leave）竟然同根！"
+    },
+    {
+      "from": "grow",
+      "to": "green",
+      "type": "doublet",
+      "label": "原始日耳曼 *grōaną：生长 × 正在生长的颜色",
+      "detail": "草木抽芽生长（grow）时呈现的那抹生命之色就是 green（绿色），嫩草就是 grass！"
+    },
+    {
+      "from": "mother",
+      "to": "material",
+      "type": "doublet",
+      "label": "拉丁 mater（母亲）→ 母树干 → 材料与物质",
+      "detail": "古罗马木匠把生出枝干的“母树干”称作 materia，由此长出了 material（材料）与 matter（物质、事由）！"
+    },
+    {
+      "from": "father",
+      "to": "pattern",
+      "type": "doublet",
+      "label": "拉丁 pater（父亲）→ 资助榜样 → 图案范式",
+      "detail": "pattern（模式、图案）原本指“像父辈模范一样供人效仿的样板”，与 father / patriot 远古同源！"
+    },
+    {
+      "from": "see",
+      "to": "second",
+      "type": "doublet",
+      "label": "PIE *sekʷ-：眼睛追随（see）× 紧跟在第一后（second）",
+      "detail": "眼睛追随着事物移动叫 see，紧跟在第一名后面排第二叫 second，两者在五千年前同根！"
+    },
+    {
+      "from": "nice",
+      "to": "science",
+      "type": "semantic-shift",
+      "label": "反差大反转：ne-scius（无知单纯）→ 美好（nice）",
+      "detail": "science 是“清晰知晓”，加上否定前缀 ne- 的 nice 原指“天真无知”，几百年后竟反转成英语最暖的夸赞词！"
+    },
+    {
+      "from": "develop",
+      "to": "envelope",
+      "type": "semantic-shift",
+      "label": "古法语反义一对：包进信封 ⟷ 展开发展",
+      "detail": "en-velop 是把信纸“包进去”（信封），de-velop 是把潜能“一层层拆封展开”（发展）！"
+    },
+    {
+      "from": "choose",
+      "to": "disgust",
+      "type": "doublet",
+      "label": "PIE *ǵews-（品尝）：尝鲜挑选 × 倒胃口厌恶",
+      "detail": "古英语里“先尝一口挑出最好的”成了 choose，拉丁语“倒了胃口”成了 disgust！"
+    },
+    {
+      "from": "awesome",
+      "to": "awful",
+      "type": "doublet",
+      "label": "古诺尔斯语 agi（敬畏）走向相反的两极",
+      "detail": "曾经两个词都表示“令人肃然敬畏”，后来 awesome 成了“太棒了”，awful 却滑向了“太糟了”！"
     }
   ],
   "pieSuperRoots": [
@@ -1736,6 +3796,69 @@
         "gno-know"
       ],
       "story": "横跨三大语支：古英语 know / can、拉丁 recognize / note / noble 与希腊 diagnose 皆出一源！"
+    },
+    {
+      "id": "pie-weyd",
+      "pie": "*weyd-",
+      "meaning": "看见 → 影像、点子与智慧",
+      "slugs": [
+        "videre-see",
+        "ide-see"
+      ],
+      "story": "屏幕上的 video、脑海里的 idea、古英语的 wise（智慧），五千年前是同一双“看见”的眼睛！"
+    },
+    {
+      "id": "pie-men",
+      "pie": "*men-",
+      "meaning": "思考、铭记、提醒与金钱",
+      "slugs": [
+        "memor-mindful",
+        "mon-warn",
+        "amuse-muse"
+      ],
+      "story": "memory（记忆）、music/museum（缪斯）、monitor（提醒）乃至 money（金钱），全都出自同一颗人类“思索”词根 *men-！"
+    },
+    {
+      "id": "pie-bher",
+      "pie": "*bʰer-",
+      "meaning": "承载、孕育、隐喻与命运",
+      "slugs": [
+        "ferre-bear",
+        "lat-carry",
+        "fort-chance"
+      ],
+      "story": "横跨三语支：日耳曼 birth（诞生）、拉丁 transfer / fortune（命运带来之物）与希腊 metaphor（隐喻）！"
+    },
+    {
+      "id": "pie-sekw",
+      "pie": "*sekʷ-",
+      "meaning": "目光追随（看见）× 脚步追随",
+      "slugs": [
+        "see-follow",
+        "sequi-follow"
+      ],
+      "story": "古英语 see（眼睛追随着看）与拉丁 sequence / second / pursue（脚步紧随其后）是惊人的远古亲戚！"
+    },
+    {
+      "id": "pie-dheh",
+      "pie": "*dʰeh₁-",
+      "meaning": "安放、施行与论题",
+      "slugs": [
+        "do-place",
+        "facere-make",
+        "credere-trust"
+      ],
+      "story": "英语最万能的 do / deed、希腊语的 theme / thesis / synthesis、拉丁 facere 与 credere 皆由它开枝散叶！"
+    },
+    {
+      "id": "pie-kel",
+      "pie": "*ḱel-",
+      "meaning": "温柔遮蔽：大厅、细胞与颜色",
+      "slugs": [
+        "hel-cover",
+        "cov-cover"
+      ],
+      "story": "遮风挡雨的 hall（大厅）、护头 helmet、小屋 cell（细胞）与覆于表层的 color（颜色）竟长在同一棵古树上！"
     }
   ]
 }
