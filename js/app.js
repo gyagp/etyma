@@ -2,6 +2,7 @@ import { escapeHtml, ICONS } from './icons.js';
 import { lookupPhonetics, speakText } from './speech.js';
 import {
   buildWordIndex,
+  findSubConstellationForSlug,
   getFamilyTotalWordCount,
   getLinksForSlug,
   getWordLinksForWord,
@@ -78,18 +79,17 @@ const state = {
   exploreInput: '',
   exploreError: '',
   highlightWord: null,
-  // Star Map navigation & focus state
-  mapMode: 'roots',
-  mapSelectedSlug: 'kard-heart',
-  mapSelectedWord: null,
+  // Star Map 4-Lens navigation & semantic zoom state
+  mapMode: 'galaxy', // 'galaxy' | 'strata' | 'matrix' | 'words'
   mapDomain: 'all',
-  mapRelation: 'all',
+  mapSubId: null,
+  mapSelectedSlug: null,
+  mapSelectedWord: null,
+  mapStrataId: 'strata-per',
+  mapPrefixId: 're',
   mapWordRelation: 'all',
-  mapPieId: null,
-  mapHighlightPair: null,
-  mapZoom: 1,
   mapSearch: '',
-  mapHistory: ['kard-heart'],
+  mapHistory: [],
 };
 
 function normalizeWord(value) {
@@ -499,14 +499,13 @@ function renderStarMapProps(fullView) {
     atlas: state.atlas,
     families: state.families,
     mode: state.mapMode,
+    activeDomain: state.mapDomain,
+    activeSubId: state.mapSubId,
     selectedSlug: state.mapSelectedSlug,
     selectedWord: state.mapSelectedWord,
-    activeDomain: state.mapDomain,
-    activeRelation: state.mapRelation,
+    activeStrataId: state.mapStrataId,
+    activePrefixId: state.mapPrefixId,
     activeWordRelation: state.mapWordRelation,
-    activePieId: state.mapPieId,
-    highlightPair: state.mapHighlightPair,
-    mapZoom: state.mapZoom,
     mapSearch: state.mapSearch,
     mapHistory: state.mapHistory,
     fullView,
@@ -1736,7 +1735,7 @@ function bindEvents() {
   root.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter' && event.key !== ' ') return;
     const interactive = event.target.closest(
-      '[data-map-node], [data-map-sat-word], [data-word-node], [data-focus-word], [data-open-family]',
+      '[data-enter-sub], [data-map-node], [data-map-sat-word], [data-word-node], [data-focus-word], [data-open-family]',
     );
     if (interactive) {
       event.preventDefault();
@@ -1764,13 +1763,11 @@ function bindEvents() {
     if (sidebarDomainBtn) {
       event.stopPropagation();
       const domId = sidebarDomainBtn.getAttribute('data-sidebar-domain') || 'all';
-      state.mapMode = 'roots';
+      state.mapMode = 'galaxy';
       state.mapDomain = domId;
-      state.mapPieId = null;
+      state.mapSubId = null;
       state.mapSelectedSlug = null;
       state.mapSelectedWord = null;
-      state.mapHighlightPair = null;
-      state.mapZoom = 1.45;
       navigate('/');
       return;
     }
@@ -1790,13 +1787,12 @@ function bindEvents() {
       event.stopPropagation();
       const slug = locateWordBtn.getAttribute('data-locate-word-slug') || '';
       const word = locateWordBtn.getAttribute('data-locate-word') || null;
-      state.mapMode = 'roots';
+      const loc = findSubConstellationForSlug(state.atlas, slug);
+      state.mapMode = 'galaxy';
+      state.mapDomain = loc?.domain.id || 'all';
+      state.mapSubId = loc?.sub.id || null;
       state.mapSelectedSlug = slug;
       state.mapSelectedWord = word;
-      state.mapDomain = 'all';
-      state.mapPieId = null;
-      state.mapHighlightPair = null;
-      state.mapZoom = 1.75;
       pushMapHistory(slug);
       navigate('/');
       return;
@@ -1806,14 +1802,12 @@ function bindEvents() {
     if (openAtlasBtn) {
       event.stopPropagation();
       const targetSlug = openAtlasBtn.getAttribute('data-open-in-atlas') || '';
-      state.mapMode = 'roots';
+      const loc = findSubConstellationForSlug(state.atlas, targetSlug);
+      state.mapMode = 'galaxy';
+      state.mapDomain = loc?.domain.id || 'all';
+      state.mapSubId = loc?.sub.id || null;
       state.mapSelectedSlug = targetSlug;
       state.mapSelectedWord = null;
-      state.mapDomain = 'all';
-      state.mapRelation = 'all';
-      state.mapPieId = null;
-      state.mapHighlightPair = null;
-      state.mapZoom = 1.75;
       pushMapHistory(targetSlug);
       navigate('/');
       return;
@@ -1853,48 +1847,56 @@ function bindEvents() {
       return;
     }
 
-    // Star Map HUD controls
+    // Star Map 4-Lens & Semantic Zoom Controls
+    const enterSubBtn = event.target.closest('[data-enter-sub]');
+    if (enterSubBtn) {
+      event.stopPropagation();
+      const subId = enterSubBtn.getAttribute('data-enter-sub') || null;
+      state.mapMode = 'galaxy';
+      state.mapSubId = subId;
+      for (const d of state.atlas?.domains || []) {
+        const sc = (d.subConstellations || []).find((x) => x.id === subId);
+        if (sc) {
+          state.mapDomain = d.id;
+          state.mapSelectedSlug = sc.slugs[0] || null;
+          state.mapSelectedWord = null;
+          if (state.mapSelectedSlug) pushMapHistory(state.mapSelectedSlug);
+          break;
+        }
+      }
+      updateStarMapOnly();
+      return;
+    }
+
+    const strataBtn = event.target.closest('[data-strata-id]');
+    if (strataBtn) {
+      event.stopPropagation();
+      state.mapStrataId = strataBtn.getAttribute('data-strata-id') || 'strata-per';
+      updateStarMapOnly();
+      return;
+    }
+
+    const matrixPrefBtn = event.target.closest('[data-matrix-prefix]');
+    if (matrixPrefBtn) {
+      event.stopPropagation();
+      state.mapPrefixId = matrixPrefBtn.getAttribute('data-matrix-prefix') || 're';
+      updateStarMapOnly();
+      return;
+    }
+
     const jumpStarBtn = event.target.closest('[data-jump-star-slug]');
     if (jumpStarBtn) {
       event.stopPropagation();
       const slug = jumpStarBtn.getAttribute('data-jump-star-slug') || '';
       const word = jumpStarBtn.getAttribute('data-jump-star-word') || null;
-      state.mapMode = 'roots';
+      const loc = findSubConstellationForSlug(state.atlas, slug);
+      state.mapMode = 'galaxy';
+      state.mapDomain = loc?.domain.id || 'all';
+      state.mapSubId = loc?.sub.id || null;
       state.mapSelectedSlug = slug;
-      state.mapSelectedWord = word;
-      state.mapDomain = 'all';
-      state.mapPieId = null;
-      state.mapHighlightPair = null;
+      state.mapSelectedWord = word || null;
       state.mapSearch = '';
-      state.mapZoom = Math.max(state.mapZoom, 1.7);
       pushMapHistory(slug);
-      updateStarMapOnly();
-      return;
-    }
-
-    const zoomBtn = event.target.closest('[data-map-zoom]');
-    if (zoomBtn) {
-      event.stopPropagation();
-      const dir = zoomBtn.getAttribute('data-map-zoom');
-      state.mapZoom =
-        dir === 'in'
-          ? Math.min(3.1, Number((state.mapZoom + 0.45).toFixed(2)))
-          : Math.max(1, Number((state.mapZoom - 0.45).toFixed(2)));
-      updateStarMapOnly();
-      return;
-    }
-
-    const pieBtn = event.target.closest('[data-map-pie]');
-    if (pieBtn) {
-      event.stopPropagation();
-      const id = pieBtn.getAttribute('data-map-pie') || '';
-      state.mapMode = 'roots';
-      state.mapPieId = state.mapPieId === id ? null : id;
-      state.mapDomain = 'all';
-      state.mapSelectedSlug = null;
-      state.mapSelectedWord = null;
-      state.mapHighlightPair = null;
-      state.mapZoom = 1;
       updateStarMapOnly();
       return;
     }
@@ -1902,8 +1904,7 @@ function bindEvents() {
     const mapModeBtn = event.target.closest('[data-map-mode]');
     if (mapModeBtn) {
       event.stopPropagation();
-      state.mapMode = mapModeBtn.getAttribute('data-map-mode') || 'roots';
-      state.mapZoom = 1;
+      state.mapMode = mapModeBtn.getAttribute('data-map-mode') || 'galaxy';
       if (state.mapMode === 'words' && !state.mapSelectedWord) {
         state.mapSelectedWord = 'chief';
       }
@@ -1951,10 +1952,12 @@ function bindEvents() {
             ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
       } else {
+        const loc = findSubConstellationForSlug(state.atlas, targetSlug);
+        state.mapMode = 'galaxy';
+        state.mapDomain = loc?.domain.id || 'all';
+        state.mapSubId = loc?.sub.id || null;
         state.mapSelectedSlug = targetSlug;
         state.mapSelectedWord = targetWord;
-        state.mapPieId = null;
-        state.mapHighlightPair = null;
         pushMapHistory(targetSlug);
         updateStarMapOnly();
       }
@@ -1971,10 +1974,13 @@ function bindEvents() {
         navigate(`/roots/${slug}`);
         return;
       }
+      const loc = findSubConstellationForSlug(state.atlas, slug);
+      if (loc) {
+        state.mapDomain = loc.domain.id;
+        state.mapSubId = loc.sub.id;
+      }
       state.mapSelectedSlug = slug;
       state.mapSelectedWord = null;
-      state.mapPieId = null;
-      state.mapHighlightPair = null;
       pushMapHistory(slug);
       updateStarMapOnly();
       return;
@@ -1984,53 +1990,12 @@ function bindEvents() {
     if (mapDomainEl) {
       event.stopPropagation();
       const nextDomain = mapDomainEl.getAttribute('data-map-domain') || 'all';
+      state.mapMode = 'galaxy';
       state.mapDomain =
         state.mapDomain === nextDomain && nextDomain !== 'all' ? 'all' : nextDomain;
-      state.mapPieId = null;
+      state.mapSubId = null;
       state.mapSelectedSlug = null;
       state.mapSelectedWord = null;
-      state.mapHighlightPair = null;
-      state.mapZoom = state.mapDomain === 'all' ? 1 : 1.45;
-      updateStarMapOnly();
-      return;
-    }
-
-    const mapRelEl = event.target.closest('[data-map-relation]');
-    if (mapRelEl) {
-      event.stopPropagation();
-      state.mapRelation = mapRelEl.getAttribute('data-map-relation') || 'all';
-      state.mapHighlightPair = null;
-      updateStarMapOnly();
-      return;
-    }
-
-    const featuredEl = event.target.closest('[data-featured-from]');
-    if (featuredEl) {
-      event.stopPropagation();
-      const from = featuredEl.getAttribute('data-featured-from') || '';
-      const to = featuredEl.getAttribute('data-featured-to') || '';
-      state.mapMode = 'roots';
-      state.mapDomain = 'all';
-      state.mapRelation = 'all';
-      state.mapPieId = null;
-      state.mapSelectedSlug = from;
-      state.mapSelectedWord = null;
-      state.mapHighlightPair = { from, to };
-      state.mapZoom = 1;
-      pushMapHistory(from);
-      updateStarMapOnly();
-      return;
-    }
-
-    const edgeEl = event.target.closest('[data-edge-from]');
-    if (edgeEl) {
-      event.stopPropagation();
-      const from = edgeEl.getAttribute('data-edge-from') || '';
-      const to = edgeEl.getAttribute('data-edge-to') || '';
-      state.mapSelectedSlug = from;
-      state.mapSelectedWord = null;
-      state.mapHighlightPair = { from, to };
-      pushMapHistory(from);
       updateStarMapOnly();
       return;
     }
@@ -2105,27 +2070,32 @@ function bindEvents() {
         state.phraseDomain = 'all';
         state.phraseQuery = '';
         render();
+      } else if (action === 'exit-sub') {
+        state.mapSubId = null;
+        state.mapSelectedSlug = null;
+        state.mapSelectedWord = null;
+        updateStarMapOnly();
       } else if (action === 'clear-map-search') {
         state.mapSearch = '';
         updateStarMapOnly();
       } else if (action === 'reset-map-view') {
         state.mapDomain = 'all';
-        state.mapRelation = 'all';
+        state.mapSubId = null;
         state.mapWordRelation = 'all';
-        state.mapPieId = null;
         state.mapSelectedSlug = null;
         state.mapSelectedWord = null;
-        state.mapHighlightPair = null;
         state.mapSearch = '';
-        state.mapZoom = 1;
         updateStarMapOnly();
       } else if (action === 'map-back') {
         if (state.mapHistory.length > 1) {
           state.mapHistory = state.mapHistory.slice(0, -1);
-          state.mapSelectedSlug = state.mapHistory[state.mapHistory.length - 1];
+          const prevSlug = state.mapHistory[state.mapHistory.length - 1];
+          const loc = findSubConstellationForSlug(state.atlas, prevSlug);
+          state.mapMode = 'galaxy';
+          state.mapDomain = loc?.domain.id || 'all';
+          state.mapSubId = loc?.sub.id || null;
+          state.mapSelectedSlug = prevSlug;
           state.mapSelectedWord = null;
-          state.mapPieId = null;
-          state.mapHighlightPair = null;
           updateStarMapOnly();
         }
       }

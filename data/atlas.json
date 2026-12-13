@@ -81,6 +81,113 @@
         "kin-family-core",
         "sleep-health-core",
         "animal-wild-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "body-limbs",
+          "name": "头、手、足与躯体",
+          "en": "HEAD & LIMBS",
+          "desc": "人类以自身器官丈量世界的起点",
+          "slugs": [
+            "caput-head",
+            "manus-hand",
+            "pes-foot",
+            "capere-take",
+            "habere-have",
+            "corp-body",
+            "front-brow",
+            "dent-tooth",
+            "b-bite-bitter",
+            "mus-mouse",
+            "nerv-sinew",
+            "body-organ-core"
+          ]
+        },
+        {
+          "id": "body-breath-heart",
+          "name": "心脉、呼吸与情感",
+          "en": "HEART & BREATH",
+          "desc": "胸口跳动、吐纳气息与喜怒哀乐的源头",
+          "slugs": [
+            "kard-heart",
+            "sentire-feel",
+            "animus-breath",
+            "spirare-breathe",
+            "breath-steam",
+            "cur-heart-love",
+            "pleas-calm",
+            "grat-please",
+            "joy-gaud",
+            "che-joy-face",
+            "suad-sweet",
+            "char-dear",
+            "fav-favor",
+            "sper-hope",
+            "hap-luck",
+            "good-gather",
+            "rid-laugh",
+            "ang-tight",
+            "anim-pain-punish",
+            "pat-suffer",
+            "fright-fear",
+            "terr-fear",
+            "harm-grief",
+            "noc-harm",
+            "ser-grave-heavy",
+            "bore-pierce"
+          ]
+        },
+        {
+          "id": "body-growth-nature",
+          "name": "血脉、生长与自然生灵",
+          "en": "BIRTH & FLORA",
+          "desc": "种子的萌发、家族血脉与万物生灵",
+          "slugs": [
+            "bios-life",
+            "gen-birth",
+            "live-life",
+            "crea-grow",
+            "grow-green",
+            "aug-grow",
+            "phy-grow",
+            "al-nourish",
+            "flor-flower",
+            "plan-plant",
+            "sow-seed",
+            "aqua-water",
+            "grand-big",
+            "hom-human",
+            "mat-mother",
+            "pat-father",
+            "par-bear-parent",
+            "her-heir",
+            "kin-family-core",
+            "animal-wild-core"
+          ]
+        },
+        {
+          "id": "body-heal-rest",
+          "name": "疗愈、滋养与安眠",
+          "en": "HEAL & NOURISH",
+          "desc": "恢复完整健全、照料与歇息的生命节律",
+          "slugs": [
+            "hal-whole",
+            "san-whole-save",
+            "curr-love-care",
+            "know-care",
+            "nur-feed",
+            "lax-loose",
+            "qui-rest",
+            "bath-warm",
+            "poll-wash",
+            "pot-drink",
+            "gust-taste",
+            "sol-comfort-whole",
+            "mort-die",
+            "warm-burn-core",
+            "sleep-health-core"
+          ]
+        }
       ]
     },
     {
@@ -144,6 +251,93 @@
         "bl-shine-flame",
         "cold-ice-core",
         "wind-air-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "perc-sight",
+          "name": "双眸、观照与视野",
+          "en": "SIGHT & VISION",
+          "desc": "看见、打量、镜筒瞭望与剧院沉思",
+          "slugs": [
+            "videre-see",
+            "specere-look",
+            "skopein-view",
+            "see-follow",
+            "show-look",
+            "thea-view",
+            "par-appear",
+            "phan-show",
+            "mir-wonder",
+            "imag-copy",
+            "ping-paint",
+            "bell-beauty",
+            "vel-veil",
+            "cov-cover"
+          ]
+        },
+        {
+          "id": "perc-light-sky",
+          "name": "光束、色彩与星海",
+          "en": "LIGHT & STARS",
+          "desc": "太阳、星辰、明暗色彩与风霜天象",
+          "slugs": [
+            "lumin-light",
+            "astron-star",
+            "sol-alone-sun",
+            "rad-ray",
+            "cand-glow",
+            "clar-clear",
+            "foc-hearth",
+            "electr-amber",
+            "gl-gold-glow",
+            "wh-white-wheat",
+            "bl-shine-flame",
+            "ori-rise",
+            "trop-turn",
+            "hor-hour",
+            "spac-space",
+            "cold-ice-core",
+            "wind-air-core"
+          ]
+        },
+        {
+          "id": "perc-sound",
+          "name": "声波、呼唤与倾听",
+          "en": "SOUND & VOICE",
+          "desc": "穿越空气的乐声、呼唤、宣告与静默",
+          "slugs": [
+            "phone-sound",
+            "son-sound",
+            "vocare-call",
+            "audire-hear",
+            "sing-voice",
+            "nounc-report",
+            "mov-emotion-extra",
+            "nois-sea-sick",
+            "silen-still"
+          ]
+        },
+        {
+          "id": "perc-watch-trace",
+          "name": "守望、标记与循迹",
+          "en": "WATCH & TRACE",
+          "desc": "哨塔警觉、清晰印记、触摸与探寻",
+          "slugs": [
+            "ward-watch",
+            "servare-keep",
+            "signum-mark",
+            "mark-border",
+            "tact-touch",
+            "tact-distinguish",
+            "vest-track",
+            "circ-search",
+            "seek-track",
+            "clim-lean",
+            "fle-bend",
+            "broad-wide",
+            "high-deep"
+          ]
+        }
       ]
     },
     {
@@ -227,6 +421,113 @@
         "day-night-core",
         "learn-book-core",
         "speak-feel-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "mind-know-think",
+          "name": "知晓、思辨与理性",
+          "en": "KNOW & REASON",
+          "desc": "辨认、过筛、核算条理与智慧洞见",
+          "slugs": [
+            "gno-know",
+            "sci-know",
+            "legere-gather",
+            "put-think",
+            "rat-reckon",
+            "cern-sift",
+            "calc-pebble",
+            "math-learn",
+            "think-thank",
+            "ide-see",
+            "esse-be",
+            "real-thing",
+            "ver-true",
+            "caus-cause",
+            "id-same",
+            "alt-other",
+            "where-who",
+            "this-that-there",
+            "neg-deny"
+          ]
+        },
+        {
+          "id": "mind-speak-script",
+          "name": "言辞、刻写与文学",
+          "en": "WORD & SCRIPT",
+          "desc": "舌尖话语、文字刻画、书籍与诗歌戏剧",
+          "slugs": [
+            "logos-word",
+            "dicere-say",
+            "lingu-tongue",
+            "phras-speak",
+            "scribere-write",
+            "graph-write",
+            "writ-carve",
+            "read-counsel",
+            "lit-letter",
+            "card-paper",
+            "char-engrave",
+            "nom-name",
+            "poe-make",
+            "dram-act",
+            "pret-interpret",
+            "arg-bright-argue",
+            "brev-short",
+            "ask-seek",
+            "learn-book-core",
+            "speak-feel-core"
+          ]
+        },
+        {
+          "id": "mind-memory-time",
+          "name": "记忆、时间与创新",
+          "en": "MEMORY & TIME",
+          "desc": "铭记回响、四季年轮与破土而出的新意",
+          "slugs": [
+            "memor-mindful",
+            "mon-warn",
+            "amuse-muse",
+            "chronos-time",
+            "tempus-time",
+            "ann-year",
+            "ever-age",
+            "after-back",
+            "late-slow",
+            "dur-hard",
+            "nov-new",
+            "day-night-core"
+          ]
+        },
+        {
+          "id": "mind-trust-will",
+          "name": "信任、意志与求索",
+          "en": "TRUST & WILL",
+          "desc": "托心契约、自由选择、热忱学习与求真",
+          "slugs": [
+            "credere-trust",
+            "fid-trust",
+            "tru-tree",
+            "spond-pledge",
+            "devot-vow",
+            "prec-pray",
+            "test-witness",
+            "prob-test",
+            "vol-wish",
+            "opt-choose",
+            "auto-self",
+            "quaer-seek",
+            "stud-zeal",
+            "phil-love",
+            "pathos-feeling",
+            "dec-fit",
+            "vinc-conquer",
+            "should-owe",
+            "must-measure",
+            "myst-close",
+            "bol-throw",
+            "reg-ger-carry"
+          ]
+        }
       ]
     },
     {
@@ -313,6 +614,116 @@
         "flict-strike",
         "urg-drive",
         "play-move-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "mot-walk-travel",
+          "name": "来去、步履与远征",
+          "en": "GO & JOURNEY",
+          "desc": "迈步、渡口、来去之间走出的进程与成功",
+          "slugs": [
+            "venire-come",
+            "cedere-go",
+            "it-go",
+            "faran-travel",
+            "grad-step",
+            "pass-step",
+            "way-road",
+            "hod-way",
+            "sequi-follow",
+            "foll-full-follow",
+            "cross-crux",
+            "prope-near",
+            "ante-before",
+            "out-utter",
+            "begin-open",
+            "err-wander",
+            "sail-sea",
+            "steer-firm",
+            "play-move-core"
+          ]
+        },
+        {
+          "id": "mot-carry-send",
+          "name": "搬运、牵引与派送",
+          "en": "CARRY & SEND",
+          "desc": "港口渡运、顺渠引路、抓取接住与跨距发送",
+          "slugs": [
+            "portare-carry",
+            "ferre-bear",
+            "lat-carry",
+            "ducere-lead",
+            "mov-drive-lead",
+            "trahere-draw",
+            "draw-pull-drag",
+            "retir-draw",
+            "mitt-send",
+            "send-journey",
+            "tenere-hold",
+            "sum-take",
+            "tak-touch-take",
+            "get-seize",
+            "jacere-throw",
+            "velop-wrap"
+          ]
+        },
+        {
+          "id": "mot-flow-turn",
+          "name": "奔流、旋转与蜕变",
+          "en": "FLOW & TURN",
+          "desc": "江河涌动、车轮翻转、破水浮现与升降",
+          "slugs": [
+            "currere-run",
+            "flu-flow",
+            "liqu-fluid",
+            "fund-pour",
+            "riv-stream",
+            "merg-dip",
+            "sink-dip",
+            "vertere-turn",
+            "turn-bend",
+            "volv-roll",
+            "rot-wheel",
+            "chang-bend",
+            "turb-whirl",
+            "cadere-fall",
+            "ris-rise",
+            "lev-light-lift",
+            "sal-leap",
+            "slip-slide",
+            "dance-stretch"
+          ]
+        },
+        {
+          "id": "mot-act-force",
+          "name": "行动力、推动与交锋",
+          "en": "ACT & FORCE",
+          "desc": "驱动运转、猛推冲击、追逐与潜能爆发",
+          "slugs": [
+            "agere-act",
+            "movere-move",
+            "cit-move",
+            "pel-drive",
+            "urg-drive",
+            "driv-push",
+            "pot-power",
+            "may-might",
+            "pet-seek",
+            "fast-firm",
+            "rap-seize",
+            "shoot-shut",
+            "stri-hit",
+            "bat-beat",
+            "flict-strike",
+            "viol-force",
+            "threat-press",
+            "shock-shake",
+            "again-against",
+            "mov-try-rub",
+            "tempt-try",
+            "fail-deceive"
+          ]
+        }
       ]
     },
     {
@@ -394,6 +805,111 @@
         "typ-strike",
         "tab-board",
         "tool-craft-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "craft-make-shape",
+          "name": "造物、塑形与技艺",
+          "en": "MAKE & SHAPE",
+          "desc": "双手创造、模具塑形、工作与精巧设计",
+          "slugs": [
+            "facere-make",
+            "mak-make",
+            "formare-shape",
+            "fig-shape",
+            "plast-mold",
+            "shap-create",
+            "work-erg",
+            "oper-work",
+            "lab-work",
+            "pract-do",
+            "art-join",
+            "apt-fit",
+            "parare-ready",
+            "trah-use-util",
+            "typ-strike",
+            "var-change",
+            "chem-pour",
+            "tool-craft-core"
+          ]
+        },
+        {
+          "id": "craft-tie-weave",
+          "name": "丝线、折叠与连结",
+          "en": "TIE & WEAVE",
+          "desc": "一根细线、一个绳结与经纬交织的网",
+          "slugs": [
+            "filum-thread",
+            "bind-tie",
+            "nect-bind",
+            "jung-join",
+            "ser-join",
+            "tex-weave",
+            "plicare-fold",
+            "cloth-wrap",
+            "knit-knot",
+            "pack-bundle",
+            "tach-peg",
+            "curl-roll",
+            "tendere-stretch",
+            "strang-press"
+          ]
+        },
+        {
+          "id": "craft-cut-break",
+          "name": "裁剪、破立与解结",
+          "en": "CUT & SOLVE",
+          "desc": "利刃切分、咔嚓打破与豁然解开死结",
+          "slugs": [
+            "skeran-cut",
+            "cid-cut",
+            "sec-cut",
+            "tom-cut",
+            "vid-divide",
+            "pars-part",
+            "skil-divide",
+            "rupt-break",
+            "break-shatter",
+            "crack-sound",
+            "solvere-loosen",
+            "cur-point-sharp",
+            "punct-point",
+            "oddr-point",
+            "ang-bend"
+          ]
+        },
+        {
+          "id": "craft-stand-build",
+          "name": "站立、安放与庇护",
+          "en": "STAND & BUILD",
+          "desc": "地基稳固、落子布局、遮风挡雨与关门合拢",
+          "slugs": [
+            "stare-stand",
+            "sedere-sit",
+            "ponere-place",
+            "do-place",
+            "man-stay",
+            "fund-bottom",
+            "bas-step",
+            "firm-strong",
+            "fort-strong",
+            "ster-spread",
+            "plan-flat",
+            "tab-board",
+            "ste-star-spread-bed",
+            "ber-bright-carry-keep",
+            "press-push",
+            "claudere-close",
+            "bar-block",
+            "prot-cover-roof",
+            "hel-cover",
+            "shelt-shield",
+            "fend-strike",
+            "cast-throw-fort",
+            "soft-smooth",
+            "thick-dense"
+          ]
+        }
       ]
     },
     {
@@ -498,6 +1014,134 @@
         "land-sea-core",
         "money-trade-core",
         "quality-scale-core"
+      ],
+      "subConstellations": [
+        {
+          "id": "ord-measure-num",
+          "name": "尺规、数理与秩序",
+          "en": "MEASURE & ORDER",
+          "desc": "几何圆环、星海秩序、一至百的计量刻度",
+          "slugs": [
+            "metron-measure",
+            "modus-measure",
+            "kyklos-circle",
+            "kosmos-order",
+            "centr-center",
+            "pol-axis",
+            "glob-ball",
+            "crow-ring",
+            "range-ring",
+            "finire-end",
+            "termin-bound",
+            "lim-threshold",
+            "end-edge",
+            "num-number",
+            "un-one",
+            "du-two",
+            "quad-four",
+            "dec-ten",
+            "cent-hundred",
+            "sing-one",
+            "par-equal",
+            "equ-even",
+            "tot-all",
+            "all-whole",
+            "plen-full",
+            "pau-few",
+            "vac-empty",
+            "mag-great",
+            "min-small",
+            "long-far",
+            "prim-first",
+            "quality-scale-core"
+          ]
+        },
+        {
+          "id": "ord-city-law",
+          "name": "城邦、法治与自由",
+          "en": "CITY & LAW",
+          "desc": "直尺准绳、公民议事、联盟与和平契约",
+          "slugs": [
+            "regere-rule",
+            "leg-law-word",
+            "polis-city",
+            "cit-citizen",
+            "urb-city",
+            "dem-people",
+            "mov-arch-rule",
+            "clas-call",
+            "sen-old",
+            "liber-free",
+            "lic-allow",
+            "pac-peace",
+            "lig-bind",
+            "hon-honor",
+            "mor-custom",
+            "hab-custom",
+            "mun-share",
+            "serv-slave",
+            "help-aid",
+            "cele-crowd-honor"
+          ]
+        },
+        {
+          "id": "ord-home-space",
+          "name": "庭院、山海与坐标",
+          "en": "HOME & SPACE",
+          "desc": "篱笆花园、家屋村镇、大地疆域与内外方位",
+          "slugs": [
+            "ghardh-enclose",
+            "dom-house",
+            "fam-family",
+            "for-door",
+            "home-house-core",
+            "terr-earth",
+            "land-sea-core",
+            "camp-field",
+            "cult-till",
+            "count-region",
+            "rur-country",
+            "loc-place",
+            "plac-flat-place",
+            "sit-place-site",
+            "med-middle",
+            "near-next",
+            "side-broad",
+            "inter-inside",
+            "extr-outside",
+            "under-below",
+            "over-above",
+            "ult-beyond",
+            "cel-high",
+            "cap-head-extra",
+            "mar-marry"
+          ]
+        },
+        {
+          "id": "ord-trade-hearth",
+          "name": "市集、馈赠与餐桌烟火",
+          "en": "TRADE & HEARTH",
+          "desc": "白盐薪水、共分面包、天平称重与商贸往来",
+          "slugs": [
+            "sal-salt",
+            "panis-bread",
+            "hospes-guest",
+            "coqu-cook",
+            "b-cow-butter",
+            "disc-plate",
+            "dare-give",
+            "giv-give",
+            "trib-give",
+            "valere-strong",
+            "pend-hang",
+            "cresc-trust-judge",
+            "merc-trade",
+            "cheap-trade",
+            "work-business",
+            "fort-chance",
+            "money-trade-core"
+          ]
+        }
       ]
     }
   ],
@@ -4409,5 +5053,1073 @@
       ],
       "story": "遮风挡雨的 hall（大厅）、护头 helmet、小屋 cell（细胞）与覆于表层的 color（颜色）竟长在同一棵古树上！"
     }
-  ]
+  ],
+  "historicalStrata": [
+    {
+      "id": "strata-per",
+      "pie": "*per-",
+      "meaning": "穿过、向前、第一",
+      "germanic": [
+        "first",
+        "before",
+        "ferry",
+        "ford",
+        "farewell",
+        "far"
+      ],
+      "latin": [
+        "port",
+        "transport",
+        "import",
+        "support",
+        "primary",
+        "prime",
+        "prince"
+      ],
+      "greek": [
+        "experience",
+        "pirate"
+      ],
+      "slugs": [
+        "prim-first",
+        "faran-travel",
+        "portare-carry"
+      ],
+      "story": "从“向前迈出第一步”到“乘渡轮过河”再到“进出港口”，*per- 在三种语言层里同时开花！"
+    },
+    {
+      "id": "strata-weyd",
+      "pie": "*weyd-",
+      "meaning": "看见 → 视野、点子与智慧",
+      "germanic": [
+        "wise",
+        "wisdom",
+        "witness",
+        "guide"
+      ],
+      "latin": [
+        "video",
+        "vision",
+        "visit",
+        "visible",
+        "evidence",
+        "provide",
+        "review"
+      ],
+      "greek": [
+        "idea",
+        "ideal",
+        "ideology"
+      ],
+      "slugs": [
+        "videre-see",
+        "ide-see"
+      ],
+      "story": "眼睛看见（video）→ 心灵看见（idea）→ 见多识广成智慧（wise），跨越三层历史！"
+    },
+    {
+      "id": "strata-men",
+      "pie": "*men-",
+      "meaning": "思索、铭记、提醒与金钱",
+      "germanic": [
+        "mind",
+        "remind",
+        "mindful"
+      ],
+      "latin": [
+        "memory",
+        "remember",
+        "mention",
+        "mental",
+        "monitor",
+        "monument",
+        "money",
+        "mint"
+      ],
+      "greek": [
+        "music",
+        "museum",
+        "amuse",
+        "mosaic"
+      ],
+      "slugs": [
+        "memor-mindful",
+        "mon-warn",
+        "amuse-muse"
+      ],
+      "story": "从大脑思索（mind）到提醒女神神庙造币（money）再到缪斯音乐（music），全是一颗心智种子！"
+    },
+    {
+      "id": "strata-bher",
+      "pie": "*bher-",
+      "meaning": "承载、孕育、命运与隐喻",
+      "germanic": [
+        "bear",
+        "birth",
+        "birthday",
+        "burden",
+        "bring"
+      ],
+      "latin": [
+        "transfer",
+        "prefer",
+        "offer",
+        "suffer",
+        "fertile",
+        "different",
+        "fortune"
+      ],
+      "greek": [
+        "metaphor",
+        "euphoria"
+      ],
+      "slugs": [
+        "ferre-bear",
+        "lat-carry",
+        "fort-chance"
+      ],
+      "story": "怀胎诞生（birth）、跨海转运（transfer）、命运赐福（fortune）与意义搬运（metaphor）！"
+    },
+    {
+      "id": "strata-gno",
+      "pie": "*ǵneh₃-",
+      "meaning": "知晓、辨认、能力与诊断",
+      "germanic": [
+        "know",
+        "knowledge",
+        "can",
+        "could",
+        "keen"
+      ],
+      "latin": [
+        "note",
+        "notice",
+        "noble",
+        "normal",
+        "recognize",
+        "ignore",
+        "narrative"
+      ],
+      "greek": [
+        "diagnose",
+        "diagnosis"
+      ],
+      "slugs": [
+        "gno-know"
+      ],
+      "story": "“懂得”（know）即“能够”（can），留记号让人知道（note），穿透看清病因（diagnose）！"
+    },
+    {
+      "id": "strata-gen",
+      "pie": "*ǵénh₁-",
+      "meaning": "诞生、本性、族群与基因",
+      "germanic": [
+        "kind",
+        "kindness",
+        "king",
+        "kingdom",
+        "kin"
+      ],
+      "latin": [
+        "nature",
+        "nation",
+        "native",
+        "general",
+        "generate",
+        "gentle",
+        "generous",
+        "genius"
+      ],
+      "greek": [
+        "gene",
+        "genetic",
+        "oxygen",
+        "hydrogen"
+      ],
+      "slugs": [
+        "gen-birth"
+      ],
+      "story": "英语最温情的一课：“善良”（kind）原本就是“像同族家人般相待”，与 nature、gene 同根！"
+    },
+    {
+      "id": "strata-hreg",
+      "pie": "*h₃reǵ-",
+      "meaning": "拉直、扶正与治理",
+      "germanic": [
+        "right",
+        "rich",
+        "reach",
+        "reckon"
+      ],
+      "latin": [
+        "rule",
+        "regular",
+        "correct",
+        "direct",
+        "region",
+        "royal",
+        "dress",
+        "address"
+      ],
+      "greek": [
+        "rectangle"
+      ],
+      "slugs": [
+        "regere-rule"
+      ],
+      "story": "拉直一根线条：古英语成了 right，法语回流成了 royal / rule，拉丁学术成了 correct / direct！"
+    },
+    {
+      "id": "strata-steh",
+      "pie": "*steh₂-",
+      "meaning": "站立、稳固与体系",
+      "germanic": [
+        "stand",
+        "understand",
+        "steady",
+        "stay",
+        "store",
+        "stool"
+      ],
+      "latin": [
+        "state",
+        "station",
+        "statue",
+        "stable",
+        "status",
+        "standard",
+        "exist",
+        "establish"
+      ],
+      "greek": [
+        "system",
+        "static",
+        "ecstasy"
+      ],
+      "slugs": [
+        "stare-stand"
+      ],
+      "story": "双脚站稳（stand）撑起国家（state）、车站（station）、标准（standard）与系统（system）！"
+    },
+    {
+      "id": "strata-leg",
+      "pie": "*leǵ-",
+      "meaning": "拾穗挑选 → 阅读与逻辑",
+      "germanic": [
+        "lesson"
+      ],
+      "latin": [
+        "collect",
+        "select",
+        "elect",
+        "lecture",
+        "legend",
+        "intelligent",
+        "legal",
+        "college"
+      ],
+      "greek": [
+        "logic",
+        "dialogue",
+        "catalogue",
+        "apology",
+        "biology",
+        "technology"
+      ],
+      "slugs": [
+        "legere-gather",
+        "logos-word"
+      ],
+      "story": "田野弯腰拾穗的动作，在拉丁语长出 collect / intelligent，在古希腊语长出 logic 与所有 -logy 学科！"
+    },
+    {
+      "id": "strata-spek",
+      "pie": "*speḱ-",
+      "meaning": "专注凝视与观察",
+      "germanic": [
+        "spy"
+      ],
+      "latin": [
+        "inspect",
+        "respect",
+        "prospect",
+        "perspective",
+        "spectrum",
+        "special",
+        "expect",
+        "aspect"
+      ],
+      "greek": [
+        "scope",
+        "telescope",
+        "microscope",
+        "periscope",
+        "kaleidoscope",
+        "skeptic"
+      ],
+      "slugs": [
+        "specere-look",
+        "skopein-view"
+      ],
+      "story": "回头郑重看（respect）与举起望远镜（telescope），源自五千年前同一双眼睛！"
+    },
+    {
+      "id": "strata-werg",
+      "pie": "*wérǵom",
+      "meaning": "劳作、能量与器官组织",
+      "germanic": [
+        "work",
+        "worker",
+        "workshop",
+        "network"
+      ],
+      "latin": [
+        "maneuver"
+      ],
+      "greek": [
+        "energy",
+        "organ",
+        "organic",
+        "organize",
+        "organization",
+        "allergy",
+        "surgery"
+      ],
+      "slugs": [
+        "work-erg"
+      ],
+      "story": "日常挥汗的 work 与物理学的 energy（内在做功）、organize（组织）竟是同一个词！"
+    },
+    {
+      "id": "strata-teks",
+      "pie": "*teks-",
+      "meaning": "编织、木工与科技建筑",
+      "germanic": [
+        "dachshund"
+      ],
+      "latin": [
+        "text",
+        "textbook",
+        "context",
+        "textile",
+        "texture",
+        "subtle",
+        "tissue"
+      ],
+      "greek": [
+        "tech",
+        "technical",
+        "technique",
+        "technology",
+        "architect",
+        "architecture"
+      ],
+      "slugs": [
+        "tex-weave"
+      ],
+      "story": "织布机上的经纬（text / context）与古希腊首席木匠（architect / technology）本出同源！"
+    }
+  ],
+  "prefixMatrix": {
+    "prefixes": [
+      {
+        "id": "re",
+        "label": "re-",
+        "meaning": "回 / 再次",
+        "color": "#cef579"
+      },
+      {
+        "id": "con",
+        "label": "con- / com-",
+        "meaning": "共同 / 一起",
+        "color": "#73e2c8"
+      },
+      {
+        "id": "ex",
+        "label": "ex- / e-",
+        "meaning": "向外 / 彻底",
+        "color": "#f59e6c"
+      },
+      {
+        "id": "in",
+        "label": "in- / im-",
+        "meaning": "向内 / 进入",
+        "color": "#7ec4ff"
+      },
+      {
+        "id": "pro",
+        "label": "pro-",
+        "meaning": "向前 / 提前",
+        "color": "#f5c76b"
+      },
+      {
+        "id": "pre",
+        "label": "pre-",
+        "meaning": "预先 / 在前",
+        "color": "#b7a6ff"
+      },
+      {
+        "id": "de",
+        "label": "de-",
+        "meaning": "向下 / 去除",
+        "color": "#f29cb8"
+      },
+      {
+        "id": "dis",
+        "label": "dis- / di-",
+        "meaning": "分开 / 否定",
+        "color": "#e5a97c"
+      },
+      {
+        "id": "sub",
+        "label": "sub- / sup-",
+        "meaning": "在下方 / 托举",
+        "color": "#8ad89c"
+      },
+      {
+        "id": "trans",
+        "label": "trans-",
+        "meaning": "跨越 / 转变",
+        "color": "#6fd3e8"
+      },
+      {
+        "id": "ad",
+        "label": "ad- / ac- / at-",
+        "meaning": "朝向 / 趋近",
+        "color": "#ffd384"
+      },
+      {
+        "id": "inter",
+        "label": "inter-",
+        "meaning": "在……之间",
+        "color": "#c4b8ff"
+      }
+    ],
+    "roots": [
+      {
+        "slug": "portare-carry",
+        "root": "portare",
+        "meaning": "搬运、携带、通道"
+      },
+      {
+        "slug": "ferre-bear",
+        "root": "ferre",
+        "meaning": "携带、承受、孕育"
+      },
+      {
+        "slug": "ducere-lead",
+        "root": "ducere",
+        "meaning": "引导、带领"
+      },
+      {
+        "slug": "specere-look",
+        "root": "specere",
+        "meaning": "看、观察"
+      },
+      {
+        "slug": "ponere-place",
+        "root": "ponere",
+        "meaning": "放置、安放"
+      },
+      {
+        "slug": "tenere-hold",
+        "root": "tenere",
+        "meaning": "握住、保持、容纳"
+      },
+      {
+        "slug": "mitt-send",
+        "root": "mittere",
+        "meaning": "派送、发出、放行"
+      },
+      {
+        "slug": "trahere-draw",
+        "root": "trahere",
+        "meaning": "拉、拖、牵引"
+      },
+      {
+        "slug": "facere-make",
+        "root": "facere",
+        "meaning": "制造、做出、促成"
+      },
+      {
+        "slug": "capere-take",
+        "root": "capere",
+        "meaning": "抓取、容纳、接受"
+      },
+      {
+        "slug": "venire-come",
+        "root": "venire",
+        "meaning": "来、抵达"
+      },
+      {
+        "slug": "cedere-go",
+        "root": "cedere",
+        "meaning": "行走、前行、让步"
+      },
+      {
+        "slug": "vertere-turn",
+        "root": "vertere",
+        "meaning": "转动、转向、转化"
+      },
+      {
+        "slug": "press-push",
+        "root": "premere",
+        "meaning": "按压、挤压、印下"
+      },
+      {
+        "slug": "scribere-write",
+        "root": "scribere",
+        "meaning": "刻划、书写"
+      },
+      {
+        "slug": "claudere-close",
+        "root": "claudere",
+        "meaning": "关闭、合拢、围起"
+      }
+    ],
+    "cells": {
+      "re:portare-carry": [
+        "report",
+        "reports",
+        "reported"
+      ],
+      "ex:portare-carry": [
+        "export",
+        "exporter"
+      ],
+      "in:portare-carry": [
+        "import",
+        "imports",
+        "imported"
+      ],
+      "pro:portare-carry": [
+        "proportion"
+      ],
+      "dis:portare-carry": [
+        "disport"
+      ],
+      "sub:portare-carry": [
+        "support",
+        "supporter",
+        "supporting"
+      ],
+      "trans:portare-carry": [
+        "transport",
+        "transportation"
+      ],
+      "re:ferre-bear": [
+        "refer",
+        "referee",
+        "referees"
+      ],
+      "con:ferre-bear": [
+        "confer",
+        "conference"
+      ],
+      "in:ferre-bear": [
+        "infer",
+        "inference",
+        "infertile"
+      ],
+      "pre:ferre-bear": [
+        "prefer",
+        "preferable",
+        "preferably"
+      ],
+      "de:ferre-bear": [
+        "defer"
+      ],
+      "dis:ferre-bear": [
+        "differ",
+        "different",
+        "differing"
+      ],
+      "sub:ferre-bear": [
+        "suffer",
+        "sufferer",
+        "suffering"
+      ],
+      "trans:ferre-bear": [
+        "transfer"
+      ],
+      "inter:ferre-bear": [
+        "interfere",
+        "interference"
+      ],
+      "re:ducere-lead": [
+        "reduce",
+        "reduced",
+        "reduction"
+      ],
+      "con:ducere-lead": [
+        "conduct",
+        "conductor",
+        "coeducation"
+      ],
+      "ex:ducere-lead": [
+        "educate",
+        "educated",
+        "educator"
+      ],
+      "in:ducere-lead": [
+        "induce",
+        "inducible",
+        "induction"
+      ],
+      "pro:ducere-lead": [
+        "produce",
+        "product",
+        "producer"
+      ],
+      "de:ducere-lead": [
+        "deduce",
+        "deduct",
+        "deduction"
+      ],
+      "inter:ducere-lead": [
+        "introduce",
+        "introduction",
+        "introductory"
+      ],
+      "re:specere-look": [
+        "respect",
+        "respected",
+        "respectful"
+      ],
+      "ex:specere-look": [
+        "especially"
+      ],
+      "in:specere-look": [
+        "inspect",
+        "inspector",
+        "inspection"
+      ],
+      "pro:specere-look": [
+        "prospect",
+        "prospector",
+        "prospecting"
+      ],
+      "sub:specere-look": [
+        "subspecies"
+      ],
+      "re:ponere-place": [
+        "repose",
+        "repository"
+      ],
+      "con:ponere-place": [
+        "compose",
+        "composed",
+        "composer"
+      ],
+      "ex:ponere-place": [
+        "expose",
+        "exposed",
+        "exposure"
+      ],
+      "in:ponere-place": [
+        "impose",
+        "imposing",
+        "imposture"
+      ],
+      "pro:ponere-place": [
+        "propose",
+        "proposal",
+        "proposed"
+      ],
+      "pre:ponere-place": [
+        "preposition"
+      ],
+      "de:ponere-place": [
+        "depose",
+        "deposit",
+        "depositor"
+      ],
+      "dis:ponere-place": [
+        "dispose",
+        "disposal",
+        "disposed"
+      ],
+      "sub:ponere-place": [
+        "suppose",
+        "supposed",
+        "supposedly"
+      ],
+      "trans:ponere-place": [
+        "transpose"
+      ],
+      "re:tenere-hold": [
+        "retain",
+        "retainer",
+        "retention"
+      ],
+      "con:tenere-hold": [
+        "contain",
+        "contend",
+        "content"
+      ],
+      "ex:tenere-hold": [
+        "extend",
+        "extent",
+        "extended"
+      ],
+      "in:tenere-hold": [
+        "intend",
+        "intent",
+        "intense"
+      ],
+      "pre:tenere-hold": [
+        "pretend",
+        "pretender",
+        "pretension"
+      ],
+      "de:tenere-hold": [
+        "detain",
+        "detention"
+      ],
+      "dis:tenere-hold": [
+        "distent",
+        "distension",
+        "distention"
+      ],
+      "sub:tenere-hold": [
+        "sustain",
+        "sustained",
+        "sustenance"
+      ],
+      "ad:tenere-hold": [
+        "attain",
+        "attend",
+        "attendant"
+      ],
+      "re:mitt-send": [
+        "remit",
+        "remission"
+      ],
+      "con:mitt-send": [
+        "commit",
+        "committed",
+        "committee"
+      ],
+      "ex:mitt-send": [
+        "emit",
+        "emission"
+      ],
+      "pro:mitt-send": [
+        "promise",
+        "promised",
+        "promising"
+      ],
+      "pre:mitt-send": [
+        "premise",
+        "premises"
+      ],
+      "dis:mitt-send": [
+        "dismiss",
+        "dismissal",
+        "dismissive"
+      ],
+      "sub:mitt-send": [
+        "submit",
+        "submission"
+      ],
+      "trans:mitt-send": [
+        "transmit",
+        "transmitter",
+        "transmission"
+      ],
+      "ad:mitt-send": [
+        "admit",
+        "admission",
+        "admittedly"
+      ],
+      "inter:mitt-send": [
+        "intermission"
+      ],
+      "re:trahere-draw": [
+        "retreat"
+      ],
+      "con:trahere-draw": [
+        "contract",
+        "contracts",
+        "contractor"
+      ],
+      "ex:trahere-draw": [
+        "extract",
+        "extraction"
+      ],
+      "dis:trahere-draw": [
+        "distract",
+        "distrait",
+        "distracted"
+      ],
+      "sub:trahere-draw": [
+        "subtract",
+        "subtraction",
+        "subtractive"
+      ],
+      "ad:trahere-draw": [
+        "attract",
+        "attraction",
+        "attractive"
+      ],
+      "ex:facere-make": [
+        "effect",
+        "effects",
+        "effective"
+      ],
+      "in:facere-make": [
+        "infect",
+        "infected",
+        "infection"
+      ],
+      "pro:facere-make": [
+        "profit",
+        "profits",
+        "proficient"
+      ],
+      "de:facere-make": [
+        "defect",
+        "deficit",
+        "defection"
+      ],
+      "dis:facere-make": [
+        "difficult",
+        "difficulty",
+        "difficulties"
+      ],
+      "sub:facere-make": [
+        "suffice",
+        "sufficient",
+        "sufficiently"
+      ],
+      "trans:facere-make": [
+        "traffic"
+      ],
+      "ad:facere-make": [
+        "affect",
+        "affected",
+        "affection"
+      ],
+      "re:capere-take": [
+        "recipe",
+        "receive",
+        "receiver"
+      ],
+      "con:capere-take": [
+        "concept",
+        "conceive",
+        "conception"
+      ],
+      "ex:capere-take": [
+        "except",
+        "exception",
+        "exceptional"
+      ],
+      "in:capere-take": [
+        "incapable",
+        "inception"
+      ],
+      "de:capere-take": [
+        "deceive",
+        "deception",
+        "deceptive"
+      ],
+      "sub:capere-take": [
+        "susceptible"
+      ],
+      "ad:capere-take": [
+        "accept",
+        "accepted",
+        "acceptable"
+      ],
+      "inter:capere-take": [
+        "intercept",
+        "interception"
+      ],
+      "re:venire-come": [
+        "revenue"
+      ],
+      "con:venire-come": [
+        "convene",
+        "covenant",
+        "convenient"
+      ],
+      "ex:venire-come": [
+        "event",
+        "eventful",
+        "eventual"
+      ],
+      "in:venire-come": [
+        "invent",
+        "inventor",
+        "invention"
+      ],
+      "pre:venire-come": [
+        "prevent",
+        "prevention",
+        "preventive"
+      ],
+      "ad:venire-come": [
+        "advent",
+        "adventure",
+        "adventurer"
+      ],
+      "inter:venire-come": [
+        "intervene",
+        "intervention",
+        "interventionist"
+      ],
+      "re:cedere-go": [
+        "recede",
+        "recession"
+      ],
+      "con:cedere-go": [
+        "concede",
+        "concession",
+        "concessions"
+      ],
+      "ex:cedere-go": [
+        "exceed",
+        "excess",
+        "excessive"
+      ],
+      "in:cedere-go": [
+        "incessant"
+      ],
+      "pro:cedere-go": [
+        "proceed",
+        "process",
+        "proceeds"
+      ],
+      "pre:cedere-go": [
+        "precede",
+        "precedent",
+        "preceding"
+      ],
+      "sub:cedere-go": [
+        "succeed",
+        "success",
+        "successor"
+      ],
+      "ad:cedere-go": [
+        "access",
+        "accession",
+        "accessory"
+      ],
+      "inter:cedere-go": [
+        "intercede"
+      ],
+      "re:vertere-turn": [
+        "revert",
+        "reverse",
+        "reversal"
+      ],
+      "con:vertere-turn": [
+        "convert",
+        "converse",
+        "converter"
+      ],
+      "in:vertere-turn": [
+        "invert",
+        "inverse",
+        "inverted"
+      ],
+      "dis:vertere-turn": [
+        "divert",
+        "diverse",
+        "diversify"
+      ],
+      "sub:vertere-turn": [
+        "subvert"
+      ],
+      "trans:vertere-turn": [
+        "traverse"
+      ],
+      "ad:vertere-turn": [
+        "adverse",
+        "adversely",
+        "adversity"
+      ],
+      "re:press-push": [
+        "repress",
+        "repressed",
+        "repression"
+      ],
+      "con:press-push": [
+        "compress",
+        "compressed",
+        "compression"
+      ],
+      "ex:press-push": [
+        "express",
+        "expressly",
+        "expression"
+      ],
+      "in:press-push": [
+        "impress",
+        "impressed",
+        "impression"
+      ],
+      "de:press-push": [
+        "depress",
+        "depressed",
+        "depressing"
+      ],
+      "sub:press-push": [
+        "suppress",
+        "suppression"
+      ],
+      "re:scribere-write": [
+        "rescript"
+      ],
+      "in:scribere-write": [
+        "inscribe",
+        "inscription"
+      ],
+      "pre:scribere-write": [
+        "prescribe",
+        "prescribed",
+        "prescription"
+      ],
+      "de:scribere-write": [
+        "describe",
+        "description",
+        "descriptive"
+      ],
+      "sub:scribere-write": [
+        "subscribe",
+        "subscript",
+        "subscriber"
+      ],
+      "trans:scribere-write": [
+        "transcript",
+        "transcription"
+      ],
+      "re:claudere-close": [
+        "recluse"
+      ],
+      "con:claudere-close": [
+        "conclude",
+        "conclusion",
+        "conclusive"
+      ],
+      "ex:claudere-close": [
+        "enclose",
+        "exclude",
+        "enclosed"
+      ],
+      "in:claudere-close": [
+        "include",
+        "including",
+        "inclusion"
+      ],
+      "pre:claudere-close": [
+        "preclude"
+      ],
+      "dis:claudere-close": [
+        "disclose",
+        "disclosure"
+      ]
+    }
+  }
 }

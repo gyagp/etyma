@@ -3436,3 +3436,336 @@
     padding-bottom: 4px;
   }
 }
+
+/* ==========================================================================
+   Unified 4-Lens Uncluttered Observatory (Semantic Zoom / Strata / Matrix)
+   ========================================================================== */
+
+.starmap-lens-tabs {
+  display: inline-grid;
+  grid-template-columns: repeat(4, minmax(0, auto));
+  gap: 6px;
+  padding: 5px;
+  border-radius: 16px;
+  background: rgba(6, 20, 17, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.starmap-lens-btn {
+  border: none;
+  background: transparent;
+  color: #bcd3c5;
+  padding: 8px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: background 0.16s ease, color 0.16s ease;
+  white-space: nowrap;
+}
+
+.starmap-lens-btn strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.starmap-lens-btn span {
+  font-size: 10px;
+  opacity: 0.76;
+}
+
+.starmap-lens-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fffef9;
+}
+
+.starmap-lens-btn.is-active {
+  background: #cef579;
+  color: #102a23;
+}
+
+.starmap-lens-btn.is-active span {
+  opacity: 0.85;
+  font-weight: 700;
+}
+
+.starmap-hud-btn.is-accent {
+  background: #cef579;
+  border-color: #cef579;
+  color: #102a23;
+  font-weight: 700;
+}
+
+/* Macro 24 Sub-Constellation Orbs */
+.macro-sub-orb {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.2s ease;
+}
+
+.macro-sub-orb.is-dimmed {
+  opacity: 0.22;
+}
+
+.macro-orb-halo {
+  opacity: 0.16;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.macro-sub-orb:hover .macro-orb-halo,
+.macro-sub-orb:focus-visible .macro-orb-halo {
+  opacity: 0.42;
+  transform: scale(1.22);
+}
+
+.macro-sub-orb:hover circle:nth-of-type(2) {
+  stroke-width: 2.8;
+}
+
+.inspector-sub-card {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #eef5e7;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inspector-sub-card:hover {
+  border-color: #cef579;
+  background: rgba(206, 245, 121, 0.12);
+}
+
+.inspector-sub-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.inspector-sub-top strong {
+  font-size: 14px;
+  color: #fffef9;
+}
+
+.inspector-sub-top small {
+  font-size: 11px;
+  color: #cef579;
+  font-weight: 700;
+}
+
+.inspector-sub-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #b4cbbd;
+  line-height: 1.5;
+}
+
+.inspector-sub-roots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.inspector-sub-roots span {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  font-size: 11px;
+  color: #e4f0e4;
+}
+
+/* Historical Strata Summary Blocks */
+.strata-summary-blocks {
+  display: grid;
+  gap: 10px;
+  padding: 0 18px 12px;
+}
+
+.strata-block {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border-left: 3px solid;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.strata-block strong {
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+.strata-block > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.strata-block span {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #f3f7ec;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Prefix x Root Combinatorial Matrix */
+.matrix-highlight-banner {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(9, 25, 22, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 4px solid var(--pref-color, #cef579);
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.matrix-highlight-banner h3 {
+  margin: 6px 0 0;
+  font-size: 18px;
+  color: #fffef9;
+}
+
+.matrix-banner-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.matrix-banner-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #fffef9;
+  font-size: 13px;
+}
+
+.matrix-banner-chip:hover {
+  background: #cef579;
+  color: #102a23;
+  border-color: #cef579;
+}
+
+.matrix-banner-chip small {
+  font-size: 11px;
+  opacity: 0.72;
+}
+
+.matrix-scroll-wrap {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(7, 21, 18, 0.78);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.prefix-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  min-width: 980px;
+}
+
+.prefix-matrix-table th,
+.prefix-matrix-table td {
+  padding: 8px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.prefix-matrix-table thead th {
+  background: rgba(16, 43, 37, 0.94);
+  padding: 10px 6px;
+}
+
+.prefix-matrix-table thead th small {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #9eb9aa;
+}
+
+.matrix-corner {
+  text-align: left !important;
+  padding-left: 14px !important;
+  color: #9eb9aa;
+  font-weight: 700;
+  min-width: 122px;
+}
+
+.matrix-row-head {
+  text-align: left !important;
+  padding-left: 14px !important;
+  background: rgba(12, 34, 29, 0.88);
+  white-space: nowrap;
+}
+
+.matrix-row-head strong {
+  display: block;
+  font-size: 13px;
+  color: #cef579;
+}
+
+.matrix-row-head small {
+  display: block;
+  font-size: 10.5px;
+  color: #a9c4b5;
+  font-weight: 500;
+}
+
+.prefix-matrix-table th.is-active-col,
+.prefix-matrix-table td.is-active-col {
+  background: rgba(206, 245, 121, 0.12);
+}
+
+.matrix-word-pill {
+  display: inline-block;
+  margin: 2px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f3f7ec;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.matrix-word-pill:hover,
+.matrix-word-pill.is-speaking {
+  background: #cef579;
+  border-color: #cef579;
+  color: #102a23;
+}
+
+.matrix-dot {
+  color: rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 760px) {
+  .starmap-lens-tabs {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
