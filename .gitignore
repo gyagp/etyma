@@ -1,7 +1,3 @@
-node_modules/
-dist/
-.wrangler/
 .dev.vars
-artifacts/
-*.tsbuildinfo
 .DS_Store
+Thumbs.db
