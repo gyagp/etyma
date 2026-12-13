@@ -1,0 +1,501 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import './word-roots.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f7f8f2;
+  color: #173a31;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.etyma-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.etyma-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(24, 61, 53, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.etyma-header-inner {
+  max-width: 1188px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.etyma-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fffef9;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.etyma-brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #cef579;
+  color: #183d35;
+  display: grid;
+  place-items: center;
+}
+
+.etyma-brand-dot {
+  color: #cef579;
+}
+
+.etyma-brand small {
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #a9c5b4;
+  letter-spacing: 0.2px;
+}
+
+.etyma-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.etyma-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  color: #dbe8de;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.etyma-nav a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.etyma-nav a.active {
+  background: #cef579;
+  color: #163a31;
+}
+
+.nav-badge {
+  background: #c06834;
+  color: #fffef9;
+  border-radius: 999px;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.etyma-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1188px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.etyma-footer {
+  border-top: 1px solid #e1e8da;
+  padding: 22px 24px;
+  text-align: center;
+  color: #6b7f73;
+  font-size: 13px;
+}
+
+.etyma-footer p {
+  margin: 0;
+}
+
+/* Shared base primitives used by WordRoots & ReviewDeck */
+.page-heading {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #6d816f;
+  text-transform: uppercase;
+}
+
+.page-heading h1 {
+  margin: 0 0 8px;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: clamp(28px, 4vw, 38px);
+  line-height: 1.18;
+  color: #163a31;
+}
+
+.page-heading p:not(.eyebrow) {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #556a5e;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #183d35;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.muted {
+  color: #65796d;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.button.primary {
+  background: #183d35;
+  color: #fffef9;
+}
+
+.button.primary:hover:not(:disabled) {
+  background: #214f45;
+}
+
+.button.outline {
+  background: #fffef9;
+  color: #183d35;
+  border-color: #cbd7c6;
+}
+
+.button.outline:hover:not(:disabled) {
+  background: #eff5e2;
+  border-color: #93b36b;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 4px;
+  border: none;
+  background: transparent;
+  color: #265642;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.text-button:hover {
+  color: #14362a;
+}
+
+.icon-button {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid #dce4d6;
+  background: #fffef9;
+  color: #5a6f63;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  color: #9a331d;
+  border-color: #e4b6a8;
+  background: #fdf0ec;
+}
+
+.error {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #f0bbb0;
+  background: #fff0ec;
+  color: #8c2817;
+  font-size: 14px;
+}
+
+.audio-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #d2decb;
+  background: #f5f9eb;
+  color: #214a3a;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.audio-button:hover,
+.audio-button.is-speaking {
+  background: #e2f2bc;
+  border-color: #89ac5d;
+}
+
+.word-pronunciation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.word-phonetic {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  color: #4b7038;
+}
+
+.spin {
+  animation: etyma-spin 0.9s linear infinite;
+}
+
+@keyframes etyma-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Review page */
+.review-card {
+  background: #fffef9;
+  border: 1px solid #dce4d6;
+  border-radius: 24px;
+  padding: 28px 30px;
+  margin-bottom: 32px;
+}
+
+.review-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.review-card h2 {
+  margin: 0 0 10px;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: clamp(30px, 5vw, 42px);
+  color: #163a31;
+}
+
+.review-prompt-box {
+  margin-top: 22px;
+  padding: 28px 20px;
+  border-radius: 18px;
+  background: #f4f7ec;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.review-prompt-box p {
+  margin: 0;
+  color: #465d50;
+  font-size: 15px;
+}
+
+.review-answer {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.review-answer-art {
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #eff3e5;
+}
+
+.review-answer-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.review-answer-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-grades {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.review-grade-btn {
+  padding: 13px 14px;
+  border-radius: 14px;
+  border: 1px solid #d4dfd0;
+  background: #ffffff;
+  color: #183d35;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: center;
+}
+
+.review-grade-btn:hover {
+  border-color: #183d35;
+  background: #eef6d6;
+}
+
+.review-grade-btn strong {
+  font-size: 15px;
+}
+
+.review-grade-btn span {
+  font-size: 12px;
+  color: #607569;
+}
+
+.review-list-section {
+  margin-top: 24px;
+}
+
+.review-saved-list {
+  display: grid;
+  gap: 10px;
+}
+
+.review-saved-item {
+  background: #fffef9;
+  border: 1px solid #dce4d6;
+  border-radius: 16px;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.review-saved-item strong {
+  font-size: 17px;
+  color: #163a31;
+  margin-right: 10px;
+}
+
+.review-saved-item span {
+  font-size: 14px;
+  color: #3f574b;
+}
+
+.review-saved-item small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6c8074;
+}
+
+.review-saved-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .etyma-brand small {
+    display: none;
+  }
+  .etyma-header-inner {
+    padding: 12px 16px;
+  }
+  .etyma-main {
+    padding: 22px 16px 48px;
+  }
+  .review-answer {
+    grid-template-columns: 1fr;
+  }
+  .review-grades {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

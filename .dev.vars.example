@@ -1,0 +1,2 @@
+# Required for AI dynamic word-root exploration and on-demand illustration generation
+GOOGLE_API_KEY=your-google-ai-studio-api-key
