@@ -2,33 +2,36 @@ import { escapeHtml, ICONS } from './icons.js';
 import { lookupPhonetics, speakText } from './speech.js';
 import {
   buildWordIndex,
+  getFamilyTotalWordCount,
   getLinksForSlug,
   getWordLinksForWord,
   renderFamilyWordGalaxy,
   renderStarMap,
+  shortRootLabel,
 } from './starmap.js';
 
 const ROOT_CATEGORIES = ['全部', '拉丁源头', '古诺尔斯与日耳曼', '古希腊源头'];
 const QUICK_SUGGESTIONS = [
-  'file',
-  'odd',
+  'knowledge',
+  'president',
+  'believe',
   'effect',
   'make sense',
-  'take action',
-  'by chance',
   'rule of thumb',
-  'in fact',
+  'by chance',
   'companion',
   'cabbage',
   'cosmetic',
   'holiday',
   'skirt',
-  'solve',
+  'energy',
+  'universe',
 ];
 
 const state = {
   families: [],
   atlas: null,
+  membership: null,
   domainBySlug: new Map(),
   loaded: false,
   loadError: '',
@@ -49,18 +52,18 @@ const state = {
   exploreInput: '',
   exploreError: '',
   highlightWord: null,
-  quizOpen: false,
-  quizIndex: 0,
-  quizChoice: null,
-  quizCorrect: 0,
-  // Star Map interactive state
+  // Star Map navigation & focus state
   mapMode: 'roots',
   mapSelectedSlug: 'kard-heart',
   mapSelectedWord: null,
   mapDomain: 'all',
   mapRelation: 'all',
   mapWordRelation: 'all',
+  mapPieId: null,
   mapHighlightPair: null,
+  mapZoom: 1,
+  mapSearch: '',
+  mapHistory: ['kard-heart'],
 };
 
 function normalizeWord(value) {
@@ -110,15 +113,20 @@ function navigate(path) {
   }
 }
 
+function pushMapHistory(slug) {
+  if (!slug) return;
+  const last = state.mapHistory[state.mapHistory.length - 1];
+  if (last !== slug) {
+    state.mapHistory = [...state.mapHistory.slice(-14), slug];
+  }
+}
+
 function syncRoute() {
   state.route = parseRouteFromHash();
-  state.quizOpen = false;
-  state.quizIndex = 0;
-  state.quizChoice = null;
-  state.quizCorrect = 0;
   if (state.route.page === 'detail' && state.route.slug) {
     state.mapSelectedSlug = state.route.slug;
     state.mapHighlightPair = null;
+    pushMapHistory(state.route.slug);
   }
   window.scrollTo(0, 0);
   updateDocumentTitle();
@@ -134,7 +142,7 @@ function updateDocumentTitle() {
     const family = state.families.find((f) => f.slug === state.route.slug);
     document.title = family ? `${family.root} · ${family.title} · Etyma` : `${state.route.slug} · Etyma`;
   } else {
-    document.title = 'Etyma · 寻根溯源词源图鉴';
+    document.title = 'Etyma · 寻根溯源词源星图';
   }
 }
 
@@ -160,7 +168,8 @@ function familyMatchesQuery(family, rawQuery) {
     family.coreImage,
     family.story,
     domain ? `${domain.name} ${domain.en}` : '',
-    ...family.words.flatMap((w) => [w.word, w.meaning, w.literal, w.branch, w.connection]),
+    ...(family.words || []).flatMap((w) => [w.word, w.meaning, w.literal, w.branch, w.connection]),
+    ...(family.extendedWords || []),
     ...(family.phrases || []).flatMap((p) => [p.phrase, p.meaning, p.origin]),
   ]
     .join(' ')
@@ -187,31 +196,16 @@ function groupWordsByBranch(words) {
   return Array.from(map.entries()).map(([branch, items]) => ({ branch, items }));
 }
 
-function buildRootQuiz(family) {
-  if (!family || family.words.length < 3) return [];
-  return family.words.map((target, index) => {
-    const others = family.words.filter((item) => item.word !== target.word);
-    const distractors = [
-      others[index % others.length],
-      others[(index + 1) % others.length],
-      ...(others.length >= 3 ? [others[(index + 2) % others.length]] : []),
-    ].filter((item, i, arr) => arr.findIndex((x) => x.word === item.word) === i);
-    const pool = [target, ...distractors];
-    const rotated = pool.map((_, i) => pool[(i + index) % pool.length]);
-    return {
-      id: `${family.slug}:${target.word.toLowerCase()}`,
-      target,
-      options: rotated,
-    };
-  });
-}
-
 function findFamilyByWord(rawWord) {
   const normalized = normalizeWord(rawWord);
   if (!normalized) return null;
   for (const family of state.families) {
-    const exact = family.words.find((w) => normalizeWord(w.word) === normalized);
+    const exact = (family.words || []).find((w) => normalizeWord(w.word) === normalized);
     if (exact) return { family, word: normalized };
+  }
+  for (const family of state.families) {
+    const ext = (family.extendedWords || []).find((w) => normalizeWord(w) === normalized);
+    if (ext) return { family, word: normalized };
   }
   for (const family of state.families) {
     const exactPhrase = (family.phrases || []).find(
@@ -261,7 +255,7 @@ function handleLookup(rawInput) {
     document.querySelector('.roots-controls')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     return;
   }
-  state.exploreError = `当前图鉴已收录 ${state.families.length} 组词族（${state.coverage.generatedWords} 个词），暂未收录 “${raw}”，试试点击下方热门词或在星图中漫游。`;
+  state.exploreError = `当前星图已连接 ${state.families.length} 组词族、${state.coverage.generatedWords.toLocaleString()} 个常见词，暂未收录 “${raw}”，试试点击下方热门词或在星图中漫游。`;
   render();
 }
 
@@ -332,6 +326,42 @@ function renderHeader() {
   `;
 }
 
+function renderStarMapProps(fullView) {
+  return {
+    atlas: state.atlas,
+    families: state.families,
+    mode: state.mapMode,
+    selectedSlug: state.mapSelectedSlug,
+    selectedWord: state.mapSelectedWord,
+    activeDomain: state.mapDomain,
+    activeRelation: state.mapRelation,
+    activeWordRelation: state.mapWordRelation,
+    activePieId: state.mapPieId,
+    highlightPair: state.mapHighlightPair,
+    mapZoom: state.mapZoom,
+    mapSearch: state.mapSearch,
+    mapHistory: state.mapHistory,
+    fullView,
+  };
+}
+
+function renderAtlasPage() {
+  return `
+    <div class="word-roots atlas-page">
+      <div class="root-detail-nav">
+        <button type="button" class="text-button back-link" data-nav="/">
+          ${ICONS.arrowLeft} 返回词源图鉴首页
+        </button>
+        <span class="small muted">6 大星域 · ${state.families.length} 词源 · ${state.coverage.generatedWords.toLocaleString()} 同源常见词 · ${state.atlas?.links.length || 0} 词根桥</span>
+      </div>
+
+      ${renderStarMap(renderStarMapProps(true))}
+
+      ${renderDomainOverviewCards()}
+    </div>
+  `;
+}
+
 function renderPhrasesPage() {
   const all = getAllPhrases();
   const q = String(state.phraseQuery || '').trim().toLowerCase();
@@ -339,7 +369,7 @@ function renderPhrasesPage() {
     const domainOk = state.phraseDomain === 'all' || item.domain?.id === state.phraseDomain;
     if (!domainOk) return false;
     if (!q) return true;
-    const hay = [
+    return [
       item.phrase,
       item.meaning,
       item.origin,
@@ -350,8 +380,8 @@ function renderPhrasesPage() {
       item.domain?.name || '',
     ]
       .join(' ')
-      .toLowerCase();
-    return hay.includes(q);
+      .toLowerCase()
+      .includes(q);
   });
 
   return `
@@ -360,7 +390,7 @@ function renderPhrasesPage() {
         <button type="button" class="text-button back-link" data-nav="/">
           ${ICONS.arrowLeft} 返回词源图鉴
         </button>
-        <span class="small muted">共收录 ${all.length} 条高频词源词组与习语 · 点击可直达所属词族</span>
+        <span class="small muted">共收录 ${all.length} 条高频词源词组与习语 · 点击直达所属词族</span>
       </div>
 
       <div class="page-heading">
@@ -455,7 +485,7 @@ function renderPhraseCardsGrid(items, showFamilyBadge = false) {
                   : ''
               }
               <a class="text-button" href="#/roots/${escapeHtml(p.family.slug)}">
-                词根 ${escapeHtml(p.family.root.split('/')[0].trim())} ${ICONS.arrowRight}
+                词根 ${escapeHtml(shortRootLabel(p.family.root))} ${ICONS.arrowRight}
               </a>
             </div>`
               : ''
@@ -463,34 +493,6 @@ function renderPhraseCardsGrid(items, showFamilyBadge = false) {
         </article>`,
         )
         .join('')}
-    </div>
-  `;
-}
-
-function renderAtlasPage() {
-  return `
-    <div class="word-roots atlas-page">
-      <div class="root-detail-nav">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回词源图鉴首页
-        </button>
-        <span class="small muted">6 大具身认知星域 · ${state.families.length} 组词根 · ${state.atlas?.links.length || 0} 条跨族血缘桥</span>
-      </div>
-
-      ${renderStarMap({
-        atlas: state.atlas,
-        families: state.families,
-        mode: state.mapMode,
-        selectedSlug: state.mapSelectedSlug,
-        selectedWord: state.mapSelectedWord,
-        activeDomain: state.mapDomain,
-        activeRelation: state.mapRelation,
-        activeWordRelation: state.mapWordRelation,
-        highlightPair: state.mapHighlightPair,
-        fullView: true,
-      })}
-
-      ${renderDomainOverviewCards()}
     </div>
   `;
 }
@@ -508,7 +510,7 @@ function renderDomainOverviewCards() {
         ${state.atlas.domains
           .map((d) => {
             const items = d.slugs.map((s) => familyBySlug.get(s)).filter(Boolean);
-            const wordTotal = items.reduce((sum, f) => sum + f.words.length, 0);
+            const wordTotal = items.reduce((sum, f) => sum + getFamilyTotalWordCount(f), 0);
             return `
             <article class="domain-atlas-card" style="--domain-color:${d.color}">
               <div class="domain-atlas-head">
@@ -525,7 +527,7 @@ function renderDomainOverviewCards() {
                   .map(
                     (f) => `
                   <a href="#/roots/${escapeHtml(f.slug)}" class="domain-atlas-chip">
-                    <strong>${escapeHtml(f.root.split('/')[0].replace(/\(.*?\)/g, '').trim())}</strong>
+                    <strong>${escapeHtml(shortRootLabel(f.root))}</strong>
                     <span>${escapeHtml(f.coreMeaning.split('（')[0])}</span>
                   </a>`,
                   )
@@ -544,7 +546,7 @@ function renderCatalog() {
   const c = state.coverage;
   const pctWidth = Math.min(
     100,
-    Math.max(1.2, (c.generatedWords / Math.max(1, c.totalCatalogWords)) * 100),
+    Math.max(1.8, (c.coveredCoreWords / Math.max(1, c.totalCoreWords)) * 100),
   );
 
   return `
@@ -552,38 +554,27 @@ function renderCatalog() {
       <div class="page-heading">
         <p class="eyebrow">TRACE EVERY WORD BACK TO ITS IMAGE</p>
         <h1>寻根溯源</h1>
-        <p>把同出一源的词放在一起，用星空图谱与视觉插画看见它们怎样从同一颗古老词根长出枝叶。</p>
+        <p>把同出一源的词织进一张星空图谱，用直观血缘和视觉意象看清数千常见英语词的共同源头。</p>
       </div>
 
-      ${renderStarMap({
-        atlas: state.atlas,
-        families: state.families,
-        mode: state.mapMode,
-        selectedSlug: state.mapSelectedSlug,
-        selectedWord: state.mapSelectedWord,
-        activeDomain: state.mapDomain,
-        activeRelation: state.mapRelation,
-        activeWordRelation: state.mapWordRelation,
-        highlightPair: state.mapHighlightPair,
-        fullView: false,
-      })}
+      ${renderStarMap(renderStarMapProps(false))}
 
       <section class="roots-explorer-hero">
         <div class="roots-explorer-copy">
           <span class="roots-hero-badge">
-            ${ICONS.sparkles} 搜索任意已收录英文词，直达它的词源家族
+            ${ICONS.sparkles} 搜索任意已连接单词或常用词组，一键直达它的词源家族
           </span>
           <h2>想知道一个词真正的“老家”在哪？</h2>
           <p>
-            试试输入 <strong>file</strong>、<strong>odd</strong>、<strong>companion</strong>、<strong>cabbage</strong>
-            或 <strong>holiday</strong>。Etyma 把出自同一语源的单词连成可视化家族，并为每个词配上逐词原创插图。
+            试试输入 <strong>knowledge</strong>、<strong>president</strong>、<strong>believe</strong>、<strong>make sense</strong>
+            或 <strong>rule of thumb</strong>。当前已把 <strong>${c.generatedWords.toLocaleString()} 个常见英文词</strong> 与 <strong>${getAllPhrases().length} 条常用词组</strong> 连进 <strong>${c.familyCount} 组</strong>词源网络。
           </p>
           <form class="roots-explore-form" id="explore-form">
-            <label class="sr-only" for="root-explore-input">输入英文单词或关键词查找词源</label>
+            <label class="sr-only" for="root-explore-input">输入英文单词或常用词组查找词源</label>
             <input
               id="root-explore-input"
               value="${escapeHtml(state.exploreInput)}"
-              placeholder="输入英文单词或词根，例如 file、odd、companion、holiday…"
+              placeholder="输入英文单词或词组，例如 knowledge、president、believe、make sense…"
               autocomplete="off"
               spellcheck="false"
             />
@@ -610,8 +601,8 @@ function renderCatalog() {
             <span>filum（细线）→ file · profile · filament</span>
           </div>
           <div class="roots-preview-card">
-            <img src="${assetUrl('images/roots/oddr-point/odd.webp')}" alt="" />
-            <span>oddr（尖角）→ odd · odds · oddity</span>
+            <img src="${assetUrl('images/roots/regere-rule/right.webp')}" alt="" />
+            <span>*h₃reǵ-（拉直）→ right · rule · royal · direct</span>
           </div>
         </div>
       </section>
@@ -619,11 +610,11 @@ function renderCatalog() {
       <section class="roots-coverage-bar" aria-label="寻根溯源词库覆盖进度">
         <div class="roots-coverage-main">
           <div class="roots-coverage-stat">
-            <span class="roots-coverage-label">已连接溯源词 / 全部词库</span>
+            <span class="roots-coverage-label">核心常用词覆盖进度（Core 3,328）</span>
             <div class="roots-coverage-numbers">
-              <strong>${c.generatedWords.toLocaleString()}</strong>
-              <span>/ ${c.totalCatalogWords.toLocaleString()} 词</span>
-              <b>${formatCoverageRatio(c.generatedWords, c.totalCatalogWords)}</b>
+              <strong>${c.coveredCoreWords.toLocaleString()}</strong>
+              <span>/ ${c.totalCoreWords.toLocaleString()} 核心词</span>
+              <b>${formatCoverageRatio(c.coveredCoreWords, c.totalCoreWords)}</b>
             </div>
             <div class="roots-coverage-track" aria-hidden="true">
               <i style="width: ${pctWidth}%"></i>
@@ -633,25 +624,20 @@ function renderCatalog() {
           <div class="roots-coverage-meta">
             <div>
               <span>已连接词源家族</span>
-              <strong>${c.familyCount} 组 · ${getAllPhrases().length} 常用词组</strong>
+              <strong>${c.familyCount} 组 · ${getAllPhrases().length} 词组</strong>
             </div>
             <div>
-              <span>命中总词库</span>
-              <strong>${c.coveredCatalogWords.toLocaleString()} 词（${formatCoverageRatio(c.coveredCatalogWords, c.totalCatalogWords)}）</strong>
+              <span>已连接总词库</span>
+              <strong>${c.coveredCatalogWords.toLocaleString()} / ${c.totalCatalogWords.toLocaleString()}（${formatCoverageRatio(c.coveredCatalogWords, c.totalCatalogWords)}）</strong>
             </div>
-            ${
-              c.coveredCoreWords > 0
-                ? `
-              <div>
-                <span>核心常用词覆盖</span>
-                <strong>${c.coveredCoreWords.toLocaleString()} / ${c.totalCoreWords.toLocaleString()}（${formatCoverageRatio(c.coveredCoreWords, c.totalCoreWords)}）</strong>
-              </div>`
-                : ''
-            }
+            <div>
+              <span>跨词源 / 词间连线</span>
+              <strong>${state.atlas?.links.length || 0} 词根桥 · ${state.atlas?.wordLinks?.length || 0} 词桥</strong>
+            </div>
           </div>
         </div>
         <p class="roots-coverage-hint">
-          零构建纯原生图鉴 · 收录 ${c.familyCount} 组词源家族、${c.generatedWords} 张逐词原创插图与 ${state.atlas?.links.length || 0} 条跨词族关联桥。
+          纯原生零构建词源星图 · 收录 ${c.familyCount} 组词源家族、${c.generatedWords.toLocaleString()} 个常见同源词与 353 张原创词源插画。
         </p>
       </section>
 
@@ -667,7 +653,7 @@ function renderCatalog() {
                 aria-selected="${state.listDomain === 'all' ? 'true' : 'false'}"
                 class="${state.listDomain === 'all' ? 'active' : ''}"
                 data-list-domain="all"
-              >全部星域</button>
+              >全部星域（${state.families.length}）</button>
               ${state.atlas.domains
                 .map(
                   (d) => `
@@ -701,7 +687,7 @@ function renderCatalog() {
           <input
             id="root-filter-input"
             aria-label="筛选已有词族或单词"
-            placeholder="筛选词根、认知星域、中文含义或单词…"
+            placeholder="筛选词根、星域、中文含义或任意已连单词…"
             value="${escapeHtml(state.filterQuery)}"
           />
         </label>
@@ -727,19 +713,33 @@ function renderFamilyGrid(visibleFamilies) {
     <div class="roots-family-grid" id="roots-list-area">
       ${visibleFamilies
         .map((family) => {
-          const lead = family.words[0];
+          const lead = family.words?.[0];
           const domain = state.domainBySlug.get(family.slug);
+          const totalCount = getFamilyTotalWordCount(family);
+          const hasImage = Boolean(lead?.imageUrl);
           return `
           <article class="root-family-card" data-open-family="${escapeHtml(family.slug)}">
             <div class="root-family-thumb">
-              <div class="root-art-frame">
-                <img
-                  src="${assetUrl(lead.imageUrl)}"
-                  alt="${escapeHtml(`${lead.word}：${lead.literal}`)}"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
+              ${
+                hasImage
+                  ? `
+                <div class="root-art-frame">
+                  <img
+                    src="${assetUrl(lead.imageUrl)}"
+                    alt="${escapeHtml(`${lead.word}：${lead.literal}`)}"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>`
+                  : `
+                <div class="root-art-frame root-art-emblem" style="--domain-color:${domain?.color || '#cef579'}">
+                  <div class="root-emblem-inner">
+                    <small>${escapeHtml(domain?.en || 'ETYMON')}</small>
+                    <strong>${escapeHtml(shortRootLabel(family.root))}</strong>
+                    <span>${escapeHtml(family.coreMeaning.split('（')[0])}</span>
+                  </div>
+                </div>`
+              }
               <span class="root-family-origin">${escapeHtml(family.originLanguage)}</span>
               ${
                 domain
@@ -755,11 +755,19 @@ function renderFamilyGrid(visibleFamilies) {
               <h3>${escapeHtml(family.title)}</h3>
               <p>${escapeHtml(family.coreImage)}</p>
               <div class="root-family-words">
-                ${family.words.map((w) => `<span>${escapeHtml(w.word)}</span>`).join('')}
+                ${(family.words || [])
+                  .slice(0, 6)
+                  .map((w) => `<span>${escapeHtml(w.word)}</span>`)
+                  .join('')}
+                ${
+                  family.extendedWords?.length
+                    ? `<span class="is-more">+${family.extendedWords.length} 词</span>`
+                    : ''
+                }
               </div>
               <div class="root-family-footer">
-                <span>共 ${family.words.length} 词${
-                  family.phrases?.length ? ` · ${family.phrases.length} 常用词组` : ' · 含逐词插图'
+                <span>共 ${totalCount} 词${
+                  family.phrases?.length ? ` · ${family.phrases.length} 常用词组` : ''
                 }</span>
                 <a class="text-button" href="#/roots/${escapeHtml(family.slug)}">
                   探索图谱 ${ICONS.arrowRight}
@@ -781,7 +789,7 @@ function renderWordCardLinks(word, currentSlug) {
   const wordIndex = buildWordIndex(state.families);
   return `
     <div class="word-card-links">
-      <span class="word-card-links-label">${ICONS.link} 词间关联</span>
+      <span class="word-card-links-label">${ICONS.link} 词间溯源关联</span>
       <div class="word-card-links-chips">
         ${links
           .map((l) => {
@@ -808,6 +816,41 @@ function renderWordCardLinks(word, currentSlug) {
   `;
 }
 
+function renderExtendedCognatesSection(family) {
+  const list = family.extendedWords || [];
+  if (!list.length) return '';
+  const coreSet = state.membership
+    ? new Set(list.filter((w) => state.membership[w]?.includes('core')))
+    : new Set();
+  return `
+    <section class="root-cognates-section" aria-label="延伸常见同源词网络">
+      <div class="section-heading">
+        <h2>${ICONS.sparkles} 延伸常见同源词云（+${list.length} 词）</h2>
+        <span class="small muted">点按任意单词即可听美式朗读 · 带星标为 3,328 核心高频词</span>
+      </div>
+      <div class="root-cognates-cloud">
+        ${list
+          .map((word) => {
+            const isCore = coreSet.has(word);
+            const focused = state.highlightWord === normalizeWord(word);
+            return `
+            <button
+              type="button"
+              id="root-word-${escapeHtml(normalizeWord(word))}"
+              class="cognate-pill ${isCore ? 'is-core' : ''} ${focused ? 'is-focused' : ''}"
+              data-speak="${escapeHtml(word)}"
+              title="点击朗读 ${escapeHtml(word)}"
+            >
+              ${isCore ? '<b>★</b>' : ''}
+              <span>${escapeHtml(word)}</span>
+            </button>`;
+          })
+          .join('')}
+      </div>
+    </section>
+  `;
+}
+
 function renderRelatedBridges(family) {
   if (!state.atlas) return '';
   const links = getLinksForSlug(state.atlas, family.slug);
@@ -828,6 +871,7 @@ function renderRelatedBridges(family) {
             const otherDomain = state.domainBySlug.get(l.otherSlug);
             const meta = state.atlas.relationTypes[l.type];
             if (!other) return '';
+            const thumb = other.words?.[0]?.imageUrl;
             return `
             <article class="root-bridge-card" data-open-family="${escapeHtml(other.slug)}">
               <div class="root-bridge-head">
@@ -841,17 +885,21 @@ function renderRelatedBridges(family) {
                 }
               </div>
               <div class="root-bridge-target">
-                <img src="${assetUrl(other.words[0].imageUrl)}" alt="${escapeHtml(other.words[0].word)}" loading="lazy" />
+                ${
+                  thumb
+                    ? `<img src="${assetUrl(thumb)}" alt="${escapeHtml(other.words[0].word)}" loading="lazy" />`
+                    : `<div class="root-bridge-emblem" style="border-color:${otherDomain?.color || '#183d35'}">${escapeHtml(shortRootLabel(other.root))}</div>`
+                }
                 <div>
                   <strong>${escapeHtml(other.root)}</strong>
                   <span>${escapeHtml(other.title)}</span>
-                  <small>${escapeHtml(other.coreMeaning)}</small>
+                  <small>${escapeHtml(other.coreMeaning)} · ${getFamilyTotalWordCount(other)} 词</small>
                 </div>
               </div>
               <div class="root-bridge-key">${escapeHtml(l.bridge)}</div>
               <p>${escapeHtml(l.detail)}</p>
               <div class="root-bridge-words">
-                ${other.words
+                ${(other.words || [])
                   .slice(0, 5)
                   .map((w) => `<span>${escapeHtml(w.word)}</span>`)
                   .join('')}
@@ -881,10 +929,9 @@ function renderDetail(slug) {
   }
 
   const domain = state.domainBySlug.get(family.slug);
-  const branches = groupWordsByBranch(family.words);
-  const quizQuestions = buildRootQuiz(family);
-  const currentQuiz = quizQuestions[state.quizIndex];
-  const quizFinished = state.quizOpen && state.quizIndex >= quizQuestions.length;
+  const branches = groupWordsByBranch(family.words || []);
+  const totalCount = getFamilyTotalWordCount(family);
+  const hasIllustratedCards = (family.words || []).some((w) => w.imageUrl);
 
   return `
     <div class="word-roots root-detail-page">
@@ -898,21 +945,8 @@ function renderDetail(slug) {
             class="button outline"
             data-open-in-atlas="${escapeHtml(family.slug)}"
           >
-            ${ICONS.compass} 在星图中定位
+            ${ICONS.compass} 在星图中定位并放大
           </button>
-          ${
-            quizQuestions.length >= 3
-              ? `
-            <button
-              type="button"
-              class="button ${state.quizOpen ? 'primary' : 'outline'}"
-              data-action="toggle-quiz"
-            >
-              ${ICONS.helpCircle}
-              ${state.quizOpen ? '返回词族图谱' : '看图识源小测'}
-            </button>`
-              : ''
-          }
         </div>
       </div>
 
@@ -940,78 +974,77 @@ function renderDetail(slug) {
             <p class="root-core-image">核心意象：${escapeHtml(family.coreImage)}</p>
           </div>
           <div class="root-hero-count">
-            <strong>${family.words.length}</strong>
-            <span>个同源家族词</span>
+            <strong>${totalCount}</strong>
+            <span>个同源常见词</span>
           </div>
         </div>
         <p class="root-story">${escapeHtml(family.story)}</p>
         ${family.note ? `<p class="root-note">${escapeHtml(family.note)}</p>` : ''}
       </section>
 
-      ${
-        state.quizOpen
-          ? renderQuizSection(family, quizQuestions, currentQuiz, quizFinished)
-          : `
-        ${renderFamilyWordGalaxy({
-          atlas: state.atlas,
-          families: state.families,
-          family,
-          focusedWord: state.highlightWord,
-        })}
+      ${renderFamilyWordGalaxy({
+        atlas: state.atlas,
+        families: state.families,
+        family,
+        focusedWord: state.highlightWord,
+      })}
 
-        <section class="root-tree-section" aria-label="词源演化脉络">
-          <div class="section-heading">
-            <h2>${ICONS.gitBranch} 语义演化树</h2>
-            <span class="small muted">点击单词可快速定位到下方插图卡片</span>
+      <section class="root-tree-section" aria-label="词源演化脉络">
+        <div class="section-heading">
+          <h2>${ICONS.gitBranch} 语义演化树</h2>
+          <span class="small muted">点击单词可快速定位到下方详解卡片</span>
+        </div>
+        <div class="root-tree">
+          <div class="root-tree-origin">
+            <span>${escapeHtml(family.originLanguage)}</span>
+            <strong>${escapeHtml(family.root)}</strong>
+            <small>${escapeHtml(family.coreMeaning)}</small>
           </div>
-          <div class="root-tree">
-            <div class="root-tree-origin">
-              <span>${escapeHtml(family.originLanguage)}</span>
-              <strong>${escapeHtml(family.root)}</strong>
-              <small>${escapeHtml(family.coreMeaning)}</small>
-            </div>
-            <div class="root-tree-branches">
-              ${branches
-                .map(
-                  ({ branch, items }) => `
-                <div class="root-tree-branch">
-                  <span class="root-branch-tag">${escapeHtml(branch)}</span>
-                  <div class="root-branch-words">
-                    ${items
-                      .map((item) => {
-                        const norm = normalizeWord(item.word);
-                        const focused = state.highlightWord === norm;
-                        return `
-                        <button
-                          type="button"
-                          class="root-branch-chip ${focused ? 'is-focused' : ''}"
-                          data-focus-word="${escapeHtml(norm)}"
-                        >
-                          <strong>${escapeHtml(item.word)}</strong>
-                          <span>${escapeHtml(item.meaning.split('；')[0])}</span>
-                        </button>`;
-                      })
-                      .join('')}
-                  </div>
-                </div>`,
-                )
-                .join('')}
-            </div>
+          <div class="root-tree-branches">
+            ${branches
+              .map(
+                ({ branch, items }) => `
+              <div class="root-tree-branch">
+                <span class="root-branch-tag">${escapeHtml(branch)}</span>
+                <div class="root-branch-words">
+                  ${items
+                    .map((item) => {
+                      const norm = normalizeWord(item.word);
+                      const focused = state.highlightWord === norm;
+                      return `
+                      <button
+                        type="button"
+                        class="root-branch-chip ${focused ? 'is-focused' : ''}"
+                        data-focus-word="${escapeHtml(norm)}"
+                      >
+                        <strong>${escapeHtml(item.word)}</strong>
+                        <span>${escapeHtml(item.meaning.split('；')[0])}</span>
+                      </button>`;
+                    })
+                    .join('')}
+                </div>
+              </div>`,
+              )
+              .join('')}
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="root-words-section" aria-label="同源词插图卡片">
-          <div class="section-heading">
-            <h2>同源词图解</h2>
-            <span class="small muted">每张插图展示这个词如何从「${escapeHtml(family.coreMeaning)}」生长出来</span>
-          </div>
-          <div class="root-word-grid">
-            ${family.words
-              .map((item) => {
-                const norm = normalizeWord(item.word);
-                const focused = state.highlightWord === norm;
-                return `
-                <article id="root-word-${escapeHtml(norm)}" class="root-word-card ${focused ? 'is-focused' : ''}">
+      <section class="root-words-section" aria-label="核心同源词详解">
+        <div class="section-heading">
+          <h2>${hasIllustratedCards ? '同源词图解' : '核心代表词'}</h2>
+          <span class="small muted">展示每个代表词如何从「${escapeHtml(family.coreMeaning)}」生长出来</span>
+        </div>
+        <div class="root-word-grid ${hasIllustratedCards ? '' : 'is-compact'}">
+          ${(family.words || [])
+            .map((item) => {
+              const norm = normalizeWord(item.word);
+              const focused = state.highlightWord === norm;
+              return `
+              <article id="root-word-${escapeHtml(norm)}" class="root-word-card ${focused ? 'is-focused' : ''}">
+                ${
+                  item.imageUrl
+                    ? `
                   <div class="root-art-frame">
                     <img
                       src="${assetUrl(item.imageUrl)}"
@@ -1019,157 +1052,69 @@ function renderDetail(slug) {
                       loading="eager"
                       decoding="async"
                     />
+                  </div>`
+                    : ''
+                }
+                <div class="root-word-body">
+                  <div class="root-word-top">
+                    <div>
+                      <span class="root-word-branch">${escapeHtml(item.branch)}</span>
+                      <h3>
+                        ${escapeHtml(item.word)}
+                        <small>${escapeHtml(item.partOfSpeech)}</small>
+                      </h3>
+                    </div>
                   </div>
-                  <div class="root-word-body">
-                    <div class="root-word-top">
-                      <div>
-                        <span class="root-word-branch">${escapeHtml(item.branch)}</span>
-                        <h3>
-                          ${escapeHtml(item.word)}
-                          <small>${escapeHtml(item.partOfSpeech)}</small>
-                        </h3>
-                      </div>
-                    </div>
 
-                    ${renderPronunciation(item.word)}
+                  ${renderPronunciation(item.word)}
 
-                    <p class="root-word-meaning">${escapeHtml(item.meaning)}</p>
+                  <p class="root-word-meaning">${escapeHtml(item.meaning)}</p>
 
-                    <div class="root-literal-box">
-                      <span>字面拆解</span>
-                      <strong>${escapeHtml(item.literal)}</strong>
-                    </div>
+                  <div class="root-literal-box">
+                    <span>字面拆解</span>
+                    <strong>${escapeHtml(item.literal)}</strong>
+                  </div>
 
-                    <p class="root-word-connection">${escapeHtml(item.connection)}</p>
+                  <p class="root-word-connection">${escapeHtml(item.connection)}</p>
 
-                    ${renderWordCardLinks(item.word, family.slug)}
+                  ${renderWordCardLinks(item.word, family.slug)}
 
+                  ${
+                    item.example
+                      ? `
                     <div class="root-word-example">
                       <div>
                         <p>${escapeHtml(item.example)}</p>
                         <small>${escapeHtml(item.exampleZh)}</small>
                       </div>
                       ${renderAudioButton(item.example, `朗读 ${item.word} 例句`)}
-                    </div>
-                  </div>
-                </article>`;
-              })
-              .join('')}
-          </div>
-        </section>
-
-        ${
-          family.phrases?.length
-            ? `
-          <section class="root-phrases-section" aria-label="本词族高频词组与习语">
-            <div class="section-heading">
-              <h2>${ICONS.quote} 本词族高频词组与习语</h2>
-              <span class="small muted">这些日常地道搭配同样由「${escapeHtml(family.coreMeaning)}」生长而来</span>
-            </div>
-            ${renderPhraseCardsGrid(family.phrases, false)}
-          </section>`
-            : ''
-        }
-
-        ${renderRelatedBridges(family)}
-      `
-      }
-    </div>
-  `;
-}
-
-function renderQuizSection(family, quizQuestions, currentQuiz, quizFinished) {
-  if (quizFinished) {
-    return `
-      <section class="root-quiz-card" aria-label="看图识源小测">
-        <div class="root-quiz-done">
-          <p class="eyebrow">ETYMOLOGY CHECK COMPLETE</p>
-          <h2>答对 ${state.quizCorrect} / ${quizQuestions.length} 题</h2>
-          <p>
-            记住了「${escapeHtml(family.root)}（${escapeHtml(family.coreMeaning)}）」的画面，这组同源词以后再见就能一眼认出！
-          </p>
-          <div class="root-quiz-done-actions">
-            <button type="button" class="button primary" data-action="restart-quiz">
-              ${ICONS.rotateCcw} 再测一次
-            </button>
-            <button type="button" class="button outline" data-action="close-quiz">
-              回到词族图谱
-            </button>
-          </div>
+                    </div>`
+                      : ''
+                  }
+                </div>
+              </article>`;
+            })
+            .join('')}
         </div>
       </section>
-    `;
-  }
-  if (!currentQuiz) return '';
-  return `
-    <section class="root-quiz-card" aria-label="看图识源小测">
-      <div class="root-quiz-body">
-        <div class="root-quiz-head">
-          <span class="eyebrow">看图识源 · 第 ${state.quizIndex + 1} / ${quizQuestions.length} 题</span>
-          <span class="small muted">根据画面和字面意象，选出对应的同源词</span>
-        </div>
-        <div class="root-quiz-grid">
-          <div class="root-quiz-visual">
-            <div class="root-art-frame">
-              <img
-                src="${assetUrl(currentQuiz.target.imageUrl)}"
-                alt="${escapeHtml(`${currentQuiz.target.word}：${currentQuiz.target.literal}`)}"
-              />
-            </div>
+
+      ${renderExtendedCognatesSection(family)}
+
+      ${
+        family.phrases?.length
+          ? `
+        <section class="root-phrases-section" aria-label="本词族高频词组与习语">
+          <div class="section-heading">
+            <h2>${ICONS.quote} 本词族高频词组与习语</h2>
+            <span class="small muted">这些日常地道搭配同样由「${escapeHtml(family.coreMeaning)}」生长而来</span>
           </div>
-          <div class="root-quiz-prompt">
-            <p class="root-quiz-clue-label">语义线索</p>
-            <h3>${escapeHtml(currentQuiz.target.literal)}</h3>
-            <p class="root-quiz-connection">${escapeHtml(currentQuiz.target.meaning)}</p>
-            <div class="root-quiz-options">
-              ${currentQuiz.options
-                .map((opt) => {
-                  const chosen = state.quizChoice === opt.word;
-                  const isAnswer = opt.word === currentQuiz.target.word;
-                  const stateClass = state.quizChoice
-                    ? isAnswer
-                      ? 'is-correct'
-                      : chosen
-                        ? 'is-wrong'
-                        : ''
-                    : '';
-                  return `
-                  <button
-                    type="button"
-                    class="root-quiz-option ${stateClass}"
-                    ${state.quizChoice ? 'disabled' : ''}
-                    data-quiz-option="${escapeHtml(opt.word)}"
-                    data-quiz-answer="${escapeHtml(currentQuiz.target.word)}"
-                  >
-                    <strong>${escapeHtml(opt.word)}</strong>
-                    <span>${escapeHtml(opt.partOfSpeech)}</span>
-                  </button>`;
-                })
-                .join('')}
-            </div>
-            ${
-              state.quizChoice
-                ? `
-              <div class="root-quiz-feedback">
-                <p>
-                  <strong>${
-                    state.quizChoice === currentQuiz.target.word
-                      ? '回答正确！'
-                      : `正确答案是 ${escapeHtml(currentQuiz.target.word)}。`
-                  }</strong>
-                  ${escapeHtml(currentQuiz.target.connection)}
-                </p>
-                <button type="button" class="button primary" data-action="next-quiz">
-                  ${state.quizIndex + 1 >= quizQuestions.length ? '查看成绩' : '下一题'}
-                  ${ICONS.arrowRight}
-                </button>
-              </div>`
-                : ''
-            }
-          </div>
-        </div>
-      </div>
-    </section>
+          ${renderPhraseCardsGrid(family.phrases, false)}
+        </section>`
+          : ''
+      }
+
+      ${renderRelatedBridges(family)}
+    </div>
   `;
 }
 
@@ -1216,24 +1161,22 @@ function render() {
   hydratePhonetics(root);
 }
 
-function updateStarMapOnly() {
+function updateStarMapOnly(preserveSearchFocus = false) {
   const obs = document.querySelector('.starmap-observatory');
   if (!obs || !state.atlas) {
     render();
     return;
   }
-  obs.outerHTML = renderStarMap({
-    atlas: state.atlas,
-    families: state.families,
-    mode: state.mapMode,
-    selectedSlug: state.mapSelectedSlug,
-    selectedWord: state.mapSelectedWord,
-    activeDomain: state.mapDomain,
-    activeRelation: state.mapRelation,
-    activeWordRelation: state.mapWordRelation,
-    highlightPair: state.mapHighlightPair,
-    fullView: state.route.page === 'atlas',
-  });
+  const activeId = document.activeElement?.id;
+  const selStart = document.activeElement?.selectionStart;
+  obs.outerHTML = renderStarMap(renderStarMapProps(state.route.page === 'atlas'));
+  if (preserveSearchFocus && activeId === 'starmap-jump-input') {
+    const input = document.getElementById('starmap-jump-input');
+    if (input) {
+      input.focus();
+      if (typeof selStart === 'number') input.setSelectionRange(selStart, selStart);
+    }
+  }
 }
 
 function updateCatalogListOnly() {
@@ -1265,6 +1208,9 @@ function bindEvents() {
         const err = root.querySelector('.roots-explore-error');
         if (err) err.remove();
       }
+    } else if (target.id === 'starmap-jump-input') {
+      state.mapSearch = target.value;
+      updateStarMapOnly(true);
     } else if (target.id === 'root-filter-input') {
       state.filterQuery = target.value;
       updateCatalogListOnly();
@@ -1323,8 +1269,56 @@ function bindEvents() {
       state.mapSelectedWord = null;
       state.mapDomain = 'all';
       state.mapRelation = 'all';
+      state.mapPieId = null;
       state.mapHighlightPair = null;
+      state.mapZoom = 1.65;
+      pushMapHistory(targetSlug);
       navigate('/atlas');
+      return;
+    }
+
+    const jumpStarBtn = event.target.closest('[data-jump-star-slug]');
+    if (jumpStarBtn) {
+      event.stopPropagation();
+      const slug = jumpStarBtn.getAttribute('data-jump-star-slug') || '';
+      const word = jumpStarBtn.getAttribute('data-jump-star-word') || null;
+      state.mapMode = 'roots';
+      state.mapSelectedSlug = slug;
+      state.mapSelectedWord = word;
+      state.mapDomain = 'all';
+      state.mapPieId = null;
+      state.mapHighlightPair = null;
+      state.mapSearch = '';
+      state.mapZoom = Math.max(state.mapZoom, 1.55);
+      pushMapHistory(slug);
+      updateStarMapOnly();
+      return;
+    }
+
+    const zoomBtn = event.target.closest('[data-map-zoom]');
+    if (zoomBtn) {
+      event.stopPropagation();
+      const dir = zoomBtn.getAttribute('data-map-zoom');
+      state.mapZoom =
+        dir === 'in'
+          ? Math.min(2.4, Number((state.mapZoom + 0.35).toFixed(2)))
+          : Math.max(1, Number((state.mapZoom - 0.35).toFixed(2)));
+      updateStarMapOnly();
+      return;
+    }
+
+    const pieBtn = event.target.closest('[data-map-pie]');
+    if (pieBtn) {
+      event.stopPropagation();
+      const id = pieBtn.getAttribute('data-map-pie') || '';
+      state.mapMode = 'roots';
+      state.mapPieId = state.mapPieId === id ? null : id;
+      state.mapDomain = 'all';
+      state.mapSelectedSlug = null;
+      state.mapSelectedWord = null;
+      state.mapHighlightPair = null;
+      state.mapZoom = 1;
+      updateStarMapOnly();
       return;
     }
 
@@ -1332,6 +1326,7 @@ function bindEvents() {
     if (mapModeBtn) {
       event.stopPropagation();
       state.mapMode = mapModeBtn.getAttribute('data-map-mode') || 'roots';
+      state.mapZoom = 1;
       if (state.mapMode === 'words' && !state.mapSelectedWord) {
         state.mapSelectedWord = 'chief';
       }
@@ -1381,7 +1376,9 @@ function bindEvents() {
       } else {
         state.mapSelectedSlug = targetSlug;
         state.mapSelectedWord = targetWord;
+        state.mapPieId = null;
         state.mapHighlightPair = null;
+        pushMapHistory(targetSlug);
         updateStarMapOnly();
       }
       return;
@@ -1399,7 +1396,9 @@ function bindEvents() {
       }
       state.mapSelectedSlug = slug;
       state.mapSelectedWord = null;
+      state.mapPieId = null;
       state.mapHighlightPair = null;
+      pushMapHistory(slug);
       updateStarMapOnly();
       return;
     }
@@ -1410,9 +1409,11 @@ function bindEvents() {
       const nextDomain = mapDomainEl.getAttribute('data-map-domain') || 'all';
       state.mapDomain =
         state.mapDomain === nextDomain && nextDomain !== 'all' ? 'all' : nextDomain;
+      state.mapPieId = null;
       state.mapSelectedSlug = null;
       state.mapSelectedWord = null;
       state.mapHighlightPair = null;
+      state.mapZoom = state.mapDomain === 'all' ? 1 : 1.45;
       updateStarMapOnly();
       return;
     }
@@ -1434,9 +1435,12 @@ function bindEvents() {
       state.mapMode = 'roots';
       state.mapDomain = 'all';
       state.mapRelation = 'all';
+      state.mapPieId = null;
       state.mapSelectedSlug = from;
       state.mapSelectedWord = null;
       state.mapHighlightPair = { from, to };
+      state.mapZoom = 1;
+      pushMapHistory(from);
       updateStarMapOnly();
       return;
     }
@@ -1447,7 +1451,9 @@ function bindEvents() {
       const from = edgeEl.getAttribute('data-edge-from') || '';
       const to = edgeEl.getAttribute('data-edge-to') || '';
       state.mapSelectedSlug = from;
+      state.mapSelectedWord = null;
       state.mapHighlightPair = { from, to };
+      pushMapHistory(from);
       updateStarMapOnly();
       return;
     }
@@ -1490,16 +1496,6 @@ function bindEvents() {
       return;
     }
 
-    const quizOpt = event.target.closest('[data-quiz-option]');
-    if (quizOpt && !state.quizChoice) {
-      const chosen = quizOpt.getAttribute('data-quiz-option') || '';
-      const answer = quizOpt.getAttribute('data-quiz-answer') || '';
-      state.quizChoice = chosen;
-      if (chosen === answer) state.quizCorrect += 1;
-      render();
-      return;
-    }
-
     const actionEl = event.target.closest('[data-action]');
     if (actionEl) {
       const action = actionEl.getAttribute('data-action');
@@ -1512,24 +1508,29 @@ function bindEvents() {
         state.phraseDomain = 'all';
         state.phraseQuery = '';
         render();
-      } else if (action === 'toggle-quiz') {
-        state.quizOpen = !state.quizOpen;
-        state.quizIndex = 0;
-        state.quizChoice = null;
-        state.quizCorrect = 0;
-        render();
-      } else if (action === 'restart-quiz') {
-        state.quizIndex = 0;
-        state.quizChoice = null;
-        state.quizCorrect = 0;
-        render();
-      } else if (action === 'close-quiz') {
-        state.quizOpen = false;
-        render();
-      } else if (action === 'next-quiz') {
-        state.quizIndex += 1;
-        state.quizChoice = null;
-        render();
+      } else if (action === 'clear-map-search') {
+        state.mapSearch = '';
+        updateStarMapOnly();
+      } else if (action === 'reset-map-view') {
+        state.mapDomain = 'all';
+        state.mapRelation = 'all';
+        state.mapWordRelation = 'all';
+        state.mapPieId = null;
+        state.mapSelectedSlug = null;
+        state.mapSelectedWord = null;
+        state.mapHighlightPair = null;
+        state.mapSearch = '';
+        state.mapZoom = 1;
+        updateStarMapOnly();
+      } else if (action === 'map-back') {
+        if (state.mapHistory.length > 1) {
+          state.mapHistory = state.mapHistory.slice(0, -1);
+          state.mapSelectedSlug = state.mapHistory[state.mapHistory.length - 1];
+          state.mapSelectedWord = null;
+          state.mapPieId = null;
+          state.mapHighlightPair = null;
+          updateStarMapOnly();
+        }
       }
       return;
     }
@@ -1545,9 +1546,8 @@ function bindEvents() {
 async function computeCoverage(families) {
   const uniqueWords = new Set();
   for (const family of families) {
-    for (const item of family.words) {
-      uniqueWords.add(normalizeWord(item.word));
-    }
+    for (const item of family.words || []) uniqueWords.add(normalizeWord(item.word));
+    for (const ext of family.extendedWords || []) uniqueWords.add(normalizeWord(ext));
   }
   state.coverage = {
     ...state.coverage,
@@ -1559,6 +1559,7 @@ async function computeCoverage(families) {
     const res = await fetch('./data/membership.json');
     if (!res.ok) return;
     const membership = await res.json();
+    state.membership = membership;
     const keys = Object.keys(membership);
     let coveredCatalogWords = 0;
     let coveredCoreWords = 0;
@@ -1607,14 +1608,13 @@ async function boot() {
       }
     }
     state.loaded = true;
-    const uniqueWords = new Set(
-      state.families.flatMap((f) => f.words.map((w) => normalizeWord(w.word))),
-    );
+    const uniqueWords = buildWordIndex(state.families);
     state.coverage.familyCount = state.families.length;
     state.coverage.generatedWords = uniqueWords.size;
     state.coverage.coveredCatalogWords = uniqueWords.size;
     if (state.route.page === 'detail' && state.route.slug) {
       state.mapSelectedSlug = state.route.slug;
+      pushMapHistory(state.route.slug);
     }
     updateDocumentTitle();
     render();

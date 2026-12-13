@@ -92,6 +92,15 @@
         "example": "The shy novelist preferred to keep a low profile during the book fair.",
         "exampleZh": "这位害羞的小说家在书展期间更喜欢保持低调。"
       }
+    ],
+    "extendedWords": [
+      "line",
+      "outline",
+      "airline",
+      "deadline",
+      "guideline",
+      "headline",
+      "pipeline"
     ]
   },
   {
@@ -183,7 +192,8 @@
         "example": "She keeps buttons, twine, and other odds and ends in a tin box.",
         "exampleZh": "她把纽扣、麻绳和其他零碎小物件收在一只铁盒里。"
       }
-    ]
+    ],
+    "extendedWords": []
   },
   {
     "slug": "specere-look",
@@ -277,6 +287,38 @@
         "example": "With respect to battery life, the new reader lasts for weeks.",
         "exampleZh": "就电池续航而言，这款新阅读器能用上好几周。"
       }
+    ],
+    "extendedWords": [
+      "aspect",
+      "despite",
+      "especially",
+      "expect",
+      "expectation",
+      "special",
+      "specialist",
+      "specially",
+      "specific",
+      "specifically",
+      "spice",
+      "spicy",
+      "suspect",
+      "suspicion",
+      "suspicious",
+      "unexpected",
+      "unexpectedly",
+      "despise",
+      "inspection",
+      "inspector",
+      "irrespective",
+      "respectful",
+      "respective",
+      "respectively",
+      "specialize",
+      "species",
+      "specify",
+      "specimen",
+      "spectacle",
+      "spectacular"
     ]
   },
   {
@@ -360,6 +402,30 @@
         "example": "Clean electric trams make public transport a joy to ride.",
         "exampleZh": "清洁的电动有轨电车让乘坐公共交通成为一种享受。"
       }
+    ],
+    "extendedWords": [
+      "airport",
+      "disappoint",
+      "disappointed",
+      "disappointing",
+      "disappointment",
+      "export",
+      "importance",
+      "important",
+      "importantly",
+      "opportunity",
+      "passport",
+      "port",
+      "proportion",
+      "sport",
+      "supporter",
+      "unimportant",
+      "porter",
+      "portion",
+      "reporter",
+      "sports",
+      "supportive",
+      "transportation"
     ]
   },
   {
@@ -427,6 +493,28 @@
         "exampleZh": "这位年轻的小提琴手愉快地在节目单上签下了自己的名字。",
         "imageUrl": "images/roots/graph-write/autograph.webp"
       }
+    ],
+    "extendedWords": [
+      "diagram",
+      "gram",
+      "grammar",
+      "kilogram",
+      "photographer",
+      "photography",
+      "program",
+      "programme",
+      "autobiography",
+      "biographical",
+      "geographical",
+      "grammatical",
+      "graph",
+      "graphic",
+      "graphics",
+      "paragraph",
+      "photo",
+      "photographic",
+      "programmer",
+      "telegram"
     ]
   },
   {
@@ -503,6 +591,9 @@
         "example": "After a week of practice, the rowers moved completely in sync.",
         "exampleZh": "练习一周后，赛艇队员们的动作完全步调一致。"
       }
+    ],
+    "extendedWords": [
+      "chronological"
     ]
   },
   {
@@ -587,6 +678,11 @@
         "example": "Take online rumors with a grain of salt until you check real sources.",
         "exampleZh": "在核实可靠来源之前，对网上传言要持保留态度。"
       }
+    ],
+    "extendedWords": [
+      "salt",
+      "salty",
+      "sausage"
     ]
   },
   {
@@ -665,6 +761,29 @@
         "exampleZh": "古罗马高架引水渠把山泉水输送到了数英里之外。",
         "imageUrl": "images/roots/ducere-lead/aqueduct.webp"
       }
+    ],
+    "extendedWords": [
+      "educated",
+      "education",
+      "introduction",
+      "producer",
+      "product",
+      "production",
+      "reduction",
+      "reproduce",
+      "conductor",
+      "deduce",
+      "deduct",
+      "duke",
+      "educational",
+      "educator",
+      "induce",
+      "introductory",
+      "productive",
+      "productivity",
+      "reproduction",
+      "seduce",
+      "subdue"
     ]
   },
   {
@@ -732,6 +851,25 @@
         "exampleZh": "这只机械臂能够精准地操作脆弱的玻璃管。",
         "imageUrl": "images/roots/manus-hand/manipulate.webp"
       }
+    ],
+    "extendedWords": [
+      "command",
+      "demand",
+      "management",
+      "manager",
+      "manner",
+      "manufacturer",
+      "manufacturing",
+      "recommend",
+      "commander",
+      "demanding",
+      "emancipate",
+      "maintenance",
+      "manageable",
+      "maneuver",
+      "manifest",
+      "manipulation",
+      "recommendation"
     ]
   },
   {
@@ -799,6 +937,19 @@
         "exampleZh": "奖杯底座上镌刻着冠军们的名字。",
         "imageUrl": "images/roots/scribere-write/inscribe.webp"
       }
+    ],
+    "extendedWords": [
+      "description",
+      "ascribe",
+      "descriptive",
+      "inscription",
+      "prescription",
+      "scribble",
+      "shrine",
+      "subscriber",
+      "subscription",
+      "transcript",
+      "transcription"
     ]
   },
   {
@@ -866,6 +1017,21 @@
         "exampleZh": "紫色翠菊在秋日花园小径旁灿烂盛开。",
         "imageUrl": "images/roots/astron-star/aster.webp"
       }
+    ],
+    "extendedWords": [
+      "consider",
+      "considerable",
+      "considerably",
+      "consideration",
+      "desire",
+      "star",
+      "stare",
+      "astronomer",
+      "astronomical",
+      "constellation",
+      "desirable",
+      "disastrous",
+      "stellar"
     ]
   },
   {
@@ -933,6 +1099,20 @@
         "exampleZh": "她翻开彩图百科全书查阅关于珊瑚礁的知识。",
         "imageUrl": "images/roots/kyklos-circle/encyclopedia.webp"
       }
+    ],
+    "extendedWords": [
+      "circle",
+      "circumstance",
+      "cycling",
+      "motorcycle",
+      "circuit",
+      "circular",
+      "circulate",
+      "circulation",
+      "circus",
+      "cyclical",
+      "cyclist",
+      "recycled"
     ]
   },
   {
@@ -1000,6 +1180,18 @@
         "exampleZh": "大雾暂时打乱了海湾的渡轮时刻表。",
         "imageUrl": "images/roots/rupt-break/disrupt.webp"
       }
+    ],
+    "extendedWords": [
+      "interruption",
+      "route",
+      "routine",
+      "abruptly",
+      "bankruptcy",
+      "corrupt",
+      "corruption",
+      "disruption",
+      "disruptive",
+      "eruption"
     ]
   },
   {
@@ -1090,6 +1282,24 @@
         "example": "Off the record, the coach admitted the rookie surprised everyone.",
         "exampleZh": "私下里，教练承认这位新秀让所有人都大吃一惊。"
       }
+    ],
+    "extendedWords": [
+      "encourage",
+      "encouragement",
+      "heart",
+      "recording",
+      "according",
+      "accordingly",
+      "cardiac",
+      "concord",
+      "courageous",
+      "discord",
+      "discourage",
+      "encouraging",
+      "heartbreak",
+      "hearty",
+      "quarry",
+      "recorder"
     ]
   },
   {
@@ -1181,6 +1391,44 @@
         "example": "Hikers should be aware of tide times before exploring sea caves.",
         "exampleZh": "徒步者在探索海蚀洞前应当留意潮汐时间。"
       }
+    ],
+    "extendedWords": [
+      "afterwards",
+      "awake",
+      "award",
+      "awkward",
+      "backward",
+      "backwards",
+      "downward",
+      "forward",
+      "guarantee",
+      "regard",
+      "regarding",
+      "towards",
+      "upward",
+      "wait",
+      "waiter",
+      "wake",
+      "warn",
+      "warning",
+      "watch",
+      "afterward",
+      "awareness",
+      "beware",
+      "disregard",
+      "forwards",
+      "guardian",
+      "inward",
+      "outward",
+      "regardless",
+      "rewarding",
+      "safeguard",
+      "toward",
+      "unaware",
+      "waitress",
+      "warrant",
+      "wary",
+      "watchful"
     ]
   },
   {
@@ -1248,6 +1496,36 @@
         "exampleZh": "蜂巢的六边形构成了一种惊人坚固的自然结构。",
         "imageUrl": "images/roots/ster-spread/structure.webp"
       }
+    ],
+    "extendedWords": [
+      "construct",
+      "construction",
+      "destroy",
+      "destruction",
+      "district",
+      "industrial",
+      "industry",
+      "instruction",
+      "instrument",
+      "restrict",
+      "restriction",
+      "strategy",
+      "stress",
+      "stretch",
+      "strict",
+      "strictly",
+      "constructive",
+      "destructive",
+      "distress",
+      "infrastructure",
+      "instruct",
+      "instructor",
+      "instrumental",
+      "obstruct",
+      "reconstruct",
+      "strategic",
+      "stressful",
+      "structural"
     ]
   },
   {
@@ -1331,6 +1609,15 @@
         "example": "Neighbors banded together to restore the old neighborhood book box.",
         "exampleZh": "邻居们齐心协力修好了社区里的旧漂流书箱。"
       }
+    ],
+    "extendedWords": [
+      "bend",
+      "bent",
+      "bound",
+      "binding",
+      "boundary",
+      "ribbon",
+      "unbend"
     ]
   },
   {
@@ -1398,6 +1685,28 @@
         "exampleZh": "赛艇教练透过扩音喇叭喊出划桨节奏口令。",
         "imageUrl": "images/roots/phone-sound/megaphone.webp"
       }
+    ],
+    "extendedWords": [
+      "abandon",
+      "abandoned",
+      "ban",
+      "cellphone",
+      "fame",
+      "famous",
+      "phone",
+      "profession",
+      "professional",
+      "professor",
+      "confess",
+      "confession",
+      "fatal",
+      "fate",
+      "headphones",
+      "infamous",
+      "infant",
+      "phonetic",
+      "preface",
+      "profess"
     ]
   },
   {
@@ -1465,6 +1774,27 @@
         "exampleZh": "清晨阳光柔和地透过了那只半透明的薄瓷杯。",
         "imageUrl": "images/roots/lumin-light/translucent.webp"
       }
+    ],
+    "extendedWords": [
+      "delight",
+      "delighted",
+      "highlight",
+      "light",
+      "daylight",
+      "delightful",
+      "enlighten",
+      "flashlight",
+      "illustration",
+      "lighter",
+      "lighting",
+      "lightning",
+      "lunar",
+      "lunatic",
+      "luxurious",
+      "luxury",
+      "moonlight",
+      "spotlight",
+      "sunlight"
     ]
   },
   {
@@ -1564,6 +1894,25 @@
         "example": "We made real headway on the map once we grouped roots by domain.",
         "exampleZh": "按星域归类词根之后，我们的图谱工作取得了实质进展。"
       }
+    ],
+    "extendedWords": [
+      "achievement",
+      "ahead",
+      "cap",
+      "head",
+      "cape",
+      "capitalism",
+      "capitalist",
+      "capitalize",
+      "chiefly",
+      "forehead",
+      "handkerchief",
+      "header",
+      "heading",
+      "headquarters",
+      "mischief",
+      "overhead",
+      "precipitate"
     ]
   },
   {
@@ -1658,6 +2007,39 @@
         "example": "The bright terracotta bicycle attracted attention all along the lane.",
         "exampleZh": "那辆鲜艳的赤陶色自行车沿着小巷一路引人注目。"
       }
+    ],
+    "extendedWords": [
+      "attraction",
+      "attractive",
+      "draft",
+      "drag",
+      "draw",
+      "drawer",
+      "drawing",
+      "trace",
+      "track",
+      "training",
+      "treat",
+      "treatment",
+      "withdraw",
+      "abstract",
+      "abstraction",
+      "contraction",
+      "contractor",
+      "distract",
+      "distraction",
+      "extraction",
+      "portray",
+      "portrayal",
+      "retreat",
+      "subtract",
+      "trail",
+      "trailer",
+      "trainer",
+      "trait",
+      "treaty",
+      "unattractive",
+      "withdrawal"
     ]
   },
   {
@@ -1748,6 +2130,39 @@
         "exampleZh": "印刷机的发明标志着人人都能买得起书籍的时代诞生。",
         "imageUrl": "images/roots/ferre-bear/birth.webp"
       }
+    ],
+    "extendedWords": [
+      "bear",
+      "birthday",
+      "bring",
+      "conference",
+      "difference",
+      "different",
+      "differently",
+      "preference",
+      "reference",
+      "suffering",
+      "birthplace",
+      "burden",
+      "circumference",
+      "confer",
+      "defer",
+      "differ",
+      "fertility",
+      "fertilizer",
+      "indifferent",
+      "infer",
+      "inference",
+      "interfere",
+      "interference",
+      "metaphorical",
+      "offering",
+      "preferable",
+      "preferably",
+      "refer",
+      "referee",
+      "referral",
+      "unbearable"
     ]
   },
   {
@@ -1842,6 +2257,54 @@
         "example": "The hidden etymology clue was sitting right there in plain sight.",
         "exampleZh": "那条隐藏的词源线索其实就明明白白摆在眼前。"
       }
+    ],
+    "extendedWords": [
+      "advice",
+      "advise",
+      "guide",
+      "interview",
+      "like",
+      "otherwise",
+      "review",
+      "revise",
+      "revision",
+      "survey",
+      "television",
+      "tv",
+      "view",
+      "visitor",
+      "wise",
+      "witness",
+      "adviser",
+      "advisor",
+      "advisory",
+      "devise",
+      "envious",
+      "envy",
+      "evident",
+      "evidently",
+      "guidance",
+      "interviewee",
+      "interviewer",
+      "invisible",
+      "likewise",
+      "overview",
+      "preview",
+      "provider",
+      "provision",
+      "reviewer",
+      "supervise",
+      "supervision",
+      "supervisor",
+      "unwise",
+      "viewer",
+      "viewpoint",
+      "visibility",
+      "visibly",
+      "visual",
+      "visualize",
+      "visually",
+      "wisdom"
     ]
   },
   {
@@ -1936,6 +2399,38 @@
         "example": "She took a slow breath to compose herself before playing the opening chord.",
         "exampleZh": "弹下第一个和弦前，她缓缓吸了口气让自己平静下来。"
       }
+    ],
+    "extendedWords": [
+      "impose",
+      "opponent",
+      "oppose",
+      "opposite",
+      "opposition",
+      "positive",
+      "post",
+      "proposal",
+      "purpose",
+      "suppose",
+      "component",
+      "composer",
+      "composition",
+      "compound",
+      "depose",
+      "disposal",
+      "dispose",
+      "disposition",
+      "exposure",
+      "opposed",
+      "positively",
+      "postage",
+      "postal",
+      "poster",
+      "posture",
+      "purposeful",
+      "repository",
+      "supposed",
+      "supposedly",
+      "transpose"
     ]
   },
   {
@@ -2031,6 +2526,16 @@
         "example": "If you mix up affect and effect, you are in very good company.",
         "exampleZh": "如果你常弄混 affect 和 effect，别担心，和你一样的人大有人在。"
       }
+    ],
+    "extendedWords": [
+      "feed",
+      "food",
+      "accompaniment",
+      "companionship",
+      "feedback",
+      "fodder",
+      "foster",
+      "pastoral"
     ]
   },
   {
@@ -2098,6 +2603,24 @@
         "exampleZh": "那尊古老的青铜猫头鹰立在雕刻精美的石灰岩底座上。",
         "imageUrl": "images/roots/pes-foot/pedestal.webp"
       }
+    ],
+    "extendedWords": [
+      "fetch",
+      "foot",
+      "football",
+      "barefoot",
+      "expedite",
+      "fetter",
+      "footprint",
+      "footstep",
+      "impede",
+      "octopus",
+      "pajamas",
+      "peddle",
+      "pioneering",
+      "pod",
+      "podium",
+      "tripod"
     ]
   },
   {
@@ -2192,6 +2715,87 @@
         "example": "Students took a clear stand to protect the old campus ginkgo trees.",
         "exampleZh": "同学们坚定表明立场，呼吁保护校园里的老银杏树。"
       }
+    ],
+    "extendedWords": [
+      "assist",
+      "assistance",
+      "assistant",
+      "constant",
+      "constantly",
+      "contrast",
+      "cost",
+      "distance",
+      "establish",
+      "estate",
+      "exist",
+      "existence",
+      "insist",
+      "instance",
+      "instead",
+      "institute",
+      "institution",
+      "outstanding",
+      "resist",
+      "resistance",
+      "rest",
+      "restaurant",
+      "restore",
+      "stage",
+      "standard",
+      "statement",
+      "stay",
+      "steadily",
+      "steady",
+      "store",
+      "substance",
+      "substantial",
+      "substantially",
+      "substitute",
+      "system",
+      "understand",
+      "understanding",
+      "consist",
+      "consistent",
+      "consistently",
+      "constitute",
+      "constitution",
+      "constitutional",
+      "costly",
+      "destination",
+      "destiny",
+      "distant",
+      "established",
+      "establishment",
+      "existing",
+      "instant",
+      "instantly",
+      "institutional",
+      "misunderstand",
+      "obstacle",
+      "persist",
+      "persistent",
+      "resistant",
+      "restoration",
+      "stability",
+      "stabilize",
+      "stall",
+      "stance",
+      "standardize",
+      "standing",
+      "standpoint",
+      "statesman",
+      "static",
+      "stationary",
+      "stationery",
+      "statistical",
+      "statistics",
+      "statute",
+      "stool",
+      "storage",
+      "superstition",
+      "systematic",
+      "unstable",
+      "withstand"
     ]
   },
   {
@@ -2270,6 +2874,37 @@
         "exampleZh": "老师提前下课解散，让大家去观看日食。",
         "imageUrl": "images/roots/mitt-send/dismiss.webp"
       }
+    ],
+    "extendedWords": [
+      "admit",
+      "commission",
+      "commit",
+      "commitment",
+      "committee",
+      "mess",
+      "permission",
+      "promise",
+      "admission",
+      "admittedly",
+      "commissioner",
+      "committed",
+      "compromise",
+      "dismissal",
+      "emission",
+      "emit",
+      "intermission",
+      "messenger",
+      "messy",
+      "missile",
+      "missionary",
+      "omission",
+      "omit",
+      "premise",
+      "promising",
+      "remit",
+      "submission",
+      "transmission",
+      "transmitter"
     ]
   },
   {
@@ -2349,6 +2984,13 @@
         "exampleZh": "仙人掌拥有在严酷沙漠气候中蓄水的巧妙本领。",
         "imageUrl": "images/roots/hospes-guest/hostile.webp"
       }
+    ],
+    "extendedWords": [
+      "hospice",
+      "hospitality",
+      "hospitalize",
+      "hostess",
+      "hostility"
     ]
   },
   {
@@ -2450,6 +3092,33 @@
         "example": "It suddenly occurred to me that shirt and skirt share one root.",
         "exampleZh": "我突然意识到 shirt 和 skirt 竟然共享同一个词根。"
       }
+    ],
+    "extendedWords": [
+      "car",
+      "career",
+      "carry",
+      "charge",
+      "currently",
+      "cargo",
+      "carpenter",
+      "carriage",
+      "carrier",
+      "cart",
+      "chariot",
+      "concur",
+      "concurrent",
+      "courier",
+      "curriculum",
+      "discharge",
+      "discourse",
+      "incur",
+      "intercourse",
+      "occurrence",
+      "precursor",
+      "recharge",
+      "recourse",
+      "recur",
+      "recurrent"
     ]
   },
   {
@@ -2517,6 +3186,26 @@
         "exampleZh": "这座小镇种下五十棵樱花树来纪念建城一百周年。",
         "imageUrl": "images/roots/memor-mindful/commemorate.webp"
       }
+    ],
+    "extendedWords": [
+      "comment",
+      "demonstrate",
+      "mental",
+      "mentally",
+      "mention",
+      "mind",
+      "monitor",
+      "remind",
+      "commentary",
+      "commentator",
+      "demonstration",
+      "memorable",
+      "memorize",
+      "mindful",
+      "monster",
+      "monument",
+      "reminder",
+      "summon"
     ]
   },
   {
@@ -2601,6 +3290,14 @@
         "example": "To his credit, he admitted the mistake immediately and fixed it.",
         "exampleZh": "值得称赞的是，他立刻承认了错误并把它修好了。"
       }
+    ],
+    "extendedWords": [
+      "accredit",
+      "credibility",
+      "creditor",
+      "discredit",
+      "incredibly",
+      "miscreant"
     ]
   },
   {
@@ -2695,6 +3392,66 @@
         "example": "The kids couldn’t contain themselves when snow began to fall.",
         "exampleZh": "雪花飘落下来时，孩子们兴奋得按捺不住。"
       }
+    ],
+    "extendedWords": [
+      "attend",
+      "attention",
+      "container",
+      "content",
+      "continent",
+      "continuous",
+      "continuously",
+      "entertainer",
+      "entertaining",
+      "entertainment",
+      "extend",
+      "extension",
+      "extensive",
+      "extent",
+      "intend",
+      "intention",
+      "obtain",
+      "pretend",
+      "tend",
+      "tendency",
+      "tension",
+      "tent",
+      "thin",
+      "tone",
+      "tune",
+      "abstain",
+      "attain",
+      "attendance",
+      "attendant",
+      "attentive",
+      "contend",
+      "contented",
+      "continental",
+      "continual",
+      "continually",
+      "continuation",
+      "detain",
+      "detention",
+      "discontinue",
+      "intense",
+      "intensify",
+      "intensity",
+      "intensive",
+      "intent",
+      "intentional",
+      "lieutenant",
+      "pertain",
+      "retention",
+      "superintendent",
+      "sustainability",
+      "sustainable",
+      "sustenance",
+      "tenacious",
+      "tenant",
+      "tender",
+      "tennis",
+      "tense",
+      "tentative"
     ]
   },
   {
@@ -2762,6 +3519,25 @@
         "exampleZh": "小丑鱼和海葵是海洋共生关系的经典范例。",
         "imageUrl": "images/roots/bios-life/symbiosis.webp"
       }
+    ],
+    "extendedWords": [
+      "quick",
+      "quickly",
+      "survive",
+      "vital",
+      "biochemistry",
+      "biodiversity",
+      "biological",
+      "biologist",
+      "biotechnology",
+      "microbiology",
+      "revival",
+      "revive",
+      "survival",
+      "survivor",
+      "vitamin",
+      "vivid",
+      "vividly"
     ]
   },
   {
@@ -2829,6 +3605,31 @@
         "exampleZh": "蜂巢和螺旋贝壳遵循着令人惊叹的优雅几何规律。",
         "imageUrl": "images/roots/metron-measure/geometry.webp"
       }
+    ],
+    "extendedWords": [
+      "centimetre",
+      "kilometre",
+      "meal",
+      "measure",
+      "measurement",
+      "millimetre",
+      "month",
+      "moon",
+      "barometer",
+      "centimeter",
+      "dimension",
+      "dimensional",
+      "geometric",
+      "immense",
+      "immensely",
+      "kilometer",
+      "measurable",
+      "metric",
+      "millimeter",
+      "monthly",
+      "parameter",
+      "perimeter",
+      "symmetrical"
     ]
   },
   {
@@ -2896,6 +3697,35 @@
         "exampleZh": "小说简短的序幕暗示了阁楼里藏着一张被遗忘的地图。",
         "imageUrl": "images/roots/logos-word/prologue.webp"
       }
+    ],
+    "extendedWords": [
+      "apologize",
+      "logical",
+      "technology",
+      "analogous",
+      "analogy",
+      "apologetic",
+      "catalog",
+      "dialog",
+      "ecological",
+      "ecology",
+      "epilogue",
+      "geological",
+      "geology",
+      "ideology",
+      "illogical",
+      "logically",
+      "monologue",
+      "mythology",
+      "psychological",
+      "psychologist",
+      "psychology",
+      "sociology",
+      "technological",
+      "terminology",
+      "theology",
+      "trilogy",
+      "zoology"
     ]
   },
   {
@@ -2963,6 +3793,14 @@
         "exampleZh": "轻轻一转万花筒，眼前便绽放出全新的星芒图案。",
         "imageUrl": "images/roots/skopein-view/kaleidoscope.webp"
       }
+    ],
+    "extendedWords": [
+      "bishop",
+      "horoscope",
+      "microscopic",
+      "skeptic",
+      "skeptical",
+      "stethoscope"
     ]
   },
   {
@@ -3031,7 +3869,8 @@
         "exampleZh": "一只玻璃生态瓶就像一片欣欣向荣的雨林缩影。",
         "imageUrl": "images/roots/kosmos-order/microcosm.webp"
       }
-    ]
+    ],
+    "extendedWords": []
   },
   {
     "slug": "pathos-feeling",
@@ -3099,6 +3938,12 @@
         "exampleZh": "植物病理学帮助农民保护小麦作物免受叶锈病侵害。",
         "imageUrl": "images/roots/pathos-feeling/pathology.webp"
       }
+    ],
+    "extendedWords": [
+      "sympathetic",
+      "apathetic",
+      "pathological",
+      "sympathize"
     ]
   },
   {
@@ -3194,6 +4039,17 @@
         "example": "Looking at the star map as a whole reveals hidden language bridges.",
         "exampleZh": "把整张星图作为一个整体来看，就能发现隐藏的语言桥梁。"
       }
+    ],
+    "extendedWords": [
+      "healthy",
+      "hail",
+      "hale",
+      "healer",
+      "healing",
+      "healthcare",
+      "unhealthy",
+      "wholesale",
+      "wholly"
     ]
   },
   {
@@ -3273,6 +4129,29 @@
         "exampleZh": "历史学家研究了雷达如何改变了二十世纪的海战方式。",
         "imageUrl": "images/roots/faran-travel/warfare.webp"
       }
+    ],
+    "extendedWords": [
+      "experience",
+      "experienced",
+      "experiment",
+      "expert",
+      "far",
+      "farther",
+      "fear",
+      "further",
+      "thorough",
+      "thoroughly",
+      "through",
+      "throughout",
+      "experimental",
+      "expertise",
+      "fearful",
+      "fearless",
+      "furthermore",
+      "furthest",
+      "peril",
+      "perilous",
+      "pirate"
     ]
   },
   {
@@ -3375,6 +4254,37 @@
         "example": "Everyone did their fair share to tidy up after the garden party.",
         "exampleZh": "花园派对结束后，每个人都分担了自己那份整理工作。"
       }
+    ],
+    "extendedWords": [
+      "score",
+      "scratch",
+      "screw",
+      "sharp",
+      "sharply",
+      "shave",
+      "shelf",
+      "shell",
+      "shift",
+      "shortly",
+      "scar",
+      "scarf",
+      "scrape",
+      "sharpen",
+      "shatter",
+      "shed",
+      "sheer",
+      "shield",
+      "shiver",
+      "shortage",
+      "shortcut",
+      "shorten",
+      "shorts",
+      "shred",
+      "shrimp",
+      "shrink",
+      "shrug",
+      "skirmish",
+      "t-shirt"
     ]
   },
   {
@@ -3443,6 +4353,19 @@
         "exampleZh": "我们社区的幼儿园有一片供小朋友亲手打理的向阳菜畦。",
         "imageUrl": "images/roots/ghardh-enclose/kindergarten.webp"
       }
+    ],
+    "extendedWords": [
+      "court",
+      "curtain",
+      "backyard",
+      "cohort",
+      "courteous",
+      "courtesy",
+      "gardener",
+      "gardening",
+      "girdle",
+      "horticulture",
+      "vineyard"
     ]
   },
   {
@@ -3551,6 +4474,99 @@
         "example": "Young learners benefit from seeing how words share one root.",
         "exampleZh": "年轻学习者会从看见单词共享同一词根中大大受益。"
       }
+    ],
+    "extendedWords": [
+      "affair",
+      "affection",
+      "artificial",
+      "artificially",
+      "certificate",
+      "defeat",
+      "difficult",
+      "difficulty",
+      "effective",
+      "effectively",
+      "efficient",
+      "efficiently",
+      "facility",
+      "factor",
+      "fashion",
+      "fashionable",
+      "feature",
+      "identify",
+      "infect",
+      "infection",
+      "infectious",
+      "justify",
+      "office",
+      "officer",
+      "official",
+      "officially",
+      "perfectly",
+      "profit",
+      "qualification",
+      "qualified",
+      "qualify",
+      "satisfaction",
+      "satisfied",
+      "satisfy",
+      "satisfying",
+      "stuff",
+      "sufficient",
+      "sufficiently",
+      "surface",
+      "traffic",
+      "affectionate",
+      "beneficial",
+      "beneficiary",
+      "classification",
+      "classify",
+      "counterfeit",
+      "defect",
+      "defective",
+      "deficient",
+      "deficit",
+      "disinfect",
+      "edifice",
+      "effectiveness",
+      "efficiency",
+      "facilitate",
+      "faction",
+      "faculty",
+      "feasible",
+      "feat",
+      "fiction",
+      "fictional",
+      "forfeit",
+      "gratify",
+      "horrify",
+      "identification",
+      "imperfect",
+      "inefficient",
+      "insufficient",
+      "justification",
+      "magnificent",
+      "modification",
+      "modify",
+      "notification",
+      "notify",
+      "outfit",
+      "pacify",
+      "perfection",
+      "proficient",
+      "profitable",
+      "purify",
+      "rectify",
+      "sacrifice",
+      "satisfactory",
+      "simplify",
+      "suffice",
+      "terrific",
+      "terrify",
+      "unify",
+      "unsatisfactory",
+      "verification",
+      "verify"
     ]
   },
   {
@@ -3652,6 +4668,66 @@
         "example": "We often take clean drinking water for granted.",
         "exampleZh": "我们常常把干净的饮用水当成理所当然。"
       }
+    ],
+    "extendedWords": [
+      "acceptable",
+      "anticipate",
+      "cable",
+      "capacity",
+      "cash",
+      "catch",
+      "category",
+      "chase",
+      "exception",
+      "have",
+      "heavily",
+      "heavy",
+      "occupied",
+      "occupy",
+      "prince",
+      "princess",
+      "principle",
+      "purchase",
+      "receipt",
+      "reception",
+      "recover",
+      "unacceptable",
+      "acceptance",
+      "anticipation",
+      "capability",
+      "captivate",
+      "captive",
+      "cashier",
+      "cassette",
+      "conceit",
+      "conceive",
+      "conception",
+      "conceptual",
+      "deceive",
+      "deception",
+      "deceptive",
+      "exceptional",
+      "exceptionally",
+      "inception",
+      "intercept",
+      "misconception",
+      "municipal",
+      "occupation",
+      "occupational",
+      "participant",
+      "participate",
+      "participation",
+      "perceive",
+      "perception",
+      "preconception",
+      "principal",
+      "receiver",
+      "receptionist",
+      "receptive",
+      "recipe",
+      "recipient",
+      "recovery",
+      "susceptible"
     ]
   },
   {
@@ -3753,6 +4829,43 @@
         "example": "Please drop by the studio at your convenience this week.",
         "exampleZh": "这周请在你方便的时候顺道来工作室坐坐。"
       }
+    ],
+    "extendedWords": [
+      "become",
+      "come",
+      "comedy",
+      "convention",
+      "conventional",
+      "eventually",
+      "income",
+      "invention",
+      "overcome",
+      "venture",
+      "welcome",
+      "advent",
+      "adventurous",
+      "avenue",
+      "becoming",
+      "circumvent",
+      "comeback",
+      "convene",
+      "convenience",
+      "covenant",
+      "eventful",
+      "eventual",
+      "inconvenience",
+      "inconvenient",
+      "intervene",
+      "intervention",
+      "inventive",
+      "inventor",
+      "inventory",
+      "outcome",
+      "prevention",
+      "preventive",
+      "souvenir",
+      "unconventional",
+      "venue"
     ]
   },
   {
@@ -3854,6 +4967,49 @@
         "example": "Show up to help when it counts—actions speak louder than words.",
         "exampleZh": "关键时刻现身帮忙——行胜于言。"
       }
+    ],
+    "extendedWords": [
+      "actively",
+      "activity",
+      "actor",
+      "actual",
+      "actually",
+      "agency",
+      "essay",
+      "exact",
+      "exactly",
+      "exaggerate",
+      "examination",
+      "examine",
+      "example",
+      "reaction",
+      "activist",
+      "actress",
+      "agile",
+      "agitate",
+      "agitation",
+      "ambiguity",
+      "ambiguous",
+      "assay",
+      "castigate",
+      "coagulate",
+      "cogent",
+      "counteract",
+      "enact",
+      "exaggeration",
+      "inactive",
+      "interact",
+      "interaction",
+      "interactive",
+      "mitigate",
+      "navigate",
+      "navigation",
+      "proactive",
+      "radioactive",
+      "reactive",
+      "reactor",
+      "transact",
+      "transaction"
     ]
   },
   {
@@ -3948,6 +5104,47 @@
         "example": "The root means thread; in other words, a file was once tied by string.",
         "exampleZh": "这个词根意思是细线；换句话说，档案最初是用线串起来的。"
       }
+    ],
+    "extendedWords": [
+      "condition",
+      "index",
+      "indication",
+      "judge",
+      "judgement",
+      "teach",
+      "teacher",
+      "teaching",
+      "addicted",
+      "addiction",
+      "addictive",
+      "benediction",
+      "conditional",
+      "contradiction",
+      "contradictory",
+      "dedicate",
+      "dedicated",
+      "dedication",
+      "dictate",
+      "dictation",
+      "dictator",
+      "dictatorship",
+      "diction",
+      "edict",
+      "indicative",
+      "indicator",
+      "indict",
+      "judgment",
+      "judicial",
+      "judiciary",
+      "jurisdiction",
+      "predictable",
+      "prediction",
+      "prejudice",
+      "syndicate",
+      "token",
+      "unconditional",
+      "unpredictable",
+      "vindicate"
     ]
   },
   {
@@ -4049,6 +5246,49 @@
         "example": "They succeeded in growing strawberries on a tiny sunlit balcony.",
         "exampleZh": "他们成功在小小的向阳阳台上种出了草莓。"
       }
+    ],
+    "extendedWords": [
+      "cease",
+      "necessarily",
+      "procedure",
+      "success",
+      "successful",
+      "successfully",
+      "unnecessary",
+      "unsuccessful",
+      "accessible",
+      "accessory",
+      "ancestor",
+      "ancestral",
+      "ancestry",
+      "ceaseless",
+      "cede",
+      "concede",
+      "concession",
+      "deceased",
+      "excess",
+      "excessive",
+      "excessively",
+      "inaccessible",
+      "incessant",
+      "intercede",
+      "necessitate",
+      "necessity",
+      "precede",
+      "precedent",
+      "preceding",
+      "predecessor",
+      "proceeding",
+      "proceedings",
+      "procession",
+      "processor",
+      "recede",
+      "recession",
+      "secede",
+      "succession",
+      "successive",
+      "successor",
+      "unprecedented"
     ]
   },
   {
@@ -4150,6 +5390,42 @@
         "example": "After fixing the bug, the team happily moved on to the next feature.",
         "exampleZh": "修好这个漏洞后，团队开心地继续推进下一个功能。"
       }
+    ],
+    "extendedWords": [
+      "emotional",
+      "emotionally",
+      "mobile",
+      "motor",
+      "movement",
+      "moving",
+      "promote",
+      "promotion",
+      "removal",
+      "remove",
+      "automobile",
+      "commotion",
+      "commute",
+      "commuter",
+      "demote",
+      "immobile",
+      "locomotive",
+      "mob",
+      "mobility",
+      "mobilize",
+      "momentary",
+      "momentous",
+      "momentum",
+      "motif",
+      "motivate",
+      "motivated",
+      "motivation",
+      "motive",
+      "motorist",
+      "motorway",
+      "mutiny",
+      "promoter",
+      "remotely",
+      "unmoved"
     ]
   },
   {
@@ -4244,6 +5520,55 @@
         "example": "She smiled and made easy conversation with the new student.",
         "exampleZh": "她微笑着和这位新同学轻松聊了起来。"
       }
+    ],
+    "extendedWords": [
+      "advertisement",
+      "advertising",
+      "anniversary",
+      "convert",
+      "divorce",
+      "university",
+      "vertical",
+      "worth",
+      "adverse",
+      "adversity",
+      "advertiser",
+      "averse",
+      "avert",
+      "controversial",
+      "controversy",
+      "converse",
+      "conversely",
+      "conversion",
+      "convertible",
+      "diversify",
+      "diversion",
+      "diversity",
+      "divert",
+      "extrovert",
+      "inadvertent",
+      "inverse",
+      "invert",
+      "irreversible",
+      "perverse",
+      "pervert",
+      "prose",
+      "reversible",
+      "revert",
+      "subvert",
+      "traverse",
+      "universal",
+      "universally",
+      "versatile",
+      "verse",
+      "versus",
+      "vertically",
+      "vertigo",
+      "vortex",
+      "weird",
+      "worthless",
+      "worthwhile",
+      "worthy"
     ]
   },
   {
@@ -4338,6 +5663,32 @@
         "example": "We will keep you informed as soon as the train schedule updates.",
         "exampleZh": "列车时刻表一有更新，我们就会立刻通知你。"
       }
+    ],
+    "extendedWords": [
+      "formal",
+      "formally",
+      "former",
+      "formerly",
+      "formula",
+      "informal",
+      "information",
+      "performance",
+      "performer",
+      "reform",
+      "conform",
+      "conformity",
+      "deform",
+      "formality",
+      "format",
+      "formation",
+      "formulate",
+      "formulation",
+      "informant",
+      "informative",
+      "reformer",
+      "transformation",
+      "uniformity",
+      "uniformly"
     ]
   },
   {
@@ -4432,6 +5783,27 @@
         "example": "Listening attentively always makes a good impression.",
         "exampleZh": "认真倾听总能给人留下好印象。"
       }
+    ],
+    "extendedWords": [
+      "depressed",
+      "depressing",
+      "expression",
+      "impression",
+      "impressive",
+      "print",
+      "printer",
+      "printing",
+      "compression",
+      "depression",
+      "expressive",
+      "oppress",
+      "oppression",
+      "oppressive",
+      "pressing",
+      "repress",
+      "repression",
+      "suppress",
+      "suppression"
     ]
   },
   {
@@ -4516,6 +5888,20 @@
         "example": "Always keep a spare flashlight battery in reserve when camping.",
         "exampleZh": "露营时总要留一块备用手电筒电池以备不时之需。"
       }
+    ],
+    "extendedWords": [
+      "conservative",
+      "observation",
+      "reservation",
+      "conservation",
+      "conservationist",
+      "observance",
+      "observatory",
+      "observer",
+      "preservation",
+      "preservative",
+      "reserved",
+      "unreserved"
     ]
   },
   {
@@ -4610,6 +5996,22 @@
         "example": "The courtyard stays cool in July by design, thanks to shaded arches.",
         "exampleZh": "得益于遮阳拱廊的刻意设计，庭院在七月依然凉爽。"
       }
+    ],
+    "extendedWords": [
+      "seal",
+      "significantly",
+      "assignment",
+      "consign",
+      "designate",
+      "designation",
+      "designer",
+      "ensign",
+      "insignia",
+      "insignificant",
+      "resign",
+      "resignation",
+      "significance",
+      "signify"
     ]
   },
   {
@@ -4704,6 +6106,30 @@
         "example": "She spent an hour fine-tuning the lighting on her animation.",
         "exampleZh": "她花了一小时微调动画里的光影效果。"
       }
+    ],
+    "extendedWords": [
+      "definite",
+      "definitely",
+      "definition",
+      "finance",
+      "financial",
+      "finely",
+      "affinity",
+      "confinement",
+      "financially",
+      "financier",
+      "finery",
+      "finesse",
+      "finite",
+      "indefinite",
+      "indefinitely",
+      "infinitely",
+      "infinity",
+      "refine",
+      "refined",
+      "refinement",
+      "refinery",
+      "unfinished"
     ]
   },
   {
@@ -4788,6 +6214,27 @@
         "example": "Thankfully, the dropped cello was scratched but not beyond repair.",
         "exampleZh": "幸好摔落的大提琴只是擦伤，并非无法修复。"
       }
+    ],
+    "extendedWords": [
+      "empire",
+      "preparation",
+      "prepared",
+      "separately",
+      "separation",
+      "several",
+      "severely",
+      "emperor",
+      "imperative",
+      "imperial",
+      "inseparable",
+      "irreparable",
+      "parry",
+      "preparatory",
+      "rampart",
+      "reparation",
+      "sever",
+      "severity",
+      "unprepared"
     ]
   },
   {
@@ -4882,6 +6329,64 @@
         "example": "Artificial intelligence helps astronomers spot faint exoplanets faster.",
         "exampleZh": "人工智能帮助天文学家更快发现微弱的系外行星。"
       }
+    ],
+    "extendedWords": [
+      "colleague",
+      "collection",
+      "college",
+      "election",
+      "elegant",
+      "illegal",
+      "intelligence",
+      "legal",
+      "legally",
+      "loyal",
+      "religion",
+      "religious",
+      "selection",
+      "allegation",
+      "allege",
+      "alleged",
+      "allegedly",
+      "coil",
+      "collective",
+      "collectively",
+      "collector",
+      "delegate",
+      "delegation",
+      "dialect",
+      "diligence",
+      "diligent",
+      "electoral",
+      "electorate",
+      "elegance",
+      "eligibility",
+      "eligible",
+      "elite",
+      "intellect",
+      "intellectual",
+      "intelligible",
+      "lecturer",
+      "legacy",
+      "legendary",
+      "legible",
+      "legion",
+      "legislate",
+      "legislation",
+      "legislative",
+      "legislature",
+      "legitimate",
+      "loyalty",
+      "neglect",
+      "negligence",
+      "negligible",
+      "privilege",
+      "privileged",
+      "recollect",
+      "recollection",
+      "relegate",
+      "sacrilege",
+      "selective"
     ]
   },
   {
@@ -4983,6 +6488,28 @@
         "example": "In a sense, every dictionary is a time capsule of human culture.",
         "exampleZh": "从某种意义上说，每本词典都是人类文化的时间胶囊。"
       }
+    ],
+    "extendedWords": [
+      "sensible",
+      "assent",
+      "consensus",
+      "dissent",
+      "insensitive",
+      "nonsensical",
+      "presentiment",
+      "resent",
+      "resentful",
+      "resentment",
+      "sensation",
+      "sensational",
+      "senseless",
+      "sensibly",
+      "sensitivity",
+      "sensor",
+      "sensory",
+      "sensual",
+      "sentiment",
+      "sentimental"
     ]
   },
   {
@@ -5085,6 +6612,24 @@
         "example": "She discovered a lovely mint shade by mixing two paints by accident.",
         "exampleZh": "她无意间把两种颜料混在一起，调出了一种迷人的薄荷色。"
       }
+    ],
+    "extendedWords": [
+      "accidental",
+      "accidentally",
+      "occasionally",
+      "cascade",
+      "casual",
+      "casually",
+      "casualty",
+      "chute",
+      "coincide",
+      "coincidence",
+      "decadent",
+      "deciduous",
+      "incidental",
+      "incidentally",
+      "occasional",
+      "parachute"
     ]
   },
   {
@@ -5179,6 +6724,28 @@
         "example": "Our trail came close to a calm emerald alpine lake.",
         "exampleZh": "我们的步道走近了一片宁静的翠绿高山湖泊。"
       }
+    ],
+    "extendedWords": [
+      "closely",
+      "conclusion",
+      "excluding",
+      "including",
+      "closure",
+      "conclusive",
+      "disclose",
+      "disclosure",
+      "enclose",
+      "enclosure",
+      "exclusion",
+      "exclusive",
+      "exclusively",
+      "inclusion",
+      "inclusive",
+      "preclude",
+      "recluse",
+      "seclude",
+      "secluded",
+      "slot"
     ]
   },
   {
@@ -5274,6 +6841,33 @@
         "example": "Let’s spend Friday afternoon tying up loose ends before our trip.",
         "exampleZh": "我们周五下午把出发前剩下的零星收尾工作都处理妥当吧。"
       }
+    ],
+    "extendedWords": [
+      "absolutely",
+      "analyse",
+      "analysis",
+      "loosely",
+      "lose",
+      "loss",
+      "lost",
+      "absolve",
+      "analyst",
+      "analytic",
+      "analytical",
+      "analyze",
+      "catalyst",
+      "dissolution",
+      "insoluble",
+      "loosen",
+      "loser",
+      "paralysis",
+      "paralyze",
+      "resolute",
+      "resolution",
+      "soluble",
+      "solvent",
+      "unresolved",
+      "unsolved"
     ]
   },
   {
@@ -5386,6 +6980,4408 @@
         "origin": "遵循一贯的准绳与惯例（rule）",
         "example": "As a rule, the coastal wind picks up around four in the afternoon.",
         "exampleZh": "通常来说，海风会在下午四点左右变大。"
+      }
+    ],
+    "extendedWords": [
+      "address",
+      "correctly",
+      "direction",
+      "directly",
+      "director",
+      "dress",
+      "indirect",
+      "indirectly",
+      "reach",
+      "reckon",
+      "regional",
+      "regularly",
+      "regulation",
+      "rich",
+      "rightly",
+      "ruler",
+      "source",
+      "alert",
+      "alright",
+      "copyright",
+      "correction",
+      "directory",
+      "dresser",
+      "dressing",
+      "enrich",
+      "erect",
+      "erection",
+      "escort",
+      "incorrect",
+      "incorrectly",
+      "irregular",
+      "outright",
+      "overrule",
+      "realm",
+      "reckless",
+      "rectangle",
+      "rectangular",
+      "redirect",
+      "regime",
+      "regimen",
+      "regiment",
+      "regularity",
+      "regulate",
+      "regulator",
+      "regulatory",
+      "reign",
+      "riches",
+      "richly",
+      "righteous",
+      "rightful",
+      "royalty",
+      "ruling",
+      "surge",
+      "surgeon",
+      "surgery",
+      "surgical",
+      "upright"
+    ]
+  },
+  {
+    "slug": "dare-give",
+    "title": "一双递出馈赠与日期的手",
+    "root": "dare / dat- (don- / -dit-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "给予、赠与、交付（to give）",
+    "coreImage": "把礼物、数据与传统郑重递交到对方手中",
+    "story": "拉丁语 dare（过去分词 datus）意思是“给予”。“已经给出的已知事实”就是 data（数据）与写信落款“交付之日” date（日期）；把善款“赠给”公益是 donate（捐赠）；“交到下一代手里”代代相传的叫 tradition（传统）；把书稿“整理交付出版”（e- 向外 + dit）是 edit（编辑）；而加进去一笔（ad- + d）就是最基础的 add（增加）！",
+    "words": [
+      {
+        "word": "add",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "data",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "date",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "rent",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "editor",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "edition",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 dare）",
+        "literal": "dare → 给予、赠与、交付",
+        "branch": "核心衍生",
+        "connection": "出自「dare / dat- (don- / -dit-)（给予、赠与、交付（to give））」词族的高频衍生词，共享「把礼物、数据与传统郑重递交到对方手中」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "addition",
+      "tradition",
+      "additional",
+      "traditional",
+      "traditionally",
+      "dose",
+      "edit",
+      "donor",
+      "dowry",
+      "endow",
+      "betray",
+      "donate",
+      "pardon",
+      "render",
+      "rental",
+      "update",
+      "vendor",
+      "condone",
+      "traitor",
+      "anecdote",
+      "betrayal",
+      "database",
+      "donation",
+      "outdated",
+      "editorial",
+      "surrender",
+      "additionally"
+    ],
+    "phrases": [
+      {
+        "phrase": "up to date",
+        "meaning": "最新的；跟上时代的",
+        "origin": "date（拉丁 data 交付日期）→ 紧跟今天的最新日期",
+        "example": "Keep your trail map up to date before heading into the mountains.",
+        "exampleZh": "进山前请确保你的步道地图是最新版本。"
+      },
+      {
+        "phrase": "in addition to",
+        "meaning": "除……之外还",
+        "origin": "ad-dare（再额外给上一份）",
+        "example": "In addition to Latin, English borrowed heavily from Old Norse.",
+        "exampleZh": "除了拉丁语，英语还大量借用了古诺尔斯语。"
+      }
+    ]
+  },
+  {
+    "slug": "habere-have",
+    "title": "怀抱习惯、居所与能力的掌心",
+    "root": "habere / habit- (-hib-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "持有、居住、习以为常（to have / to hold）",
+    "coreImage": "反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅",
+    "story": "拉丁语 habere 意为“拥有、持守”。天天反复持守的行为变成 habit（习惯）；能“拿得稳、办得到”的本事叫 able / ability（能力）；长久安居其中成为栖息地的是 habitat（栖息地）与 inhabit（居住）；把珍藏“向外捧出来给人看”（ex- + hibit）是 exhibit（展览）；而把违规行为“挡在前面不准持有”（pro- + hibit）就是 prohibit（禁止）！",
+    "words": [
+      {
+        "word": "due",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "able",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "debt",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "duty",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "habit",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "behave",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 habere）",
+        "literal": "habere → 持有、居住、习以为常",
+        "branch": "核心衍生",
+        "connection": "出自「habere / habit- (-hib-)（持有、居住、习以为常（to have / to hold））」词族的高频衍生词，共享「反复握在手里的日常习惯、安身居住的家园、向众人捧出展品的展厅」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "enable",
+      "unable",
+      "ability",
+      "exhibit",
+      "disabled",
+      "behaviour",
+      "exhibition",
+      "debtor",
+      "disable",
+      "habitat",
+      "inhabit",
+      "inhibit",
+      "behavior",
+      "habitual",
+      "prohibit",
+      "behavioral",
+      "disability",
+      "inhabitant",
+      "prohibition",
+      "rehabilitate",
+      "rehabilitation"
+    ],
+    "phrases": [
+      {
+        "phrase": "be able to",
+        "meaning": "能够；有能力做",
+        "origin": "拉丁 habilis（容易把握上手的）→ 游刃有余地做到",
+        "example": "Soon you will be able to guess unfamiliar words from their roots.",
+        "exampleZh": "很快你就能从词根猜出陌生单词的意思了。"
+      },
+      {
+        "phrase": "due to",
+        "meaning": "由于；归因于",
+        "origin": "源自拉丁 debere（de- + habere 欠着应当归还）→ 归账于某原因",
+        "example": "The ferry was delayed due to thick morning fog.",
+        "exampleZh": "由于清晨大雾，渡轮延误了。"
+      }
+    ]
+  },
+  {
+    "slug": "plicare-fold",
+    "title": "把一张纸层层折叠出的复杂与简洁",
+    "root": "plicare / plex- (-ply / -ploy)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "折叠、编织、贴合（to fold / to weave）",
+    "coreImage": "一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示",
+    "story": "拉丁语 plicare 是充满手感的一组动作——“折叠”。只有“单单一层”（sim- 一 + plex 折）毫不弯绕就是 simple（简单）；把许多层“折到一起”（com- + plex）缠成一团叫 complex / complicate（复杂）；把新想法“贴合叠上去”（ad- + ply）实践出来是 apply（应用、申请）；“回折一句”（re- + ply）就是 reply（回复）；“把意思折藏在字缝里”（in- + ply）是 imply（暗示）；而“展开展示”（dis- 展开 + play）则是 display（展示）！",
+    "words": [
+      {
+        "word": "ally",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "fold",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "apply",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "imply",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "reply",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "double",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plicare）",
+        "literal": "plicare → 折叠、编织、贴合",
+        "branch": "核心衍生",
+        "connection": "出自「plicare / plex- (-ply / -ploy)（折叠、编织、贴合（to fold / to weave））」词族的高频衍生词，共享「一张平滑展开的白纸、层层交织的折纸、把线索折进言外之意的暗示」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "employ",
+      "simple",
+      "simply",
+      "complex",
+      "display",
+      "employee",
+      "employer",
+      "multiply",
+      "complicate",
+      "employment",
+      "unemployed",
+      "application",
+      "complicated",
+      "implication",
+      "unemployment",
+      "ply",
+      "pleat",
+      "comply",
+      "deploy",
+      "pledge",
+      "plight",
+      "supple",
+      "triple",
+      "unfold",
+      "exploit",
+      "perplex",
+      "pliable",
+      "replica",
+      "alliance",
+      "explicit",
+      "implicit",
+      "manifold",
+      "multiple",
+      "applicant",
+      "duplicate",
+      "implicate",
+      "replicate",
+      "accomplice",
+      "accomplish",
+      "applicable",
+      "complexity",
+      "compliance",
+      "compliment",
+      "explicitly",
+      "simplicity",
+      "complication",
+      "exploitation",
+      "accomplishment"
+    ],
+    "phrases": [
+      {
+        "phrase": "apply for",
+        "meaning": "申请（职位/资助/学校）",
+        "origin": "ad-plicare（贴合叠上去）→ 递交申请贴近目标机会",
+        "example": "Three students applied for the summer botanical fellowship.",
+        "exampleZh": "三名同学申请了暑期植物学奖学金。"
+      },
+      {
+        "phrase": "in reply to",
+        "meaning": "作为对……的回复",
+        "origin": "re-plicare（把信笺折回去回应对方）",
+        "example": "She sent a warm postcard in reply to his travel letter.",
+        "exampleZh": "她寄去一张温暖的明信片回复他的旅行来信。"
+      }
+    ]
+  },
+  {
+    "slug": "gen-birth",
+    "title": "一颗种子萌发出的世代、天才与温柔",
+    "root": "genus / *ǵénh₁- (gen- / nat- / kin)",
+    "originLanguage": "拉丁语、古希腊语与古英语 PIE",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "诞生、孕育、血脉族群（to give birth / kind / race）",
+    "coreImage": "萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然",
+    "story": "原始印欧语 *ǵénh₁- 是生命延续最宏大的家族之一！拉丁支系长出 general（普遍的）、generate（产生）、generation（世代）、generous（慷慨的）、gentle（温柔的）、genuine（真诚的）、genius（天才），以及经过 *gnā- 演变的 nature（自然）、nation（国家）、native（本土的）；古希腊支系造出 gene（基因）与 oxygen（氧气）；英语本土日耳曼支系则生出了最暖心的 kind（种类、善良的）与 king（国王）！",
+    "words": [
+      {
+        "word": "kind",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "king",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "engine",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "gentle",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "gently",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "kindly",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 genus）",
+        "literal": "genus → 诞生、孕育、血脉族群",
+        "branch": "核心衍生",
+        "connection": "出自「genus / *ǵénh₁- (gen- / nat- / kin)（诞生、孕育、血脉族群（to give birth / kind / race））」词族的高频衍生词，共享「萌芽生长的嫩枝、代代相传的家族树、发自天性的善良与自然」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "nation",
+      "nature",
+      "unkind",
+      "general",
+      "genuine",
+      "natural",
+      "engineer",
+      "generate",
+      "generous",
+      "kindness",
+      "national",
+      "pregnant",
+      "generally",
+      "gentleman",
+      "genuinely",
+      "naturally",
+      "generation",
+      "generously",
+      "engineering",
+      "international",
+      "kin",
+      "gene",
+      "germ",
+      "genre",
+      "naive",
+      "benign",
+      "gender",
+      "genius",
+      "innate",
+      "native",
+      "oxygen",
+      "cognate",
+      "genetic",
+      "kingdom",
+      "mankind",
+      "progeny",
+      "genetics",
+      "hydrogen",
+      "congenial",
+      "generator",
+      "ingenious",
+      "pregnancy",
+      "degenerate",
+      "generalize",
+      "generosity",
+      "indigenous",
+      "regenerate",
+      "nationality",
+      "renaissance",
+      "supernatural"
+    ],
+    "phrases": [
+      {
+        "phrase": "in general",
+        "meaning": "总的来说；一般而言",
+        "origin": "genus（整个大类）→ 放眼整个大类别来看",
+        "example": "In general, shorter everyday words tend to come from Old English.",
+        "exampleZh": "总的来说，较短的日常词大多来自古英语。"
+      },
+      {
+        "phrase": "second nature",
+        "meaning": "第二天性；习以为常的本能",
+        "origin": "nature（与生俱来的天性）→ 练熟到宛如天生一般",
+        "example": "Reading root clues quickly becomes second nature.",
+        "exampleZh": "看懂词根线索很快就会变成你的第二天性。"
+      }
+    ]
+  },
+  {
+    "slug": "gno-know",
+    "title": "点亮心智的认知、辨认与名望",
+    "root": "gnoscere / *ǵneh₃- (know / note / cogn-)",
+    "originLanguage": "拉丁语、古希腊语与古英语 PIE",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "知道、认出、标记（to know / to recognize）",
+    "coreImage": "一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志",
+    "story": "原始印欧语 *ǵneh₃-（知晓）横跨三大语源，织出英语最核心的认知词汇网！古英语本土支系是每天必用的 know（知道）、knowledge（知识）与 can（能——原本意思就是“懂得怎么做”！）；拉丁支系长出 recognize（认出）、ignore（忽视）、noble（高贵的——原本指“人人皆知的名门”）、note / notice / notify（笔记、注意、通知）；古希腊支系则在医学里造出了 diagnose（诊断：穿透看清病因）！",
+    "words": [
+      {
+        "word": "can",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "keen",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "know",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "note",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "could",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "ignore",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gnoscere）",
+        "literal": "gnoscere → 知道、认出、标记",
+        "branch": "核心衍生",
+        "connection": "出自「gnoscere / *ǵneh₃- (know / note / cogn-)（知道、认出、标记（to know / to recognize））」词族的高频衍生词，共享「一眼认出老友的欣喜、贴在页边的笔记便签、一眼可辨的醒目标志」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "normal",
+      "notice",
+      "unknown",
+      "enormous",
+      "normally",
+      "knowledge",
+      "recognize",
+      "noticeable",
+      "acknowledge",
+      "recognition",
+      "known",
+      "noble",
+      "notion",
+      "quaint",
+      "cunning",
+      "narrate",
+      "notable",
+      "notably",
+      "uncanny",
+      "abnormal",
+      "acquaint",
+      "diagnose",
+      "ignorant",
+      "nobility",
+      "notation",
+      "notebook",
+      "cognition",
+      "cognitive",
+      "diagnosis",
+      "ignorance",
+      "narrative",
+      "notorious",
+      "recognise",
+      "enormously",
+      "well-known",
+      "connoisseur",
+      "acquaintance",
+      "recognizable",
+      "knowledgeable",
+      "acknowledgment"
+    ],
+    "phrases": [
+      {
+        "phrase": "take note of",
+        "meaning": "留意；记下",
+        "origin": "note（源于 *ǵneh₃- 做出认知标记）→ 在心里做个醒目记号",
+        "example": "Take note of how prefixes flip a root’s direction.",
+        "exampleZh": "留意一下前缀是如何翻转词根方向的。"
+      },
+      {
+        "phrase": "as far as I know",
+        "meaning": "据我所知",
+        "origin": "在自己知识（know）所延伸到的边界之内",
+        "example": "As far as I know, this atlas needs zero build tools to run.",
+        "exampleZh": "据我所知，这个图鉴完全不需要构建工具就能运行。"
+      }
+    ]
+  },
+  {
+    "slug": "pars-part",
+    "title": "切分与拼合之间的大千世界",
+    "root": "pars / part-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "部分、一份、启程离开（part / piece / divide）",
+    "coreImage": "拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴",
+    "story": "拉丁语 pars（词干 part-）指整体里分出的一份。最基础的就是 part（部分、角色）；与你“共分一份事业”的人叫 partner（伙伴）；一栋大楼里隔出来的独立套间叫 apartment（公寓）；单位里分出来的“部门”是 department；“各自分开离去”（de- + part）变成 depart（启程出发）；一群志同道合的人聚在一起成了 party（派对、政党）；而专门挑出来的某一份，正是 particular（特别的、具体的）！",
+    "words": [
+      {
+        "word": "part",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "apart",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "party",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "partly",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "partner",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "apartment",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pars）",
+        "literal": "pars → 部分、一份、启程离开",
+        "branch": "核心衍生",
+        "connection": "出自「pars / part-（部分、一份、启程离开（part / piece / divide））」词族的高频衍生词，共享「拼图严丝合缝的一块、各自奔赴的启程站台、携手合作的伙伴」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "departure",
+      "department",
+      "particular",
+      "partnership",
+      "particularly",
+      "depart",
+      "impart",
+      "parcel",
+      "partial",
+      "particle",
+      "impartial",
+      "partially",
+      "compartment",
+      "counterpart",
+      "proportional"
+    ],
+    "phrases": [
+      {
+        "phrase": "take part in",
+        "meaning": "参加；参与其中",
+        "origin": "在整体活动里领走并承担属于自己的那一份（part）",
+        "example": "Every neighborhood baker took part in the autumn bread festival.",
+        "exampleZh": "每位社区面包师都参加了秋日面包节。"
+      },
+      {
+        "phrase": "in particular",
+        "meaning": "尤其；特别是",
+        "origin": "从众多选项里单独拎出这具体的一份（particular）",
+        "example": "I love Germanic-French twin words, ward and guard in particular.",
+        "exampleZh": "我特别喜欢日耳曼和法语双生词，尤其是 ward 和 guard。"
+      }
+    ]
+  },
+  {
+    "slug": "modus-measure",
+    "title": "恰如其分的分寸、时尚与榜样",
+    "root": "modus / mod- (PIE *med-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "尺度、分寸、方式（measure / manner / proper bound）",
+    "coreImage": "裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚",
+    "story": "拉丁语 modus（来自原始印欧语 *med-，丈量与照料）代表“恰到好处的尺度与方式”。运行模式叫 mode（方式）；供人参照的“小尺度样本”是 model（模型、榜样）；“紧跟当下这一刻尺度”（modo 刚刚）的就是 modern（现代的）；守住分寸、不骄不躁叫 modest（谦虚的）与 moderate（适度的）；为远来客人调适出合适空间叫 accommodate（容纳、提供住宿）；而照料身体恢复平衡（*med-），更连着 medicine（医学）与 empty 之外的 remedy（疗法）！",
+    "words": [
+      {
+        "word": "mood",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "model",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "modern",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "medical",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "medicine",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "accommodation",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 modus）",
+        "literal": "modus → 尺度、分寸、方式",
+        "branch": "核心衍生",
+        "connection": "出自「modus / mod- (PIE *med-)（尺度、分寸、方式（measure / manner / proper bound））」词族的高频衍生词，共享「裁缝恰到好处的样板、温和节制的仪表、让人焕然一新的现代风尚」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "mode",
+      "modest",
+      "module",
+      "remedy",
+      "modesty",
+      "medicate",
+      "meditate",
+      "moderate",
+      "modestly",
+      "commodity",
+      "modernize",
+      "medication",
+      "meditation",
+      "moderately",
+      "moderation",
+      "accommodate"
+    ],
+    "phrases": [
+      {
+        "phrase": "in a modest way",
+        "meaning": "以谦逊适度的方式",
+        "origin": "modest 源自 modus（守住分寸、不夸耀越界）",
+        "example": "The tiny workshop grew in a steady, modest way over ten years.",
+        "exampleZh": "这家小工坊在十年间以稳健谦逊的方式成长起来。"
+      },
+      {
+        "phrase": "role model",
+        "meaning": "榜样；楷模",
+        "origin": "model（拉丁 modulus 小尺度样板）→ 值得仿效的人生样板",
+        "example": "Our school librarian was a wonderful role model for young readers.",
+        "exampleZh": "我们学校的图书管理员是年轻读者的绝佳榜样。"
+      }
+    ]
+  },
+  {
+    "slug": "sequi-follow",
+    "title": "一步紧跟一步的次序、结果与追求",
+    "root": "sequi / secut- (sue / suit)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "跟随、紧随其后（to follow）",
+    "coreImage": "一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装",
+    "story": "拉丁语 sequi（过去分词 secutus）意思是“紧跟在后”。紧跟在“第一”后面排第二的叫 second（第二、秒）；一环扣一环排成串是 sequence（序列）；行动“一路跟出来的结果”（con- + sequ）叫 consequence（后果）；从头到尾“贯彻执行到底”（ex- + ecute）是 execute（执行）；全心全意“追着目标跑”（pur- 向前 + sue）叫 pursue（追求）；而外套与长裤“彼此跟配成套”的衣物，竟成了 suit（套装、合适）与 suite（套房）！",
+    "words": [
+      {
+        "word": "suit",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "pursue",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "second",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "sector",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "social",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "society",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sequi）",
+        "literal": "sequi → 跟随、紧随其后",
+        "branch": "核心衍生",
+        "connection": "出自「sequi / secut- (sue / suit)（跟随、紧随其后（to follow））」词族的高频衍生词，共享「一环扣一环的序列脚步、水到渠成的后果、剪裁配套的一整套西装」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "socially",
+      "suitable",
+      "suitcase",
+      "associate",
+      "executive",
+      "secondary",
+      "association",
+      "consequence",
+      "sue",
+      "sect",
+      "ensue",
+      "suite",
+      "sequel",
+      "execute",
+      "lawsuit",
+      "pursuit",
+      "secondly",
+      "sequence",
+      "sociable",
+      "execution",
+      "persecute",
+      "prosecute",
+      "consequent",
+      "prosecutor",
+      "subsequent",
+      "persecution",
+      "prosecution",
+      "consequently",
+      "subsequently"
+    ],
+    "phrases": [
+      {
+        "phrase": "as a consequence",
+        "meaning": "结果；因此",
+        "origin": "con-sequi（紧紧跟随在原因后面出来的局面）",
+        "example": "Rivers froze early; as a consequence, ferries stopped for winter.",
+        "exampleZh": "河流提前结冰；因此，渡轮冬季停航了。"
+      },
+      {
+        "phrase": "in pursuit of",
+        "meaning": "追求；追寻",
+        "origin": "pur-sue（一路向前紧追不舍）",
+        "example": "Explorers crossed three mountain passes in pursuit of rare alpine orchids.",
+        "exampleZh": "探险者翻越三座山口追寻珍稀高山兰花。"
+      }
+    ]
+  },
+  {
+    "slug": "tendere-stretch",
+    "title": "拉紧琴弦时专注倾听的张力",
+    "root": "tendere / tens- (-tent)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "伸展、拉紧、倾注心力（to stretch / to aim）",
+    "coreImage": "撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力",
+    "story": "拉丁语 tendere 意为“用力拉直、伸展开来”（与 tenere 握住同源于 PIE *ten-）。把布匹拉紧撑起的小屋叫 tent（帐篷）；绳索拉到极致是 tense（紧张的）与 tension（张力）；把心神“朝向对方伸过去”（ad- + tend）就是 attend（出席、照料）与 attention（注意力）；把期限或手臂“往外伸长”（ex- + tend）叫 extend（延伸、扩展）；内心“朝某个目标瞄准伸展”（in- + tend）是 intend（打算）；而故意“在前面拉起一层幕布”（pre- + tend）装样子，正是 pretend（假装）！",
+    "words": [
+      {
+        "word": "intended",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "distend",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "portend",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "pretense",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "intensely",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "contention",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tendere）",
+        "literal": "tendere → 伸展、拉紧、倾注心力",
+        "branch": "核心衍生",
+        "connection": "出自「tendere / tens- (-tent)（伸展、拉紧、倾注心力（to stretch / to aim））」词族的高频衍生词，共享「撑开的帆布帐篷、把耳朵与目光伸向讲台的专注、拉满弓弦时的张力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "ostensible",
+      "unintended",
+      "extensively",
+      "intentionally"
+    ],
+    "phrases": [
+      {
+        "phrase": "pay attention to",
+        "meaning": "注意；留心",
+        "origin": "ad-tendere（把心神像琴弦一样拉直伸向对象）",
+        "example": "Pay attention to how Latin prefixes shape everyday verbs.",
+        "exampleZh": "留心观察拉丁前缀是如何塑造日常动词的。"
+      },
+      {
+        "phrase": "to some extent",
+        "meaning": "在某种程度上",
+        "origin": "ex-tend（向外伸展开来的幅度范围）",
+        "example": "To some extent, learning roots feels like unlocking cheat codes.",
+        "exampleZh": "在某种程度上，学习词根就像解锁了词汇密码。"
+      }
+    ]
+  },
+  {
+    "slug": "ver-true",
+    "title": "经得起光亮检视的真实与核验",
+    "root": "verus / ver- (PIE *weh₁ros)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "真实、确凿（true / real）",
+    "coreImage": "用放大镜反复核实的印章、直抵核心的强调副词",
+    "story": "拉丁语 verus 就是“真实无伪”。英语里每天要说无数遍的 very（非常），最初在中古英语里其实就是“真正的”（如 the very thing“正是那件东西”）！反复查证“把真实做实”（veri- + facere）叫 verify（核实）；法庭上“说出真相”（veri- + dict）是 verdict（裁决）。",
+    "words": [
+      {
+        "word": "very",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 verus）",
+        "literal": "verus → 真实、确凿",
+        "branch": "核心衍生",
+        "connection": "出自「verus / ver- (PIE *weh₁ros)（真实、确凿（true / real））」词族的高频衍生词，共享「用放大镜反复核实的印章、直抵核心的强调副词」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "aver",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 verus）",
+        "literal": "verus → 真实、确凿",
+        "branch": "核心衍生",
+        "connection": "出自「verus / ver- (PIE *weh₁ros)（真实、确凿（true / real））」词族的高频衍生词，共享「用放大镜反复核实的印章、直抵核心的强调副词」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "veritable",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 verus）",
+        "literal": "verus → 真实、确凿",
+        "branch": "核心衍生",
+        "connection": "出自「verus / ver- (PIE *weh₁ros)（真实、确凿（true / real））」词族的高频衍生词，共享「用放大镜反复核实的印章、直抵核心的强调副词」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [],
+    "phrases": [
+      {
+        "phrase": "the very thing",
+        "meaning": "正是需要的那个东西",
+        "origin": "保留了 very 来自拉丁 verus“真实的、确切的”古老本义",
+        "example": "A visual star map is the very thing I needed to connect words.",
+        "exampleZh": "一张可视化星图正是我把单词连起来所需要的。"
+      }
+    ]
+  },
+  {
+    "slug": "animus-breath",
+    "title": "吹进万物胸膛的一口鲜活气息",
+    "root": "anima / animus (PIE *h₂énh₁mos)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "气息、呼吸、灵魂、生命力（breath / soul / mind）",
+    "coreImage": "自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息",
+    "story": "拉丁语 anima 指维持生命的“呼吸与灵魂”。凡是“拥有呼吸与生命”的走兽飞禽，统称为 animal（动物）；画师一格格给静止画稿“注入生命气息”，便诞生了 animate / animation（动画）；大家“怀着同一口心气”（uni- 单一 + anim）全票通过，就是 unanimous（一致同意的）；而胸怀大度如海（magnus 大 + anim）则是 magnanimous（宽宏大量的）！",
+    "words": [
+      {
+        "word": "animal",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "animate",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "animated",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "animation",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "animosity",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "inanimate",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 anima）",
+        "literal": "anima → 气息、呼吸、灵魂、生命力",
+        "branch": "核心衍生",
+        "connection": "出自「anima / animus (PIE *h₂énh₁mos)（气息、呼吸、灵魂、生命力（breath / soul / mind））」词族的高频衍生词，共享「自由奔跑的林间生灵、一帧帧被注入生命动起来的动画、众人齐心的一口气息」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "unanimous",
+      "magnanimous",
+      "unanimously"
+    ],
+    "phrases": [
+      {
+        "phrase": "in high spirits",
+        "meaning": "兴高采烈；精神饱满",
+        "origin": "与 anima（气息灵魂）平行的生命力意象——spirit 原意也是“呼吸”",
+        "example": "Everyone arrived at the trailhead in high spirits.",
+        "exampleZh": "每个人都兴高采烈地抵达了步道起点。"
+      }
+    ]
+  },
+  {
+    "slug": "spirare-breathe",
+    "title": "吸进灵感、呼出希望的呼吸律动",
+    "root": "spirare / spir-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "呼吸、吹气、精神（to breathe）",
+    "coreImage": "迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋",
+    "story": "拉丁语 spirare 就是鲜活的“呼吸”。一口气赋予身体的内在能量是 spirit（精神、灵魂）；好作品仿佛往你心里“吹进一口神奇气息”（in- 向内 + spire），就是 inspire（启发、激励）；满怀热望“朝高处吐气攀登”（ad- + spire）叫 aspire（渴望、立志）；热天皮肤微微“透气出汗”（per- 穿透 + spire）是 perspire（出汗）；保质期到了“最后一口气吐尽”（ex- 向外 + spire），竟成了 expire（到期、失效）；而几个人凑近头“一起小声呼吸商量”（con- + spire），就是 conspire（密谋）！",
+    "words": [
+      {
+        "word": "spirit",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "spiritual",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "aspire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "expire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "inspire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "conspire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 spirare）",
+        "literal": "spirare → 呼吸、吹气、精神",
+        "branch": "核心衍生",
+        "connection": "出自「spirare / spir-（呼吸、吹气、精神（to breathe））」词族的高频衍生词，共享「迎着晨风深吸一口灵感、志向高远仰望山巅、齐心低语密谋」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "inspired",
+      "perspire",
+      "spirited",
+      "inspiring",
+      "transpire",
+      "aspiration",
+      "conspiracy",
+      "expiration",
+      "inspiration",
+      "respiration",
+      "respiratory",
+      "inspirational"
+    ],
+    "phrases": [
+      {
+        "phrase": "in spirit",
+        "meaning": "在精神上；心意同在",
+        "origin": "spirit（呼吸与灵魂）→ 人虽未到场，心意与你同在",
+        "example": "Even from across the ocean, I am cheering for you in spirit.",
+        "exampleZh": "哪怕远隔重洋，我也在精神上为你加油。"
+      }
+    ]
+  },
+  {
+    "slug": "vocare-call",
+    "title": "一声呼唤引出的嗓音、天职与倡导",
+    "root": "vocare / voc- (vok- / PIE *wekʷ-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "呼唤、声音、召唤（to call / voice）",
+    "coreImage": "清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤",
+    "story": "拉丁语 vox（声音）与动词 vocare（呼唤）源自原始印欧语 *wekʷ-。喉咙里发出的声音就是 voice（嗓音）与 vocal（声音的、直言的）；一门语言里所有被“呼唤命名”的词汇集成册，叫 vocabulary（词汇量）；站在身边“大声为你呼唤辩护”（ad- + vocate）的人是 advocate（倡导者）；“唤起”（e- 向外 + voke）心底童年回忆叫 evoke；“挑衅激怒”（pro- 向前 + voke）是 provoke；而发自内心仿佛听见“召唤”的毕生事业，正是 vocation（天职、职业）！",
+    "words": [
+      {
+        "word": "voice",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "vocabulary",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "epic",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "evoke",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "vocal",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "vowel",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 vocare）",
+        "literal": "vocare → 呼唤、声音、召唤",
+        "branch": "核心衍生",
+        "connection": "出自「vocare / voc- (vok- / PIE *wekʷ-)（呼唤、声音、召唤（to call / voice））」词族的高频衍生词，共享「清亮响起的人声、为你发声撑腰的倡导者、词汇表里每一声呼唤」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "invoke",
+      "revoke",
+      "convoke",
+      "provoke",
+      "advocacy",
+      "advocate",
+      "vocation",
+      "equivocal",
+      "vocational",
+      "irrevocable",
+      "provocation",
+      "provocative"
+    ],
+    "phrases": [
+      {
+        "phrase": "voice an opinion",
+        "meaning": "发表意见；说出看法",
+        "origin": "把内心想法借由嗓音（voice）公开表达出来",
+        "example": "Everyone felt welcome to voice an opinion at the town hall.",
+        "exampleZh": "每个人在社区议事会上都觉得可以畅所欲言。"
+      }
+    ]
+  },
+  {
+    "slug": "audire-hear",
+    "title": "音乐厅里静静倾听的耳朵与回声",
+    "root": "audire / audit- (obey)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "听、倾听（to hear / to listen）",
+    "coreImage": "台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应",
+    "story": "拉丁语 audire 意思是“听见”。与 video（我看见）成对的 audio 字面正是“我听见”（音频）；台下聚精会神“倾听”的众人是 audience（观众、听众）；声音清晰“听得见”叫 audible；歌手演员上台“试听面试”叫 audition；查账师逐笔“听取核对”账目是 audit（审计）；而“听从某人的话”（ob- 对着 + audire）经法语变化，竟成了高频词 obey（服从、遵守）！",
+    "words": [
+      {
+        "word": "obey",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "audience",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "audio",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "audit",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "audible",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "auditor",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 audire）",
+        "literal": "audire → 听、倾听",
+        "branch": "核心衍生",
+        "connection": "出自「audire / audit- (obey)（听、倾听（to hear / to listen））」词族的高频衍生词，共享「台下专注聆听的观众、清晰入耳的音频波纹、听从指令的回应」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "disobey",
+      "audition",
+      "auditory",
+      "obedient",
+      "inaudible",
+      "obedience",
+      "auditorium"
+    ],
+    "phrases": [
+      {
+        "phrase": "obey the rules",
+        "meaning": "遵守规则",
+        "origin": "ob-audire（侧耳倾听并照做）→ 听进去规则并遵守",
+        "example": "Cyclists and pedestrians stay safe when everyone obeys the rules.",
+        "exampleZh": "人人都遵守规则时，骑行者和行人都能平平安安。"
+      }
+    ]
+  },
+  {
+    "slug": "grad-step",
+    "title": "拾级而上的台阶、学位与进步",
+    "root": "gradi / gress- (grad-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "迈步、台阶、等级（to step / step / degree）",
+    "coreImage": "一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步",
+    "story": "拉丁语 gradus 是“一步、一级台阶”，动词 gradi 是“迈步”。考试分数与年级叫 grade（等级、年级）；温度与角度的每一格刻度叫 degree（度、学位）；一点点“按台阶稳步走”是 gradual（逐渐的）；修完学业“迈上毕业新台阶”就是 graduate（毕业）；“向前迈步”（pro- + gress）是 progress（进步）；大家“走到一起开大会”（con- + gress）成了 congress（国会、大会）；而“主动迎面迈步进击”（ad- + gress）则是 aggressive（好斗的、进取的）！",
+    "words": [
+      {
+        "word": "grade",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "degree",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "gradual",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "congress",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "progress",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "gradually",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 gradi）",
+        "literal": "gradi → 迈步、台阶、等级",
+        "branch": "核心衍生",
+        "connection": "出自「gradi / gress- (grad-)（迈步、台阶、等级（to step / step / degree））」词族的高频衍生词，共享「一级一级向上延伸的石阶、戴上学士帽迈上新台阶的毕业、稳步向前的进步」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "aggressive",
+      "ingredient",
+      "degrade",
+      "digress",
+      "regress",
+      "upgrade",
+      "gradient",
+      "graduate",
+      "downgrade",
+      "aggression",
+      "graduation",
+      "regression",
+      "retrograde",
+      "transgress",
+      "progression",
+      "progressive",
+      "aggressively",
+      "postgraduate",
+      "congressional",
+      "undergraduate"
+    ],
+    "phrases": [
+      {
+        "phrase": "make progress",
+        "meaning": "取得进步",
+        "origin": "pro-gress（实实在在向前迈出新步伐）",
+        "example": "Reading ten minutes every evening helps you make steady progress.",
+        "exampleZh": "每晚阅读十分钟能帮你稳步取得进步。"
+      },
+      {
+        "phrase": "to some degree",
+        "meaning": "在某种程度上",
+        "origin": "degree（台阶上的某一刻度）",
+        "example": "Every language borrows words from its neighbors to some degree.",
+        "exampleZh": "每种语言都在某种程度上从邻近语言借用词汇。"
+      }
+    ]
+  },
+  {
+    "slug": "jacere-throw",
+    "title": "用力掷向远方的抛物线与蓝图",
+    "root": "jacere / ject- (jet)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "投掷、抛射（to throw / to cast）",
+    "coreImage": "投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹",
+    "story": "拉丁语 jacere（过去分词 jectus）极具动感——“用力掷出”。直接“摆/抛在你眼前”（ob- 对着 + ject）看得见摸得着的东西是 object（物体、目标；动词作“反对”则是“把异议扔到对面”！）；“向前抛出去”（pro- + ject）的规划与光影，成为 project（项目、投影）；“推回去不要”（re- + ject）是 reject（拒绝）；“打进去”（in- + ject）叫 inject（注射）；处于“下方承受”（sub- + ject）的主题与学科是 subject（主题、学科）；而高速“喷射”前行的飞机，正是 jet（喷气机）！",
+    "words": [
+      {
+        "word": "object",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "reject",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "project",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "subject",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "objective",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "jet",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jacere）",
+        "literal": "jacere → 投掷、抛射",
+        "branch": "核心衍生",
+        "connection": "出自「jacere / ject- (jet)（投掷、抛射（to throw / to cast））」词族的高频衍生词，共享「投影仪射向白墙的光束、摆在眼前的物体、喷气式飞机划出的轨迹」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "eject",
+      "abject",
+      "inject",
+      "adjacent",
+      "dejected",
+      "jettison",
+      "adjective",
+      "injection",
+      "objection",
+      "projector",
+      "rejection",
+      "conjecture",
+      "projection",
+      "subjective",
+      "trajectory"
+    ],
+    "phrases": [
+      {
+        "phrase": "object to",
+        "meaning": "反对；提出异议",
+        "origin": "ob-jacere（把不同意见径直抛到对方面前）",
+        "example": "No one objected to moving the picnic under the shade of the oak.",
+        "exampleZh": "没有人反对把野餐挪到橡树荫下。"
+      }
+    ]
+  },
+  {
+    "slug": "sedere-sit",
+    "title": "安稳落座生出的总统、定居与评定",
+    "root": "sedere / sess- (sit / set / sid-)",
+    "originLanguage": "拉丁语与古英语 PIE *sed-",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "坐下、安放、主持（to sit / to settle）",
+    "coreImage": "稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落",
+    "story": "原始印欧语 *sed-（坐）同时长出英语本土的 sit（坐）、seat（座位）、set（安放）、settle（定居、解决）与 saddle（马鞍），以及庞大的拉丁家族：会议时“坐在最前面主持”（pre- 在前 + side）的人就是 president（总统、总裁、校长）！长久“坐定居住”（re- + side）在某城叫 reside / resident（居民）；大家坐在一起开的一场会叫 session（会议、学期）；法官身旁“坐着帮忙估价”（ad- + sess）演变出 assess（评估）；而“静静坐在一旁”（sub- + side）平息下来，便是 subside（平息）！",
+    "words": [
+      {
+        "word": "set",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "sit",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "nest",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "seat",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "site",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "upset",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 sedere）",
+        "literal": "sedere → 坐下、安放、主持",
+        "branch": "核心衍生",
+        "connection": "出自「sedere / sess- (sit / set / sid-)（坐下、安放、主持（to sit / to settle））」词族的高频衍生词，共享「稳稳落座的椅子、坐在会议最前端的主席、安家定居的宁静村落」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "settle",
+      "possess",
+      "session",
+      "website",
+      "resident",
+      "president",
+      "possession",
+      "asset",
+      "reset",
+      "siege",
+      "assess",
+      "obsess",
+      "reside",
+      "saddle",
+      "sunset",
+      "besiege",
+      "preside",
+      "residue",
+      "setting",
+      "settler",
+      "subside",
+      "subsidy",
+      "sediment",
+      "dissident",
+      "obsession",
+      "residence",
+      "sedentary",
+      "subsidize",
+      "assessment",
+      "presidency",
+      "settlement",
+      "residential",
+      "presidential"
+    ],
+    "phrases": [
+      {
+        "phrase": "settle down",
+        "meaning": "安顿下来；平静下来",
+        "origin": "settle（源自 *sed- 安稳坐定）→ 结束漂泊或躁动，踏实安坐",
+        "example": "It took a few weeks to settle down in the new coastal town.",
+        "exampleZh": "在这座新的海滨小镇安顿下来花了几个星期。"
+      },
+      {
+        "phrase": "set up",
+        "meaning": "建立；搭建；安排好",
+        "origin": "set（使之坐稳安放）+ up → 稳稳立起来",
+        "example": "We set up the telescope on the rooftop just after dusk.",
+        "exampleZh": "黄昏刚过，我们就在屋顶架好了望远镜。"
+      }
+    ]
+  },
+  {
+    "slug": "curr-love-care",
+    "title": "悉心照料长出的治愈、安全与好奇",
+    "root": "cura / cur-",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "照料、挂心、细心（care / attention）",
+    "coreImage": "医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇",
+    "story": "拉丁语 cura 意思是“挂心、细心照料”（与古英语 care 并无同源关系，却意象相通）。悉心医治让病痛痊愈是 cure（治愈）；毫无忧虑烦恼（se- 脱离 + cura 挂心）的状态，正是 secure（安全的）与 sure（确信的）！反复“用心做到精准无误”（ad- + curate）叫 accurate（精确的）；对世界满怀“细致关切”（curiosus）而忍不住发问，竟然就是 curious（好奇的）！而博物馆里专心照看藏品的人，就是 curator（策展人）！",
+    "words": [
+      {
+        "word": "cure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "sure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "assure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "ensure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "secure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "surely",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 cura）",
+        "literal": "cura → 照料、挂心、细心",
+        "branch": "核心衍生",
+        "connection": "出自「cura / cur-（照料、挂心、细心（care / attention））」词族的高频衍生词，共享「医生细心治愈病患、无忧无虑的安全感、因为无比上心而睁大眼睛的好奇」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "curious",
+      "accurate",
+      "security",
+      "curiously",
+      "insurance",
+      "accurately",
+      "curate",
+      "insure",
+      "unsure",
+      "curator",
+      "obscure",
+      "procure",
+      "accuracy",
+      "insecure",
+      "manicure",
+      "reassure",
+      "securely",
+      "assurance",
+      "curiosity",
+      "incurable",
+      "inaccurate"
+    ],
+    "phrases": [
+      {
+        "phrase": "make sure",
+        "meaning": "确保；核实清楚",
+        "origin": "sure 源自 se-cura（摆脱担忧）→ 确认妥当让人安心",
+        "example": "Make sure the lantern switches are off before leaving the garden.",
+        "exampleZh": "离开花园前确保灯笼开关都关好了。"
+      },
+      {
+        "phrase": "be curious about",
+        "meaning": "对……感到好奇",
+        "origin": "cura（用心关注）→ 对某事物充满关切与探索欲",
+        "example": "Children are naturally curious about how everyday words got their names.",
+        "exampleZh": "孩子们天生就对日常单词是怎么得名的充满好奇。"
+      }
+    ]
+  },
+  {
+    "slug": "valere-strong",
+    "title": "强健生命力赋予万物的价值与勇气",
+    "root": "valere / val- (vail)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "强壮、有力、有价值（to be strong / to be worth）",
+    "coreImage": "分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源",
+    "story": "拉丁语 valere 是古罗马人临别祝福词（Vale! 祝你强健平安！），原意是“强壮有力”。一个人或一件器物内在的“份量与用处”就是 value（价值）；能派上用场、“触手可得”（ad- + vail）叫 available（可用的、有空的）；理由扎实站得住脚是 valid（有效的）；仔细衡量某物的份量（e- 向外 + valuate）是 evaluate（评估）；而像风一样“普遍占优胜出”（pre- 在前 + vail），就是 prevail（盛行、战胜）！",
+    "words": [
+      {
+        "word": "valid",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "value",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "valuable",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "available",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "equivalent",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "avail",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 valere）",
+        "literal": "valere → 强壮、有力、有价值",
+        "branch": "核心衍生",
+        "connection": "出自「valere / val- (vail)（强壮、有力、有价值（to be strong / to be worth））」词族的高频衍生词，共享「分量十足的珍贵器物、经得起检验的有效凭证、随时可用伸手可及的资源」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "valor",
+      "devalue",
+      "invalid",
+      "prevail",
+      "revalue",
+      "valiant",
+      "evaluate",
+      "validate",
+      "validity",
+      "prevalent",
+      "valuation",
+      "ambivalent",
+      "evaluation",
+      "invaluable",
+      "undervalue",
+      "unavailable",
+      "availability"
+    ],
+    "phrases": [
+      {
+        "phrase": "of great value",
+        "meaning": "非常有价值的；弥足珍贵的",
+        "origin": "valere（强健有力）→ 内在份量极重",
+        "example": "Old handwritten diaries are of great value to local historians.",
+        "exampleZh": "泛黄的手写日记对地方历史学家而言弥足珍贵。"
+      }
+    ]
+  },
+  {
+    "slug": "tact-touch",
+    "title": "指尖轻触串联的联系、完整与品味",
+    "root": "tangere / tact- (tag- / -tig-)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "触碰、接触（to touch）",
+    "coreImage": "指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感",
+    "story": "拉丁语 tangere（过去分词 tactus）意思是“轻触”。人与人彼此“一起触碰沟通”（con- + tact）就是 contact（联系、接触）；未被触碰破坏、完好如初（in- 未 + tact）叫 intact（完好无损的）；像一件真实器物般“摸得着”（tang + -ible）是 tangible（有形的、切实的）；经古法语变形后，还生出了全盘完好的 entire（整个的）、品行正直如整块美玉的 integrity（正直、完整），以及数学里把散片汇成整体的 integrate（整合）！",
+    "words": [
+      {
+        "word": "tax",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "task",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "taste",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "entire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "contact",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "entirely",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tangere）",
+        "literal": "tangere → 触碰、接触",
+        "branch": "核心衍生",
+        "connection": "出自「tangere / tact- (tag- / -tig-)（触碰、接触（to touch））」词族的高频衍生词，共享「指尖相连的接触、毫发无损的完整器皿、一碰即得的真实质感」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "tact",
+      "tasty",
+      "intact",
+      "tactful",
+      "tactile",
+      "integral",
+      "tangible",
+      "taxation",
+      "taxpayer",
+      "integrate",
+      "integrity",
+      "contagious",
+      "contiguous",
+      "contingent",
+      "integrated",
+      "contaminate",
+      "integration"
+    ],
+    "phrases": [
+      {
+        "phrase": "keep in touch",
+        "meaning": "保持联系",
+        "origin": "与 contact（con-tact 彼此触碰）同源意象，让友谊不断线",
+        "example": "Even after graduation, the studio friends kept in touch by postcards.",
+        "exampleZh": "即使毕业后，工作室的朋友们依然靠明信片保持联系。"
+      },
+      {
+        "phrase": "get in contact with",
+        "meaning": "与……取得联系",
+        "origin": "con-（彼此）+ tact（触碰）→ 建立连接",
+        "example": "Feel free to get in contact with the curator for archive photos.",
+        "exampleZh": "如需档案照片，欢迎随时与策展人联系。"
+      }
+    ]
+  },
+  {
+    "slug": "pel-drive",
+    "title": "一股向前推动与击打的原生动力",
+    "root": "pellere / puls- (push / appeal)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "推动、驱使、敲击（to drive / to push / to strike）",
+    "coreImage": "推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力",
+    "story": "拉丁语 pellere（过去分词 pulsus）描绘强有力的“推动与驱动”。心里一股按不住的驱动力叫 impulse（冲动）；心跳一下下搏动是 pulse（脉搏）；不得不做叫 compel（迫使）；把不速之客“推走”是 expel（驱逐）与 repel（击退）；推动飞机向前的螺旋桨是 propel（推进）；而向对方发出恳请“推动其心动”，正是 appeal（呼吁、吸引力）！",
+    "words": [
+      {
+        "word": "push",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "appeal",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "expel",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "pulse",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "repel",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "compel",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pellere）",
+        "literal": "pellere → 推动、驱使、敲击",
+        "branch": "核心衍生",
+        "connection": "出自「pellere / puls- (push / appeal)（推动、驱使、敲击（to drive / to push / to strike））」词族的高频衍生词，共享「推着船桨前行的螺旋桨、内心按捺不住的冲动、打动人心的吸引力」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "dispel",
+      "propel",
+      "impulse",
+      "repulse",
+      "appealing",
+      "impulsive",
+      "propeller",
+      "repulsive",
+      "compelling",
+      "compulsion",
+      "compulsive"
+    ],
+    "phrases": [
+      {
+        "phrase": "appeal to",
+        "meaning": "吸引某人；向……呼吁",
+        "origin": "ad-pellere（把对方推向自己这一边）→ 引起共鸣与好感",
+        "example": "Visual root constellations really appeal to curious learners.",
+        "exampleZh": "可视化词根星图非常吸引有好奇心的学习者。"
+      }
+    ]
+  },
+  {
+    "slug": "pend-hang",
+    "title": "悬挂在天平两端称量出的依赖与花费",
+    "root": "pendere / pens- (weight / spend)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "悬挂、称重、支付（to hang / to weigh / to pay）",
+    "coreImage": "悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境",
+    "story": "古罗马时期，钱币靠天平“悬挂称重”（pendere）来交易！因此：挂在对方身上靠着它就是 depend（依赖），不再依附他人叫 independent（独立的）；高高“吊在半空暂停”是 suspend（暂停、悬挂）；把钱“称出去付掉”演变成 spend（花费）、expense（开销）与 expensive（昂贵的）；而把一件事在脑海里反复“称重思量”，竟成了 compensate（补偿）与 pensive（沉思的）！",
+    "words": [
+      {
+        "word": "pound",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "spend",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "depend",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "expense",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "pension",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "expensive",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 pendere）",
+        "literal": "pendere → 悬挂、称重、支付",
+        "branch": "核心衍生",
+        "connection": "出自「pendere / pens- (weight / spend)（悬挂、称重、支付（to hang / to weigh / to pay））」词族的高频衍生词，共享「悬挂称金银的古老天平、彼此倚赖的绳索、细细掂量思索的心境」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "independent",
+      "independence",
+      "independently",
+      "expend",
+      "pendant",
+      "pending",
+      "pensive",
+      "suspend",
+      "appendix",
+      "dispense",
+      "pendulum",
+      "spending",
+      "suspense",
+      "dependent",
+      "impending",
+      "compensate",
+      "dependable",
+      "dependence",
+      "suspension",
+      "expenditure",
+      "inexpensive",
+      "compensation",
+      "perpendicular"
+    ],
+    "phrases": [
+      {
+        "phrase": "depend on",
+        "meaning": "取决于；依靠",
+        "origin": "de-pendere（从上方牢牢挂在某处）→ 倚赖于它的支撑",
+        "example": "Whether we sail tomorrow depends on the morning wind.",
+        "exampleZh": "明天能不能扬帆出海取决于清晨的风向。"
+      }
+    ]
+  },
+  {
+    "slug": "plen-full",
+    "title": "盈满丰沛直至圆满补充的丰饶",
+    "root": "plenus / plere (full / fill / plenty)",
+    "originLanguage": "拉丁语、古希腊语与古英语 PIE *pleh₁-",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "满、充沛、补全（full / to fill）",
+    "coreImage": "盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮",
+    "story": "原始印欧语 *pleh₁-（满）横跨日耳曼、拉丁与希腊三大分支！英语本土支系是每天必用的 full（满的）、fill（填满）、fulfill（实现）与 folk / people；拉丁支系长出 plenty（丰富）、complete（完整的）、accomplish（完成）、supply（供应）、supplement（补充）、compliment（赞美）与 plus / plural（更多）；古希腊支系则长出 poly-（多）与 politics / police（城邦众人之事）！",
+    "words": [
+      {
+        "word": "fill",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "full",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "plus",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "fully",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "people",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "plenty",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 plenus）",
+        "literal": "plenus → 满、充沛、补全",
+        "branch": "核心衍生",
+        "connection": "出自「plenus / plere (full / fill / plenty)（满、充沛、补全（full / to fill））」词族的高频衍生词，共享「盛满泉水的陶罐、补齐最后一块拼图的完整、满满当当的丰收篮」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "public",
+      "supply",
+      "popular",
+      "publish",
+      "complete",
+      "publicly",
+      "publicity",
+      "completely",
+      "population",
+      "publication",
+      "folk",
+      "filler",
+      "fulfil",
+      "plural",
+      "deplete",
+      "fulfill",
+      "surplus",
+      "folklore",
+      "populate",
+      "republic",
+      "supplier",
+      "implement",
+      "plentiful",
+      "publisher",
+      "replenish",
+      "complement",
+      "completion",
+      "incomplete",
+      "popularity",
+      "republican",
+      "supplement",
+      "fulfillment",
+      "complementary",
+      "supplementary",
+      "implementation"
+    ],
+    "phrases": [
+      {
+        "phrase": "plenty of",
+        "meaning": "大量的；充足的",
+        "origin": "拉丁 plenitas（盈满丰沛）→ 满得绰绰有余",
+        "example": "There is plenty of room on the wide star map for more roots.",
+        "exampleZh": "宽阔的星图上还有充足空间容纳更多词根。"
+      }
+    ]
+  },
+  {
+    "slug": "prim-first",
+    "title": "走在最前方的第一缕晨光与首要原则",
+    "root": "primus / pro- (first / fore / before)",
+    "originLanguage": "拉丁语与古英语 PIE *per-",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "第一、最前、先导（first / foremost / before）",
+    "coreImage": "排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点",
+    "story": "原始印欧语 *per-（向前、第一）在英语里分化出极具影响力的“第一”家族：日耳曼本土是 first（第一）、before（之前）、former（前者的）、forehead（额头）与 forth（向前）；拉丁语是 prime（首要的、黄金时期）、primary（主要的、小学）、primitive（原始的）、prince（王子——拿走第一份的人！）、principal（校长、主要的）、principle（原则）、prior（在先的）与 priority（优先事项）！",
+    "words": [
+      {
+        "word": "from",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "first",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "frame",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "pride",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "prior",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "proof",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 primus）",
+        "literal": "primus → 第一、最前、先导",
+        "branch": "核心衍生",
+        "connection": "出自「primus / pro- (first / fore / before)（第一、最前、先导（first / foremost / before））」词族的高频衍生词，共享「排在队伍最前端的领跑者、清晨第一缕光、一切规则的根本起点」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "proud",
+      "prove",
+      "before",
+      "approve",
+      "forever",
+      "forgive",
+      "improve",
+      "primary",
+      "private",
+      "problem",
+      "approval",
+      "forecast",
+      "priority",
+      "probable",
+      "probably",
+      "primarily",
+      "privately",
+      "disapprove",
+      "improvement",
+      "pro",
+      "fore",
+      "forth",
+      "prime",
+      "probe",
+      "primal",
+      "deprive",
+      "firstly",
+      "foresee",
+      "premier",
+      "privacy",
+      "foremost",
+      "premiere",
+      "forestall",
+      "framework",
+      "primitive",
+      "beforehand",
+      "forthcoming",
+      "probability",
+      "problematic"
+    ],
+    "phrases": [
+      {
+        "phrase": "at first",
+        "meaning": "起初；一开始",
+        "origin": "站在时间线最前面的第一位（first）",
+        "example": "At first the words looked unrelated, then the root connected them all.",
+        "exampleZh": "起初这些词看起来毫无关系，随后词根把它们全都连了起来。"
+      }
+    ]
+  },
+  {
+    "slug": "quaer-seek",
+    "title": "一路追问寻觅得到的收获与答案",
+    "root": "quaerere / quest- (-quire)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "寻找、探问、获取（to seek / to ask）",
+    "coreImage": "举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能",
+    "story": "拉丁语 quaerere（过去分词 quaesitus）是充满好奇心的“探问、寻觅”。开口发问就是 question（问题）；踏上探寻之旅是 quest（追寻）；深入查问（in- + quire）叫 inquire（询问、调查）；需要某项条件（re- + quire）是 require（要求、需要）；凭努力“寻到手里”（ad- + quire）是 acquire（获得）；战胜难题“寻得胜利”是 conquer（征服）；而精挑细选到极致的，正是 exquisite（精致的）！",
+    "words": [
+      {
+        "word": "acquire",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "enquiry",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "inquiry",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "request",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "require",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "question",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 quaerere）",
+        "literal": "quaerere → 寻找、探问、获取",
+        "branch": "核心衍生",
+        "connection": "出自「quaerere / quest- (-quire)（寻找、探问、获取（to seek / to ask））」词族的高频衍生词，共享「举着灯笼追问真相的提问、踏上探索征途、凭努力寻得的新技能」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "requirement",
+      "query",
+      "quest",
+      "conquer",
+      "enquire",
+      "inquire",
+      "conquest",
+      "exquisite",
+      "requisite",
+      "acquisition",
+      "questionable",
+      "questionnaire"
+    ],
+    "phrases": [
+      {
+        "phrase": "out of the question",
+        "meaning": "绝无可能；谈不上",
+        "origin": "连纳入“探问讨论”（question）的余地都没有",
+        "example": "Skipping safety checks before sailing is out of the question.",
+        "exampleZh": "出海前跳过安全检查是绝不可能的。"
+      }
+    ]
+  },
+  {
+    "slug": "cur-heart-love",
+    "title": "发自热爱与珍视的亲切、友谊与赞美",
+    "root": "amare / *lewbʰ- (love / friend / amity)",
+    "originLanguage": "拉丁语与古英语 Latin / Old English",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "爱、亲善、信任（to love / dear / belief）",
+    "coreImage": "温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意",
+    "story": "英语里的“爱与信赖”有两条迷人的源流：拉丁语 amare（爱）生出了 amateur（业余爱好者——原本意思是“因为热爱而做、不图报酬的人”！）、amiable（和蔼可亲的）以及反义词 enemy（in- 非 + amicus 朋友）；日耳曼语 *lewbʰ-（喜爱、珍视）则长出 love（爱）、lovely（可爱的）、believe（相信——字面是“把某事视作珍爱可信之物”！）、belief（信念），以及由 *frijōną（爱）生出的 friend（朋友）与 free（自由的——原本指“家里珍爱的亲人，而非奴仆”）！",
+    "words": [
+      {
+        "word": "free",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "left",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "love",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "enemy",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "leave",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "lover",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 amare）",
+        "literal": "amare → 爱、亲善、信任",
+        "branch": "核心衍生",
+        "connection": "出自「amare / *lewbʰ- (love / friend / amity)（爱、亲善、信任（to love / dear / belief））」词族的高频衍生词，共享「温暖相伴的挚友、出于热爱的业余玩家、深信不疑的心意」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "belief",
+      "freely",
+      "friend",
+      "lovely",
+      "believe",
+      "freedom",
+      "friendly",
+      "boyfriend",
+      "friendship",
+      "girlfriend",
+      "unfriendly",
+      "loving",
+      "amateur",
+      "amiable",
+      "beloved",
+      "leftover",
+      "believable",
+      "unbelievable"
+    ],
+    "phrases": [
+      {
+        "phrase": "fall in love with",
+        "meaning": "爱上……",
+        "origin": "像落入温暖怀抱般生出由衷的喜爱（love）",
+        "example": "Once you see word constellations, you will fall in love with English.",
+        "exampleZh": "一旦看见单词星图，你就会爱上英语。"
+      }
+    ]
+  },
+  {
+    "slug": "leg-law-word",
+    "title": "用语言与契约写下的公正与秩序",
+    "root": "jus / jur- & lex (just / judge / law)",
+    "originLanguage": "拉丁语与古诺尔斯语 Latin / Old Norse",
+    "category": "拉丁源头",
+    "coreMeaning": "公正、法则、誓言（right / law / oath）",
+    "coreImage": "水平平衡的天平、公开立下的誓言、调整到恰到好处的校准",
+    "story": "拉丁语 jus（公正、法律）撑起了现代法治与公平的核心词群：公平合理就是 just（公正的、恰好）与 justice（正义）；把偏差“调到公正恰当”（ad- + just）是 adjust（调整、适应）；给出正当理由证明合理（just + facere）叫 justify（证明合理）；法庭上“宣告公正”（jus + dicere）的人是 judge（法官、判断）；发誓公正裁判的众人是 jury（陪审团）；破坏公正造成伤害是 injure（伤害）；而古诺尔斯语 lagu（“放定下来的规矩”）则成了最常用的 law（法律）！",
+    "words": [
+      {
+        "word": "law",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "just",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "adjust",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "injure",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "injury",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "lawyer",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 jus）",
+        "literal": "jus → 公正、法则、誓言",
+        "branch": "核心衍生",
+        "connection": "出自「jus / jur- & lex (just / judge / law)（公正、法则、誓言（right / law / oath））」词族的高频衍生词，共享「水平平衡的天平、公开立下的誓言、调整到恰到好处的校准」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "injured",
+      "justice",
+      "jury",
+      "justly",
+      "lawful",
+      "outlaw",
+      "unjust",
+      "conjure",
+      "perjury",
+      "rearrange",
+      "adjustment"
+    ],
+    "phrases": [
+      {
+        "phrase": "adjust to",
+        "meaning": "适应；调整以契合",
+        "origin": "ad-just（调准到恰当平衡的状态）",
+        "example": "Eyes quickly adjust to the dark starlight of the observatory.",
+        "exampleZh": "眼睛很快就会适应天文台的暗夜星光。"
+      }
+    ]
+  },
+  {
+    "slug": "tempus-time",
+    "title": "应时而动的季节、脾气与当代脉搏",
+    "root": "tempus / tempor- (time / tide)",
+    "originLanguage": "拉丁语与古英语 Latin / Old English",
+    "category": "拉丁源头",
+    "coreMeaning": "时间、时节、调和度（time / season / proper measure）",
+    "coreImage": "节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候",
+    "story": "拉丁语 tempus（时间、时节）与希腊语 chronos 并肩构成英语的时间双核！只持续“一时”（tempor-）的安排叫 temporary（临时的）；和你在“同一时代”（con- + tempor）的人与艺术是 contemporary（当代的）；音乐快慢的拍速叫 tempo；古人觉得冷热干湿按时节调和得好不好决定了人的性情，于是长出了 temperature（温度）、temper（脾气、调和）与 temperate（温带的）；而古英语原生词 time（时间）与 tide（潮汐——原本就是“按时而至的时刻”）也与它隔空呼应！",
+    "words": [
+      {
+        "word": "tidy",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "time",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "meanwhile",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "sometimes",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "temporary",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "timetable",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 tempus）",
+        "literal": "tempus → 时间、时节、调和度",
+        "branch": "核心衍生",
+        "connection": "出自「tempus / tempor- (time / tide)（时间、时节、调和度（time / season / proper measure））」词族的高频衍生词，共享「节拍器摇摆的律动、暂住一季的帐篷、冷暖相宜的体温与气候」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "temperature",
+      "temporarily",
+      "contemporary",
+      "tide",
+      "tempo",
+      "timer",
+      "temper",
+      "timely",
+      "tempest",
+      "lifetime",
+      "meantime",
+      "overtime",
+      "temporal",
+      "full-time",
+      "part-time",
+      "temperate",
+      "temperament",
+      "extemporaneous"
+    ],
+    "phrases": [
+      {
+        "phrase": "in time",
+        "meaning": "及时；终究",
+        "origin": "踩在恰当的时间点（time）之内抵达",
+        "example": "We reached the pier just in time to catch the sunset ferry.",
+        "exampleZh": "我们正好及时赶到码头，搭上了日落渡轮。"
+      },
+      {
+        "phrase": "at the same time",
+        "meaning": "同时；与此同时",
+        "origin": "落在同一时刻（time）并行发生",
+        "example": "Learning roots builds vocabulary and curiosity at the same time.",
+        "exampleZh": "学词根能同时增长词汇量与好奇心。"
+      }
+    ]
+  },
+  {
+    "slug": "loc-place",
+    "title": "在广袤大地上标定出的本土与坐标",
+    "root": "locus / loc- (local / allow / couch)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "地点、场所、安置（place / spot）",
+    "coreImage": "地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位",
+    "story": "拉丁语 locus 指具体的一方“地点”。就在身边的街坊风物叫 local（本地的）；地图上精确标出的坐标是 location（位置）与 locate（定位）；把经费或时间“分派到具体位置”（ad- + locate）叫 allocate（分配）；骨头错位或搬家换地方叫 dislocate / relocate；而铁轨上自己能“移动位置”（loco + motive）的火车头，就是 locomotive！",
+    "words": [
+      {
+        "word": "local",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "locate",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "locally",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "location",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "couch",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "allocate",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 locus）",
+        "literal": "locus → 地点、场所、安置",
+        "branch": "核心衍生",
+        "connection": "出自「locus / loc- (local / allow / couch)（地点、场所、安置（place / spot））」词族的高频衍生词，共享「地图上落下的坐标图钉、充满烟火气的本地街区、把资源精准拨付到位」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "locality",
+      "relocate",
+      "dislocate",
+      "allocation"
+    ],
+    "phrases": [
+      {
+        "phrase": "be located in",
+        "meaning": "位于；坐落在",
+        "origin": "locus（坐标地点）→ 精准标定在地图某处",
+        "example": "The historic observatory is located on a quiet green hilltop.",
+        "exampleZh": "这座历史悠久的天文台坐落在一座宁静的翠绿山顶上。"
+      }
+    ]
+  },
+  {
+    "slug": "mag-great",
+    "title": "不断壮大延伸的宏伟、大师与多数",
+    "root": "magnus / *meǵh₂- (major / master / much)",
+    "originLanguage": "拉丁语、古希腊语与古英语 PIE",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "大、宏伟、更多（great / large / more）",
+    "coreImage": "放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师",
+    "story": "原始印欧语 *meǵh₂-（伟大、宏大）在三大语源里都枝繁叶茂！拉丁语 magnus 生出 magnify（放大）、magnitude（星等、量级）、magnificent（宏伟的），它的比较级 major 与最高级 maximus 则生出 major（主要的、专业）、majority（大多数）、maximum（最大值）、master（大师、掌握）与 mayor（市长）！古希腊语 megas 造出 mega-（巨大）；古英语本土则是每天离不了的 much（许多）、more（更多）与 most（最多）！",
+    "words": [
+      {
+        "word": "mr",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "more",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "most",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "much",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "major",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "mayor",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 magnus）",
+        "literal": "magnus → 大、宏伟、更多",
+        "branch": "核心衍生",
+        "connection": "出自「magnus / *meǵh₂- (major / master / much)（大、宏伟、更多（great / large / more））」词族的高频衍生词，共享「放大微末的放大镜、气势恢宏的穹顶建筑、技艺精湛的大师」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "almost",
+      "master",
+      "mostly",
+      "maximum",
+      "majority",
+      "moreover",
+      "mister",
+      "utmost",
+      "magnify",
+      "majesty",
+      "mastery",
+      "majestic",
+      "maximize",
+      "mistress",
+      "magnitude",
+      "masterpiece"
+    ],
+    "phrases": [
+      {
+        "phrase": "for the most part",
+        "meaning": "在很大程度上；多半",
+        "origin": "占据了最大（most）的那一份（part）",
+        "example": "For the most part, everyday English grammar stays wonderfully simple.",
+        "exampleZh": "在很大程度上，日常英语语法保持着令人愉悦的简洁。"
+      }
+    ]
+  },
+  {
+    "slug": "min-small",
+    "title": "微末精细里藏着的分钟、菜单与减法",
+    "root": "minor / min- (minute / menu / minus)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "小、细微、减少（small / less）",
+    "coreImage": "切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度",
+    "story": "拉丁语 minor（较小）与 minus（更少）恰恰和 magnus 构成“大小”镜像！把一小时切分成的“第一等细小份”（pars minuta prima）就是 minute（分钟；读 /maɪˈnjuːt/ 时仍保留原意“微小的”！）；餐厅里详细列出每道菜的“细目清单”经法语成了 menu（菜单）！较小的部分是 minor / minority（少数）；降到最低限度是 minimum / minimize；做减法是 minus；而原本谦称为“卑微办事人”的 minister，竟然演变成了国家“部长”与管理 administration！",
+    "words": [
+      {
+        "word": "menu",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "minor",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "minute",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "minimum",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "minister",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "ministry",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 minor）",
+        "literal": "minor → 小、细微、减少",
+        "branch": "核心衍生",
+        "connection": "出自「minor / min- (minute / menu / minus)（小、细微、减少（small / less））」词族的高频衍生词，共享「切成六十小格的一分钟、小而精的菜品清单、慢慢减小的刻度」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "minority",
+      "mini",
+      "minus",
+      "minimal",
+      "diminish",
+      "minimize",
+      "miniature",
+      "administer",
+      "administrator",
+      "administration",
+      "administrative"
+    ],
+    "phrases": [
+      {
+        "phrase": "at the last minute",
+        "meaning": "在最后一刻",
+        "origin": "minute（小时切分出的细小一格）→ 紧贴截止前最后一格时间",
+        "example": "We spotted a clever shortcut at the very last minute.",
+        "exampleZh": "我们在最后一刻发现了一条巧妙的捷径。"
+      }
+    ]
+  },
+  {
+    "slug": "volv-roll",
+    "title": "一圈圈向前翻滚的演化、书卷与革命",
+    "root": "volvere / volut- (roll / evolve / volume)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "滚动、卷起、旋转展开（to roll / to turn around）",
+    "coreImage": "徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革",
+    "story": "拉丁语 volvere（过去分词 volutus）描绘“缓缓卷动、展开”。古罗马人把长条羊皮纸卷成圆筒读完一册，这卷书就叫 volume（书卷、体积、音量）！把紧卷的蓝图一点点“向外展开”（e- + volve），正是达尔文笔下的 evolve / evolution（进化、演变）；把人“卷进事件里”（in- + volve）叫 involve（涉及、参与）；行星围着太阳一圈圈“回转”（re- + volve）是 revolve（旋转），而社会彻底转了一圈焕然一新便是 revolution（革命）！",
+    "words": [
+      {
+        "word": "walk",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "volume",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "wallet",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "involve",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "revolution",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "involvement",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 volvere）",
+        "literal": "volvere → 滚动、卷起、旋转展开",
+        "branch": "核心衍生",
+        "connection": "出自「volvere / volut- (roll / evolve / volume)（滚动、卷起、旋转展开（to roll / to turn around））」词族的高频衍生词，共享「徐徐展开的古羊皮纸卷、物种历经亿年缓缓展开的演化、天翻地覆的旋转变革」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "vault",
+      "waltz",
+      "evolve",
+      "revolt",
+      "wallow",
+      "revolve",
+      "involved",
+      "revolver",
+      "evolution",
+      "voluminous",
+      "evolutionary",
+      "revolutionary"
+    ],
+    "phrases": [
+      {
+        "phrase": "be involved in",
+        "meaning": "参与其中；牵涉进",
+        "origin": "in-volvere（被卷进同一段画卷里）",
+        "example": "Over fifty volunteers were involved in planting the riverside forest.",
+        "exampleZh": "五十多名志愿者参与了滨河森林的种植工作。"
+      }
+    ]
+  },
+  {
+    "slug": "flu-flow",
+    "title": "如江河奔涌而下的流畅、影响与丰盈",
+    "root": "fluere / flux- (flow / float / fluid)",
+    "originLanguage": "拉丁语与古英语 PIE *bʰlew- / *plew-",
+    "category": "拉丁源头",
+    "coreMeaning": "流淌、漂浮、涌动（to flow / to float）",
+    "coreImage": "顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响",
+    "story": "拉丁语 fluere（流动）与英语原生词 flow / flood / float 描绘了最柔韧的自然之力！像溪水般自由流动的液体叫 fluid（流体）；说外语如行云流水不卡顿是 fluent（流利的）；古人相信星辰会向人间“流入”（in- + fluence）一种无形力量，由此诞生了 influence（影响）与“流感” influenza（简称 flu！）——古人以为流行病是星象影响流下来的！而财富与资源满得“向外流淌”就是 affluent（富裕的）！",
+    "words": [
+      {
+        "word": "flu",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "fly",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "flow",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "float",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "flood",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "flight",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 fluere）",
+        "literal": "fluere → 流淌、漂浮、涌动",
+        "branch": "核心衍生",
+        "connection": "出自「fluere / flux- (flow / float / fluid)（流淌、漂浮、涌动（to flow / to float））」词族的高频衍生词，共享「顺滑淌过鹅卵石的清泉、如流水般脱口而出的流利外语、悄然浸润人心的影响」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "influence",
+      "flee",
+      "flux",
+      "fleet",
+      "fluid",
+      "flush",
+      "fluent",
+      "influx",
+      "fluency",
+      "affluent",
+      "effluent",
+      "overflow",
+      "fluctuate",
+      "influenza",
+      "confluence",
+      "fluctuation",
+      "influential",
+      "superfluous"
+    ],
+    "phrases": [
+      {
+        "phrase": "go with the flow",
+        "meaning": "顺其自然；随机应变",
+        "origin": "顺着水流（flow）的方向自在前行",
+        "example": "When rain changed our picnic plans, we just went with the flow.",
+        "exampleZh": "下雨打乱了野餐计划时，我们就顺其自然改变了安排。"
+      }
+    ]
+  },
+  {
+    "slug": "clar-clear",
+    "title": "拨开云雾后清澈响亮的宣言与澄明",
+    "root": "clarus / clar- (clear / claim / call)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "清晰、明亮、响亮宣告（clear / bright / loud）",
+    "coreImage": "雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告",
+    "story": "拉丁语 clarus 既形容声音“清亮”，也形容光线“澄明”。它经法语直接成了日常高频词 clear（清晰的、清除）；把含糊之处“弄得清澈明白”（clar + facere）是 clarify（澄清）；面向众人“响亮清楚地宣告”（de- + clare）就是 declare（宣布、申报）；而与之呼应的 clamare（呼喊）更生出了 claim（声称）、exclaim（惊呼）与 acclaim（赞誉）！",
+    "words": [
+      {
+        "word": "claim",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "clear",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "clearly",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "declare",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "acclaim",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "clarify",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 clarus）",
+        "literal": "clarus → 清晰、明亮、响亮宣告",
+        "branch": "核心衍生",
+        "connection": "出自「clarus / clar- (clear / claim / call)（清晰、明亮、响亮宣告（clear / bright / loud））」词族的高频衍生词，共享「雨后透亮的天空、把疑团拨云见日的澄清、响亮庄严的宣告」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "clarity",
+      "exclaim",
+      "reclaim",
+      "unclear",
+      "clearing",
+      "disclaim",
+      "proclaim",
+      "clearance",
+      "declaration",
+      "exclamation",
+      "clarification"
+    ],
+    "phrases": [
+      {
+        "phrase": "make it clear",
+        "meaning": "讲清楚；明确表示",
+        "origin": "让意思像澄明晴空（clear）一样不留迷雾",
+        "example": "The diagram made it clear why five seemingly different words share one root.",
+        "exampleZh": "这张图把五个看似不同的词为何共享同一词根讲得一清二楚。"
+      }
+    ]
+  },
+  {
+    "slug": "nov-new",
+    "title": "破土而出的新奇、小说与创新浪潮",
+    "root": "novus / *néwos (new / novel / renew)",
+    "originLanguage": "拉丁语与古英语 PIE *néwos",
+    "category": "古诺尔斯与日耳曼",
+    "coreMeaning": "新的、前所未见的（new / fresh）",
+    "coreImage": "刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新",
+    "story": "原始印欧语 *néwos（新）是跨越千年的鲜活词根：古英语本土支系是 new（新的）、newly（新近）、renew（更新、续借）以及每天阅读的 news（新闻——就是“新事物们”！）；拉丁支系则是 novel（新颖的；16 世纪人们把这种“讲新鲜世俗故事”的新体裁称作小说 novel！）、novice（新手）、innovate（创新——把“新”带进内部）与 renovate（翻新修缮）！",
+    "words": [
+      {
+        "word": "new",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "news",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "newly",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "novel",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "newspaper",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "renew",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 novus）",
+        "literal": "novus → 新的、前所未见的",
+        "branch": "核心衍生",
+        "connection": "出自「novus / *néwos (new / novel / renew)（新的、前所未见的（new / fresh））」词族的高频衍生词，共享「刚出炉的新鲜消息、讲述新鲜故事的长篇小说、把旧思路翻新的创新」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "novice",
+      "novelty",
+      "renewal",
+      "innovate",
+      "newcomer",
+      "novelist",
+      "renovate",
+      "renewable",
+      "innovation",
+      "innovative",
+      "newsletter",
+      "renovation"
+    ],
+    "phrases": [
+      {
+        "phrase": "brand new",
+        "meaning": "崭新的；全新的",
+        "origin": "原本指刚从炉火（brand 火焰）里锻造出炉般滚烫崭新（new）",
+        "example": "She opened a brand new sketchbook for the coastal trip.",
+        "exampleZh": "她为这次海滨之行翻开了一本崭新的速写本。"
+      }
+    ]
+  },
+  {
+    "slug": "sol-alone-sun",
+    "title": "独一无二的孤星、太阳与稳固大地",
+    "root": "solus / solidus / *sóh₂wl̥ (solo / solid / sun)",
+    "originLanguage": "拉丁语与古英语 Latin / PIE",
+    "category": "拉丁源头",
+    "coreMeaning": "唯一、太阳、坚实完整（alone / sun / whole solid）",
+    "coreImage": "舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石",
+    "story": "英语里有两个迷人而紧密交织的拉丁家族：solus（独自、唯一）生出了 solo（独奏）、sole（唯一的）、solitary（独处的）、isolate（孤立——原意是把人放到孤岛 insula 上！）；而太阳 sol（与古英语 sun 同源 PIE *sóh₂wl̥）生出了 solar（太阳能的）与 parasol（遮阳伞）；还有源自“完整坚实”（*solh₂-，同源 Greek holos）的 solid（坚固的、固体）、consolidate（巩固）与 soldier（士兵——原本指领取金币 solidus 的军士）！",
+    "words": [
+      {
+        "word": "sun",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "solid",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "south",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "sunday",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "soldier",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "southern",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 solus）",
+        "literal": "solus → 唯一、太阳、坚实完整",
+        "branch": "核心衍生",
+        "connection": "出自「solus / solidus / *sóh₂wl̥ (solo / solid / sun)（唯一、太阳、坚实完整（alone / sun / whole solid））」词族的高频衍生词，共享「舞台聚光灯下的独奏、温暖普照的太阳、牢不可破的坚实基石」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "sole",
+      "solo",
+      "solar",
+      "sunny",
+      "solely",
+      "console",
+      "isolate",
+      "sunrise",
+      "desolate",
+      "isolated",
+      "solidify",
+      "solitary",
+      "solitude",
+      "sunshine",
+      "isolation",
+      "sunflower",
+      "solidarity",
+      "consolidate"
+    ],
+    "phrases": [
+      {
+        "phrase": "solar system",
+        "meaning": "太阳系",
+        "origin": "拉丁 sol（太阳）+ 希腊 systema（站立组合在一起的整体）",
+        "example": "Models of the solar system make planetary orbits easy to picture.",
+        "exampleZh": "太阳系模型让行星轨道变得一目了然。"
+      }
+    ]
+  },
+  {
+    "slug": "terr-earth",
+    "title": "脚下厚实土地撑起的领土、露台与地中海",
+    "root": "terra / terr- (PIE *ters- dry)",
+    "originLanguage": "拉丁语 Latin",
+    "category": "拉丁源头",
+    "coreMeaning": "干燥陆地、大地、泥土（dry land / earth）",
+    "coreImage": "层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土",
+    "story": "拉丁语 terra 源自原始印欧语 *ters-（干燥——相对海洋的“干爽陆地”，竟与英语渴了 thirst 和烤面包 toast 远古同源！）。一方管辖的大地叫 territory（领土、领域）；依山顺势修成平地的露台与梯田叫 terrace（露台）；地貌地形是 terrain；被欧亚非三大块陆地夹在“正中间”（medi- 中间 + terra 陆地）的海，正是 Mediterranean（地中海）；而我们整个图鉴的主色调之一“赤陶土”，就是意大利语 terracotta（烤熟的泥土）！",
+    "words": [
+      {
+        "word": "thirsty",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "inter",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "toast",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "thirst",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "terrace",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "terrain",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 terra）",
+        "literal": "terra → 干燥陆地、大地、泥土",
+        "branch": "核心衍生",
+        "connection": "出自「terra / terr- (PIE *ters- dry)（干燥陆地、大地、泥土（dry land / earth））」词族的高频衍生词，共享「层层叠叠的阳光露台、被陆地环抱的地中海、温暖质朴的赤陶土」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "territory",
+      "terrestrial",
+      "territorial",
+      "subterranean",
+      "mediterranean"
+    ],
+    "phrases": [
+      {
+        "phrase": "down to earth",
+        "meaning": "脚踏实地的；务实的",
+        "origin": "稳稳踩在泥土大地（earth / terra）上，不浮在半空",
+        "example": "Despite winning three awards, the architect stayed warm and down to earth.",
+        "exampleZh": "尽管拿了三项大奖，这位建筑师依然热情务实。"
+      }
+    ]
+  },
+  {
+    "slug": "aqua-water",
+    "title": "澄澈流淌的水族箱、海洋与岛屿",
+    "root": "aqua / mar- / hydr- (water / sea)",
+    "originLanguage": "拉丁语、古希腊语与古英语 PIE",
+    "category": "拉丁源头",
+    "coreMeaning": "水、河流、海洋（water / sea）",
+    "coreImage": "碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电",
+    "story": "水是生命与词汇的源泉：拉丁语 aqua 生出 aquarium（水族馆）、aquatic（水生的）与 aquamarine（海蓝宝石）；拉丁语 mare（海洋）生出 marine（海洋的）、submarine（潜水艇——在水面下方）与 maritime（海事的）；古希腊语 hydōr（水，与英语原生词 water、wet、winter 竟出自同一印欧词根 *wódr̥！）造出了 hydrogen（氢——生水之素）、hydrate（补水）与 dehydrate（脱水）！",
+    "words": [
+      {
+        "word": "wet",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "wash",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "wave",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "water",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "winter",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "underwater",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 aqua）",
+        "literal": "aqua → 水、河流、海洋",
+        "branch": "核心衍生",
+        "connection": "出自「aqua / mar- / hydr- (water / sea)（水、河流、海洋（water / sea））」词族的高频衍生词，共享「碧蓝透亮的水族馆、随潮汐起伏的大海、水车带动的洁净水电」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "marsh",
+      "otter",
+      "marine",
+      "aquatic",
+      "hydrate",
+      "mariner",
+      "mermaid",
+      "aquarium",
+      "maritime",
+      "dehydrate",
+      "hydraulic",
+      "submarine",
+      "waterfall",
+      "waterproof"
+    ],
+    "phrases": [
+      {
+        "phrase": "in hot water",
+        "meaning": "陷入麻烦；处境窘迫",
+        "origin": "掉进滚烫的水里，生动比喻遇上棘手处境",
+        "example": "Forgetting to back up the files nearly landed us in hot water.",
+        "exampleZh": "忘记备份文件差点让我们陷入大麻烦。"
+      }
+    ]
+  },
+  {
+    "slug": "work-erg",
+    "title": "挥洒汗水创造的能量、机构与作品",
+    "root": "ergon / *wérǵom (work / energy / organ)",
+    "originLanguage": "古希腊语与古英语 PIE *wérǵom",
+    "category": "古希腊源头",
+    "coreMeaning": "劳作、能量、运作器官（work / deed / energy）",
+    "coreImage": "奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品",
+    "story": "原始印欧语 *wérǵom（劳作、作为）在英语本土长出最朴实的 work（工作、作品）与 wrought（锻造的）；在古希腊语里变成 ergon，由此爆发出一组现代高频大词：蕴藏在内部的做功能力（en- 在内 + erg）就是 energy（能量、精力）！身体里各司其职“干活的部件”叫 organ（器官、风琴），进而衍生出 organic（有机的）、organism（生物体）与 organize（组织、整理）；连外科医生“靠双手工作”（kheir 手 + ergon 工作）的手术，也叫 surgery！",
+    "words": [
+      {
+        "word": "work",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "organ",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "energy",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "worker",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "network",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "working",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 ergon）",
+        "literal": "ergon → 劳作、能量、运作器官",
+        "branch": "核心衍生",
+        "connection": "出自「ergon / *wérǵom (work / energy / organ)（劳作、能量、运作器官（work / deed / energy））」词族的高频衍生词，共享「奔涌不息的能量波、彼此配合运转的器官与组织、工匠手下诞生的作品」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "homework",
+      "organize",
+      "organized",
+      "organization",
+      "allergy",
+      "artwork",
+      "organic",
+      "workout",
+      "allergic",
+      "organise",
+      "organism",
+      "overwork",
+      "teamwork",
+      "workshop",
+      "energetic",
+      "housework",
+      "organizer",
+      "paperwork",
+      "workforce",
+      "workplace",
+      "organisation"
+    ],
+    "phrases": [
+      {
+        "phrase": "work out",
+        "meaning": "锻炼身体；顺利解决；算出结果",
+        "origin": "通过持续用力做工（work）把难题或体能“打磨出来”（out）",
+        "example": "Don’t worry—even tangled schedules usually work out in the end.",
+        "exampleZh": "别担心——哪怕再乱的日程最后通常也能理顺解决。"
+      }
+    ]
+  },
+  {
+    "slug": "auto-self",
+    "title": "自己驱动前行的汽车、自主与真挚",
+    "root": "autos (auto- / authentic)",
+    "originLanguage": "古希腊语 Ancient Greek",
+    "category": "古希腊源头",
+    "coreMeaning": "自己、自主、亲手（self / same）",
+    "coreImage": "无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真",
+    "story": "古希腊语 autos 就是“自己”。无需马匹拉动、“自己会移动”（auto + mobile）的交通工具叫 automobile（汽车，简称 auto）；能按程序“自己运转”的装置是 automatic（自动的）；自己为自己制定法则（auto + nomos）的独立空间是 autonomy（自主权）；亲笔写下自己一生的书叫 autobiography（自传）；而“由本人亲手造就、绝非仿冒”的真品，正是 authentic（真正的、地道的）！",
+    "words": [
+      {
+        "word": "automatic",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "automatically",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "auto",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "automate",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "autonomy",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      },
+      {
+        "word": "authentic",
+        "partOfSpeech": "core",
+        "meaning": "同源高频词（源自 autos (auto-）",
+        "literal": "autos (auto- → 自己、自主、亲手",
+        "branch": "核心衍生",
+        "connection": "出自「autos (auto- / authentic)（自己、自主、亲手（self / same））」词族的高频衍生词，共享「无需马匹自己奔跑的汽车、自动运行的机械、货真价实亲手打造的本真」的底层意象。",
+        "example": "",
+        "exampleZh": "",
+        "imageUrl": ""
+      }
+    ],
+    "extendedWords": [
+      "automation",
+      "autonomous",
+      "authenticity"
+    ],
+    "phrases": [
+      {
+        "phrase": "on autopilot",
+        "meaning": "处于习惯性自动模式；下意识地做",
+        "origin": "auto-（自己）+ pilot（领航员）→ 像飞机自动驾驶仪一样顺手进行",
+        "example": "After months on the same commute, he cycled home almost on autopilot.",
+        "exampleZh": "走惯了同一条通勤路几个月后，他几乎靠肌肉记忆就能骑车回家。"
       }
     ]
   }

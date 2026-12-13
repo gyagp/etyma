@@ -1,12 +1,12 @@
 import { escapeHtml, ICONS } from './icons.js';
 
-const VIEW_W = 1180;
-const VIEW_H = 780;
+const VIEW_W = 1360;
+const VIEW_H = 880;
 const CX = VIEW_W / 2;
 const CY = VIEW_H / 2 + 8;
 
-const DOMAIN_RX = 365;
-const DOMAIN_RY = 224;
+const DOMAIN_RX = 425;
+const DOMAIN_RY = 258;
 
 function rad(deg) {
   return (deg * Math.PI) / 180;
@@ -18,15 +18,18 @@ function normWord(w) {
     .toLowerCase();
 }
 
-function shortRootLabel(root) {
+export function shortRootLabel(root) {
   return String(root || '')
     .split('/')[0]
     .replace(/\(.*?\)/g, '')
     .trim();
 }
 
-// Deterministic background starfield so the night sky stays stable across renders
-function buildStarfield(count = 115, w = VIEW_W, h = VIEW_H, seedInit = 42071) {
+export function getFamilyTotalWordCount(family) {
+  return (family.words?.length || 0) + (family.extendedWords?.length || 0);
+}
+
+function buildStarfield(count, w, h, seedInit) {
   let seed = seedInit;
   const next = () => {
     seed = (seed * 1664525 + 1013904223) >>> 0;
@@ -37,7 +40,7 @@ function buildStarfield(count = 115, w = VIEW_W, h = VIEW_H, seedInit = 42071) {
     const x = Math.round(next() * w * 10) / 10;
     const y = Math.round(next() * h * 10) / 10;
     const r = (0.55 + next() * 1.45).toFixed(2);
-    const o = (0.14 + next() * 0.58).toFixed(2);
+    const o = (0.14 + next() * 0.56).toFixed(2);
     const delay = (next() * 5).toFixed(2);
     const twinkle = i % 4 === 0;
     stars.push({ x, y, r, o, delay, twinkle });
@@ -45,15 +48,34 @@ function buildStarfield(count = 115, w = VIEW_W, h = VIEW_H, seedInit = 42071) {
   return stars;
 }
 
-const STARFIELD = buildStarfield(115, VIEW_W, VIEW_H, 42071);
-const WORD_STARFIELD = buildStarfield(95, 1080, 660, 91307);
-const FAMILY_STARFIELD = buildStarfield(75, 1040, 560, 77123);
+const STARFIELD = buildStarfield(140, VIEW_W, VIEW_H, 42071);
+const WORD_STARFIELD = buildStarfield(110, 1200, 740, 91307);
+const FAMILY_STARFIELD = buildStarfield(75, 1080, 580, 77123);
 
+// Indexes BOTH featured illustrated words and extended cognate words
 export function buildWordIndex(families) {
   const map = new Map();
   for (const family of families) {
-    for (const item of family.words) {
-      map.set(normWord(item.word), { family, item });
+    for (const item of family.words || []) {
+      map.set(normWord(item.word), { family, item, featured: true });
+    }
+    for (const ext of family.extendedWords || []) {
+      const k = normWord(ext);
+      if (!map.has(k)) {
+        map.set(k, {
+          family,
+          featured: false,
+          item: {
+            word: ext,
+            partOfSpeech: '同源衍生',
+            meaning: `源自 ${shortRootLabel(family.root)}（${family.coreMeaning.split('（')[0]}）`,
+            literal: `${shortRootLabel(family.root)} → ${family.coreMeaning}`,
+            branch: '同源家族',
+            connection: `属于「${family.root}」词族的高频同源成员，共享「${family.coreImage}」的底层画面。`,
+            imageUrl: family.words?.[0]?.imageUrl || '',
+          },
+        });
+      }
     }
   }
   return map;
@@ -72,7 +94,10 @@ export function getWordLinksForWord(atlas, word) {
 
 export function getWordLinksForFamily(atlas, family) {
   if (!atlas?.wordLinks || !family) return [];
-  const set = new Set(family.words.map((w) => normWord(w.word)));
+  const set = new Set([
+    ...(family.words || []).map((w) => normWord(w.word)),
+    ...(family.extendedWords || []).map((w) => normWord(w)),
+  ]);
   return atlas.wordLinks.filter(
     (l) => set.has(normWord(l.from)) || set.has(normWord(l.to)),
   );
@@ -89,18 +114,19 @@ export function computeAtlasLayout(atlas, families) {
     const dcx = CX + Math.cos(baseAngle) * DOMAIN_RX;
     const dcy = CY + Math.sin(baseAngle) * DOMAIN_RY;
 
-    const lx = CX + Math.cos(baseAngle) * (DOMAIN_RX + 118);
-    const ly = CY + Math.sin(baseAngle) * (DOMAIN_RY + 106);
+    const lx = CX + Math.cos(baseAngle) * (DOMAIN_RX + 158);
+    const ly = CY + Math.sin(baseAngle) * (DOMAIN_RY + 132);
 
     domainCenters.push({
       ...domain,
       cx: dcx,
       cy: dcy,
-      lx: Math.max(106, Math.min(VIEW_W - 106, lx)),
-      ly: Math.max(36, Math.min(VIEW_H - 28, ly)),
+      lx: Math.max(115, Math.min(VIEW_W - 115, lx)),
+      ly: Math.max(36, Math.min(VIEW_H - 26, ly)),
     });
 
     const n = domain.slugs.length;
+    // Arrange 12..25 roots per domain into concentric clean rings (1 -> 5 -> remaining)
     domain.slugs.forEach((slug, idx) => {
       const family = familyBySlug.get(slug);
       if (!family) return;
@@ -108,44 +134,25 @@ export function computeAtlasLayout(atlas, families) {
 
       let x = dcx;
       let y = dcy;
-      if (n <= 6) {
-        const a = baseAngle + (idx / n) * Math.PI * 2 + 0.35;
-        const r = 76 + (idx % 2 === 0 ? 12 : -6);
-        x = dcx + Math.cos(a) * (r * 1.15);
-        y = dcy + Math.sin(a) * (r * 0.86);
-      } else if (n <= 10) {
-        const innerCount = Math.min(3, Math.floor(n / 3));
-        const outerCount = n - innerCount;
-        if (idx < innerCount) {
-          const a = baseAngle + (idx / innerCount) * Math.PI * 2 + 0.3;
-          x = dcx + Math.cos(a) * 44;
-          y = dcy + Math.sin(a) * 32;
-        } else {
-          const j = idx - innerCount;
-          const a = baseAngle + (j / outerCount) * Math.PI * 2 + 0.15;
-          const r = 92 + (j % 2 === 0 ? 10 : -4);
-          x = dcx + Math.cos(a) * (r * 1.15);
-          y = dcy + Math.sin(a) * (r * 0.84);
-        }
+      if (idx === 0) {
+        x = dcx;
+        y = dcy;
+      } else if (idx <= 5) {
+        const ringN = Math.min(5, n - 1);
+        const a = baseAngle + ((idx - 1) / ringN) * Math.PI * 2 + 0.25;
+        x = dcx + Math.cos(a) * 68;
+        y = dcy + Math.sin(a) * 48;
       } else {
-        // Larger domains (11-16 roots): 4-node inner ring + outer staggered ring
-        const innerCount = 4;
-        const outerCount = n - innerCount;
-        if (idx < innerCount) {
-          const a = baseAngle + (idx / innerCount) * Math.PI * 2 + Math.PI / 4;
-          x = dcx + Math.cos(a) * 48;
-          y = dcy + Math.sin(a) * 36;
-        } else {
-          const j = idx - innerCount;
-          const a = baseAngle + (j / outerCount) * Math.PI * 2 + 0.12;
-          const r = 102 + (j % 2 === 0 ? 12 : -6);
-          x = dcx + Math.cos(a) * (r * 1.18);
-          y = dcy + Math.sin(a) * (r * 0.84);
-        }
+        const outerN = n - 6;
+        const j = idx - 6;
+        const a = baseAngle + (j / Math.max(1, outerN)) * Math.PI * 2 + 0.14;
+        const stagger = j % 2 === 0 ? 1.08 : 0.88;
+        x = dcx + Math.cos(a) * (138 * stagger);
+        y = dcy + Math.sin(a) * (94 * stagger);
       }
 
-      x = Math.max(54, Math.min(VIEW_W - 54, x));
-      y = Math.max(58, Math.min(VIEW_H - 52, y));
+      x = Math.max(58, Math.min(VIEW_W - 58, x));
+      y = Math.max(54, Math.min(VIEW_H - 48, y));
 
       nodes.set(slug, {
         slug,
@@ -154,6 +161,7 @@ export function computeAtlasLayout(atlas, families) {
         x,
         y,
         label: shortRootLabel(family.root),
+        wordTotal: getFamilyTotalWordCount(family),
         degree: 0,
       });
     });
@@ -175,7 +183,7 @@ function linkCurvePath(a, b, cx = CX, cy = CY) {
   const dx = b.x - a.x;
   const dy = b.y - a.y;
   const dist = Math.hypot(dx, dy) || 1;
-  const pull = Math.min(0.28, 95 / (dist + 180));
+  const pull = Math.min(0.28, 105 / (dist + 180));
   const qx = mx + (cx - mx) * pull;
   const qy = my + (cy - my) * pull;
   return `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q ${qx.toFixed(1)} ${qy.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
@@ -191,8 +199,20 @@ export function getLinksForSlug(atlas, slug) {
     }));
 }
 
+function computeViewBox({ baseW, baseH, zoom, focusPoint }) {
+  const z = Math.max(1, Math.min(2.6, zoom || 1));
+  if (z <= 1.01) return `0 0 ${baseW} ${baseH}`;
+  const vw = baseW / z;
+  const vh = baseH / z;
+  const fx = focusPoint ? focusPoint.x : baseW / 2;
+  const fy = focusPoint ? focusPoint.y : baseH / 2;
+  const vx = Math.max(0, Math.min(baseW - vw, fx - vw / 2));
+  const vy = Math.max(0, Math.min(baseH - vh, fy - vh / 2));
+  return `${vx.toFixed(1)} ${vy.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`;
+}
+
 /* ============================================================================
-   Main Observatory: Dual-mode (Root Star Map <-> Word-to-Word Web)
+   Main Observatory with Clear Navigation HUD, Search Jump, Zoom & PIE Tracing
    ============================================================================ */
 export function renderStarMap({
   atlas,
@@ -203,13 +223,72 @@ export function renderStarMap({
   activeDomain,
   activeRelation,
   activeWordRelation = 'all',
+  activePieId = null,
   highlightPair,
+  mapZoom = 1,
+  mapSearch = '',
+  mapHistory = [],
   fullView = false,
 }) {
   if (!atlas || !families.length) return '';
 
-  const totalWords = families.reduce((sum, f) => sum + f.words.length, 0);
+  const totalUniqueWords = buildWordIndex(families).size;
   const wordLinksCount = atlas.wordLinks?.length || 0;
+  const { domainCenters, nodes } = computeAtlasLayout(atlas, families);
+  const selectedNode = selectedSlug ? nodes.get(selectedSlug) : null;
+  const activeDomainObj =
+    activeDomain !== 'all' ? atlas.domains.find((d) => d.id === activeDomain) : null;
+  const activePieObj = activePieId
+    ? (atlas.pieSuperRoots || []).find((p) => p.id === activePieId)
+    : null;
+
+  // Build live quick-jump matches when user types in the Star Map navigation bar
+  const q = normWord(mapSearch);
+  const searchMatches = [];
+  if (q.length >= 2) {
+    for (const f of families) {
+      const hitFeatured = (f.words || []).find((w) => normWord(w.word) === q);
+      const hitExt = (f.extendedWords || []).find((w) => normWord(w) === q);
+      if (hitFeatured || hitExt) {
+        searchMatches.push({
+          word: hitFeatured ? hitFeatured.word : hitExt,
+          slug: f.slug,
+          root: shortRootLabel(f.root),
+          coreMeaning: f.coreMeaning.split('（')[0],
+          exact: true,
+        });
+      }
+    }
+    if (searchMatches.length < 6) {
+      for (const f of families) {
+        if (searchMatches.length >= 7) break;
+        const already = searchMatches.some((m) => m.slug === f.slug);
+        if (already) continue;
+        const hay = [
+          f.root,
+          f.title,
+          f.coreMeaning,
+          ...(f.words || []).map((w) => w.word),
+          ...(f.extendedWords || []),
+        ]
+          .join(' ')
+          .toLowerCase();
+        if (hay.includes(q)) {
+          const matchedWord =
+            (f.words || []).find((w) => normWord(w.word).includes(q))?.word ||
+            (f.extendedWords || []).find((w) => normWord(w).includes(q)) ||
+            f.words[0]?.word;
+          searchMatches.push({
+            word: matchedWord,
+            slug: f.slug,
+            root: shortRootLabel(f.root),
+            coreMeaning: f.coreMeaning.split('（')[0],
+            exact: false,
+          });
+        }
+      }
+    }
+  }
 
   return `
     <section class="starmap-observatory ${fullView ? 'is-full' : ''}" aria-label="词源与单词关系星图">
@@ -217,7 +296,7 @@ export function renderStarMap({
         <div class="starmap-title-block">
           <div class="starmap-kicker-row">
             <span class="starmap-kicker">
-              ${ICONS.compass} ETYMOLOGY CONSTELLATION · 词源 × 单词双层星图
+              ${ICONS.compass} ETYMOLOGY CONSTELLATION · ${families.length} 词源 · ${totalUniqueWords.toLocaleString()} 常见同源词
             </span>
             <div class="starmap-mode-switch" role="tablist" aria-label="切换星图层级">
               <button
@@ -240,12 +319,12 @@ export function renderStarMap({
               </button>
             </div>
           </div>
-          <h2>${mode === 'words' ? '单词之间的隐藏关系星网' : '英语词源与卫星词关系星图'}</h2>
+          <h2>${mode === 'words' ? '单词之间的隐藏溯源关系网' : '英语词源与高频词汇关系星图'}</h2>
           <p>
             ${
               mode === 'words'
-                ? `把 <strong>双生同源词</strong>（如 chief × chef、shirt × skirt）、<strong>跨族构词拼合</strong>（如 manuscript × script、geography × geometry）与 <strong>意象跳变</strong>（如 cosmos × cosmetic、guest × hostile）织成一张可视化词网。`
-                : `将 ${families.length} 组词根、${totalWords} 个同源词按人类 6 大认知星域排布；点亮任意词根星辰，即可展开环绕它的<strong>同源单词卫星</strong>与跨词族引力连线。`
+                ? `把 <strong>双生同源词</strong>（chief × chef、shirt × skirt、rule × right）、<strong>跨族构词拼合</strong> 与 <strong>意象跳变</strong>（cosmos × cosmetic、cure × curious、love × believe）织成一眼看透的单词关系星网。`
+                : `用 <strong>6 大具身认知星域</strong>、<strong>${atlas.pieSuperRoots?.length || 8} 大原始印欧（PIE）超星系</strong> 与 <strong>${atlas.links.length} 条引力连线</strong>，把 <strong>${totalUniqueWords.toLocaleString()} 个英语常见词</strong> 收拢进同一片可导航星空。`
             }
           </p>
         </div>
@@ -257,6 +336,86 @@ export function renderStarMap({
         }
       </div>
 
+      <!-- Clear Star Map Navigation HUD: Search Jump + Breadcrumb Trail + Zoom Controls -->
+      <div class="starmap-nav-hud" aria-label="星图导航控制条">
+        <div class="starmap-nav-search-wrap">
+          <label class="starmap-nav-search">
+            ${ICONS.search}
+            <input
+              id="starmap-jump-input"
+              value="${escapeHtml(mapSearch)}"
+              placeholder="在星图中定位任意单词或词根（如 knowledge、president、believe…）"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            ${
+              mapSearch
+                ? `<button type="button" class="starmap-clear-search" data-action="clear-map-search" aria-label="清空星图定位">×</button>`
+                : ''
+            }
+          </label>
+          ${
+            searchMatches.length
+              ? `
+            <div class="starmap-jump-results" role="listbox" aria-label="星图定位建议">
+              ${searchMatches
+                .map(
+                  (m) => `
+                <button
+                  type="button"
+                  class="starmap-jump-item"
+                  data-jump-star-slug="${escapeHtml(m.slug)}"
+                  data-jump-star-word="${escapeHtml(m.word)}"
+                >
+                  <strong>${escapeHtml(m.word)}</strong>
+                  <span>→ 词根 ${escapeHtml(m.root)}（${escapeHtml(m.coreMeaning)}）</span>
+                </button>`,
+                )
+                .join('')}
+            </div>`
+              : q.length >= 2
+                ? `<div class="starmap-jump-results"><span class="starmap-jump-empty">当前星图暂未收录 “${escapeHtml(mapSearch)}”</span></div>`
+                : ''
+          }
+        </div>
+
+        <nav class="starmap-breadcrumb" aria-label="当前星图位置导航">
+          <button type="button" class="crumb-btn" data-action="reset-map-view">全星图</button>
+          ${
+            activePieObj
+              ? `<i>›</i><span class="crumb-active">PIE ${escapeHtml(activePieObj.pie)}（${escapeHtml(activePieObj.meaning)}）</span>`
+              : ''
+          }
+          ${
+            !activePieObj && activeDomainObj
+              ? `<i>›</i><button type="button" class="crumb-btn" data-map-domain="${escapeHtml(activeDomainObj.id)}">${escapeHtml(activeDomainObj.name)}</button>`
+              : ''
+          }
+          ${
+            selectedNode
+              ? `<i>›</i><button type="button" class="crumb-btn ${!selectedWord ? 'is-current' : ''}" data-map-node="${escapeHtml(selectedNode.slug)}">${escapeHtml(selectedNode.label)}</button>`
+              : ''
+          }
+          ${
+            selectedWord
+              ? `<i>›</i><span class="crumb-active">${escapeHtml(selectedWord)}</span>`
+              : ''
+          }
+        </nav>
+
+        <div class="starmap-zoom-controls" role="group" aria-label="星图缩放与导航">
+          ${
+            mapHistory.length > 1
+              ? `<button type="button" class="starmap-hud-btn" data-action="map-back" title="返回上一个查看的星辰">← 上一颗星</button>`
+              : ''
+          }
+          <button type="button" class="starmap-hud-btn" data-map-zoom="out" aria-label="缩小星图" title="缩小">${ICONS.zoomOut}</button>
+          <span class="starmap-zoom-readout">${Math.round((mapZoom || 1) * 100)}%</span>
+          <button type="button" class="starmap-hud-btn" data-map-zoom="in" aria-label="放大聚焦当前星辰" title="放大聚焦">${ICONS.zoomIn}</button>
+          <button type="button" class="starmap-hud-btn" data-action="reset-map-view" aria-label="重置全星图视角" title="重置视角">${ICONS.maximize} 重置</button>
+        </div>
+      </div>
+
       ${
         mode === 'words'
           ? renderWordNetworkBody({
@@ -264,15 +423,20 @@ export function renderStarMap({
               families,
               selectedWord,
               activeWordRelation,
+              mapZoom,
             })
           : renderRootConstellationBody({
               atlas,
               families,
-              selectedSlug,
+              domainCenters,
+              nodes,
+              selectedNode,
               selectedWord,
               activeDomain,
               activeRelation,
+              activePieObj,
               highlightPair,
+              mapZoom,
             })
       }
     </section>
@@ -287,7 +451,7 @@ function renderRootRelationFilters(atlas, activeRelation) {
         class="starmap-rel-pill ${activeRelation === 'all' ? 'is-active' : ''}"
         data-map-relation="all"
       >
-        <i style="background:#fffef9"></i> 全部关系（${atlas.links.length}）
+        <i style="background:#fffef9"></i> 全部连线（${atlas.links.length}）
       </button>
       ${Object.entries(atlas.relationTypes)
         .map(([key, meta]) => {
@@ -339,20 +503,22 @@ function renderWordRelationFilters(atlas, activeWordRelation) {
 function renderRootConstellationBody({
   atlas,
   families,
-  selectedSlug,
+  domainCenters,
+  nodes,
+  selectedNode,
   selectedWord,
   activeDomain,
   activeRelation,
+  activePieObj,
   highlightPair,
+  mapZoom,
 }) {
-  const { domainCenters, nodes } = computeAtlasLayout(atlas, families);
-  const selectedNode = selectedSlug ? nodes.get(selectedSlug) : null;
   const wordIndex = buildWordIndex(families);
-
   const visibleLinks = atlas.links.filter(
     (l) => activeRelation === 'all' || l.type === activeRelation,
   );
 
+  const pieSet = activePieObj ? new Set(activePieObj.slugs) : null;
   const neighborSet = new Set();
   if (selectedNode) {
     neighborSet.add(selectedNode.slug);
@@ -361,21 +527,34 @@ function renderRootConstellationBody({
       if (l.to === selectedNode.slug) neighborSet.add(l.from);
     }
   }
-
   const pairSet = highlightPair ? new Set([highlightPair.from, highlightPair.to]) : null;
 
-  // Compute orbiting word satellites around the currently selected root node
+  // Focus point for smooth zoom navigation
+  let focusPoint = null;
+  if (selectedNode) {
+    focusPoint = { x: selectedNode.x, y: selectedNode.y };
+  } else if (activeDomain !== 'all') {
+    const dc = domainCenters.find((d) => d.id === activeDomain);
+    if (dc) focusPoint = { x: dc.cx, y: dc.cy };
+  }
+  const viewBox = computeViewBox({ baseW: VIEW_W, baseH: VIEW_H, zoom: mapZoom, focusPoint });
+
+  // Compute orbiting word satellites around selected root star (shows up to 8 top words)
   const satellites = [];
   if (selectedNode) {
-    const words = selectedNode.family.words;
-    const count = words.length;
-    const orbitR = 54;
-    // Choose a base angle that pushes satellites slightly inward when near SVG borders
+    const primary = selectedNode.family.words || [];
+    const extra = (selectedNode.family.extendedWords || [])
+      .slice(0, Math.max(0, 8 - primary.length))
+      .map((w) => wordIndex.get(normWord(w))?.item)
+      .filter(Boolean);
+    const orbitWords = [...primary, ...extra].slice(0, 8);
+    const count = orbitWords.length;
+    const orbitR = 64;
     const inwardAngle = Math.atan2(CY - selectedNode.y, CX - selectedNode.x);
-    words.forEach((w, idx) => {
+    orbitWords.forEach((w, idx) => {
       const angle = inwardAngle + (idx / count) * Math.PI * 2;
-      const sx = Math.max(44, Math.min(VIEW_W - 44, selectedNode.x + Math.cos(angle) * orbitR));
-      const sy = Math.max(36, Math.min(VIEW_H - 28, selectedNode.y + Math.sin(angle) * (orbitR * 0.86)));
+      const sx = Math.max(52, Math.min(VIEW_W - 52, selectedNode.x + Math.cos(angle) * orbitR));
+      const sy = Math.max(40, Math.min(VIEW_H - 30, selectedNode.y + Math.sin(angle) * (orbitR * 0.84)));
       satellites.push({
         word: w.word,
         item: w,
@@ -387,12 +566,13 @@ function renderRootConstellationBody({
   }
 
   return `
+    <!-- 6 Cognitive Domain Navigator -->
     <div class="starmap-domain-bar" role="tablist" aria-label="按六大认知星域聚焦">
       <button
         type="button"
         role="tab"
-        aria-selected="${activeDomain === 'all' ? 'true' : 'false'}"
-        class="starmap-domain-pill ${activeDomain === 'all' ? 'is-active' : ''}"
+        aria-selected="${activeDomain === 'all' && !activePieObj ? 'true' : 'false'}"
+        class="starmap-domain-pill ${activeDomain === 'all' && !activePieObj ? 'is-active' : ''}"
         data-map-domain="all"
       >
         <span>全星图（${families.length}）</span>
@@ -416,13 +596,39 @@ function renderRootConstellationBody({
         .join('')}
     </div>
 
+    <!-- Ancient PIE Super-Root Ancestry Bar -->
+    ${
+      atlas.pieSuperRoots?.length
+        ? `
+      <div class="starmap-pie-bar" aria-label="远古原始印欧超词根溯源导航">
+        <span class="starmap-pie-label">远古 PIE 溯源：</span>
+        <div class="starmap-pie-chips">
+          ${atlas.pieSuperRoots
+            .map(
+              (p) => `
+            <button
+              type="button"
+              class="starmap-pie-chip ${activePieObj?.id === p.id ? 'is-active' : ''}"
+              data-map-pie="${escapeHtml(p.id)}"
+              title="${escapeHtml(p.story)}"
+            >
+              <strong>${escapeHtml(p.pie)}</strong>
+              <span>${escapeHtml(p.meaning)}</span>
+            </button>`,
+            )
+            .join('')}
+        </div>
+      </div>`
+        : ''
+    }
+
     <div class="starmap-stage-grid">
       <div class="starmap-canvas-wrap">
         <svg
           class="starmap-svg"
-          viewBox="0 0 ${VIEW_W} ${VIEW_H}"
+          viewBox="${viewBox}"
           role="img"
-          aria-label="43 组英语词源家族、卫星同源词与六大认知星域的交互式星座星图"
+          aria-label="103 组英语词源家族、卫星同源词与六大认知星域的交互式星座星图"
         >
           <defs>
             <radialGradient id="etyma-sky-grad" cx="50%" cy="48%" r="65%">
@@ -442,7 +648,7 @@ function renderRootConstellationBody({
                 (d) => `
               <radialGradient id="nebula-${d.id}" cx="50%" cy="50%" r="50%">
                 <stop offset="0%" stop-color="${d.color}" stop-opacity="0.22" />
-                <stop offset="55%" stop-color="${d.color}" stop-opacity="0.06" />
+                <stop offset="58%" stop-color="${d.color}" stop-opacity="0.06" />
                 <stop offset="100%" stop-color="${d.color}" stop-opacity="0" />
               </radialGradient>`,
               )
@@ -452,11 +658,11 @@ function renderRootConstellationBody({
           <rect x="0" y="0" width="${VIEW_W}" height="${VIEW_H}" rx="20" fill="url(#etyma-sky-grad)" />
 
           <g class="starmap-orbits" fill="none" stroke="rgba(206, 245, 121, 0.08)">
-            <ellipse cx="${CX}" cy="${CY}" rx="155" ry="96" stroke-dasharray="3 6" />
-            <ellipse cx="${CX}" cy="${CY}" rx="345" ry="212" stroke-dasharray="2 8" />
-            <ellipse cx="${CX}" cy="${CY}" rx="475" ry="298" stroke="rgba(255, 254, 249, 0.05)" />
-            <line x1="${CX - 490}" y1="${CY}" x2="${CX + 490}" y2="${CY}" stroke="rgba(255, 254, 249, 0.035)" />
-            <line x1="${CX}" y1="${CY - 310}" x2="${CX}" y2="${CY + 310}" stroke="rgba(255, 254, 249, 0.035)" />
+            <ellipse cx="${CX}" cy="${CY}" rx="180" ry="112" stroke-dasharray="3 6" />
+            <ellipse cx="${CX}" cy="${CY}" rx="425" ry="258" stroke-dasharray="2 8" />
+            <ellipse cx="${CX}" cy="${CY}" rx="590" ry="365" stroke="rgba(255, 254, 249, 0.05)" />
+            <line x1="${CX - 600}" y1="${CY}" x2="${CX + 600}" y2="${CY}" stroke="rgba(255, 254, 249, 0.035)" />
+            <line x1="${CX}" y1="${CY - 380}" x2="${CX}" y2="${CY + 380}" stroke="rgba(255, 254, 249, 0.035)" />
           </g>
 
           <g class="starmap-bg-stars">
@@ -471,19 +677,19 @@ function renderRootConstellationBody({
           <g class="starmap-nebulae">
             ${domainCenters
               .map((d) => {
-                const dimmed = activeDomain !== 'all' && activeDomain !== d.id;
+                const dimmed = (activeDomain !== 'all' && activeDomain !== d.id) || !!pieSet;
                 return `
                 <g class="starmap-nebula ${dimmed ? 'is-dimmed' : ''}" data-map-domain="${escapeHtml(d.id)}">
-                  <ellipse cx="${d.cx.toFixed(1)}" cy="${d.cy.toFixed(1)}" rx="152" ry="118" fill="url(#nebula-${d.id})" />
+                  <ellipse cx="${d.cx.toFixed(1)}" cy="${d.cy.toFixed(1)}" rx="192" ry="136" fill="url(#nebula-${d.id})" />
                   <ellipse
                     cx="${d.cx.toFixed(1)}"
                     cy="${d.cy.toFixed(1)}"
-                    rx="116"
-                    ry="88"
+                    rx="154"
+                    ry="108"
                     fill="none"
                     stroke="${d.color}"
-                    stroke-opacity="${activeDomain === d.id ? '0.45' : '0.16'}"
-                    stroke-width="${activeDomain === d.id ? '1.4' : '1'}"
+                    stroke-opacity="${activeDomain === d.id ? '0.48' : '0.15'}"
+                    stroke-width="${activeDomain === d.id ? '1.5' : '1'}"
                     stroke-dasharray="4 6"
                   />
                 </g>`;
@@ -492,10 +698,11 @@ function renderRootConstellationBody({
           </g>
 
           <g class="starmap-core-emblem" pointer-events="none">
-            <circle cx="${CX}" cy="${CY}" r="42" fill="rgba(11, 31, 26, 0.72)" stroke="rgba(206, 245, 121, 0.28)" stroke-width="1.2" />
-            <circle cx="${CX}" cy="${CY}" r="34" fill="none" stroke="rgba(245, 199, 107, 0.2)" stroke-dasharray="2 4" />
-            <text x="${CX}" y="${CY - 5}" text-anchor="middle" fill="#cef579" font-size="11" font-weight="800" letter-spacing="1.6">ETYMON</text>
-            <text x="${CX}" y="${CY + 11}" text-anchor="middle" fill="#b7d2c1" font-size="10">印欧 · 具身原点</text>
+            <circle cx="${CX}" cy="${CY}" r="48" fill="rgba(11, 31, 26, 0.78)" stroke="rgba(206, 245, 121, 0.32)" stroke-width="1.3" />
+            <circle cx="${CX}" cy="${CY}" r="39" fill="none" stroke="rgba(245, 199, 107, 0.24)" stroke-dasharray="2 4" />
+            <text x="${CX}" y="${CY - 7}" text-anchor="middle" fill="#cef579" font-size="11.5" font-weight="800" letter-spacing="1.6">ETYMON</text>
+            <text x="${CX}" y="${CY + 9}" text-anchor="middle" fill="#c3d9cb" font-size="10">印欧 · 具身原点</text>
+            <text x="${CX}" y="${CY + 23}" text-anchor="middle" fill="#8fb3a1" font-size="9">${families.length} 词源</text>
           </g>
 
           <!-- Cross-Root Constellation Edges -->
@@ -507,6 +714,7 @@ function renderRootConstellationBody({
                 if (!a || !b) return '';
                 const meta = atlas.relationTypes[link.type];
                 const isPair = pairSet && pairSet.has(link.from) && pairSet.has(link.to);
+                const isPieHit = pieSet && pieSet.has(link.from) && pieSet.has(link.to);
                 const touchesSelected =
                   selectedNode &&
                   (link.from === selectedNode.slug || link.to === selectedNode.slug);
@@ -516,8 +724,8 @@ function renderRootConstellationBody({
                   b.domain.id === activeDomain;
 
                 let stateClass = '';
-                if (isPair || touchesSelected) stateClass = 'is-highlighted';
-                else if (selectedNode || pairSet || !touchesDomain) stateClass = 'is-dimmed';
+                if (isPair || isPieHit || touchesSelected) stateClass = 'is-highlighted';
+                else if (selectedNode || pairSet || pieSet || !touchesDomain) stateClass = 'is-dimmed';
 
                 const dash =
                   link.type === 'pie' ? '' : link.type === 'compound' ? '6 4' : '2 4';
@@ -540,7 +748,7 @@ function renderRootConstellationBody({
           <g class="starmap-domain-labels">
             ${domainCenters
               .map((d) => {
-                const dimmed = activeDomain !== 'all' && activeDomain !== d.id;
+                const dimmed = (activeDomain !== 'all' && activeDomain !== d.id) || !!pieSet;
                 return `
                 <g
                   class="starmap-domain-label ${dimmed ? 'is-dimmed' : ''}"
@@ -552,7 +760,7 @@ function renderRootConstellationBody({
                     y="${(d.ly - 4).toFixed(1)}"
                     text-anchor="middle"
                     fill="${d.color}"
-                    font-size="13"
+                    font-size="14"
                     font-weight="800"
                   >${escapeHtml(d.name)}</text>
                   <text
@@ -560,7 +768,7 @@ function renderRootConstellationBody({
                     y="${(d.ly + 11).toFixed(1)}"
                     text-anchor="middle"
                     fill="rgba(220, 236, 224, 0.56)"
-                    font-size="9"
+                    font-size="9.5"
                     font-weight="700"
                     letter-spacing="1.2"
                   >${escapeHtml(d.en)}</text>
@@ -569,23 +777,26 @@ function renderRootConstellationBody({
               .join('')}
           </g>
 
-          <!-- 43 Root Star Nodes -->
+          <!-- 103 Root Star Nodes -->
           <g class="starmap-nodes">
             ${Array.from(nodes.values())
               .map((node) => {
                 const isSelected = selectedNode && selectedNode.slug === node.slug;
                 const isNeighbor = selectedNode && neighborSet.has(node.slug);
                 const isPair = pairSet && pairSet.has(node.slug);
+                const isPie = pieSet && pieSet.has(node.slug);
                 const inDomain = activeDomain === 'all' || node.domain.id === activeDomain;
 
                 let nodeClass = '';
                 if (isSelected) nodeClass = 'is-selected';
-                else if (isPair || isNeighbor) nodeClass = 'is-connected';
-                else if (selectedNode || pairSet || !inDomain) nodeClass = 'is-dimmed';
+                else if (isPair || isPie || isNeighbor) nodeClass = 'is-connected';
+                else if (selectedNode || pairSet || pieSet || !inDomain) nodeClass = 'is-dimmed';
 
-                const radius = isSelected ? 9.5 : Math.min(8, 4.8 + node.degree * 0.75);
-                const haloRadius = radius + (isSelected ? 9 : 4.5);
-                const labelY = node.y + radius + 13;
+                // Star magnitude reflects total connected common words + cross-root degree
+                const sizeBoost = Math.min(3.5, Math.log2(Math.max(2, node.wordTotal)) * 0.55);
+                const radius = isSelected ? 10 : Math.min(8.4, 3.8 + sizeBoost + node.degree * 0.28);
+                const haloRadius = radius + (isSelected ? 9 : 4);
+                const labelY = node.y + radius + 12;
 
                 return `
                 <g
@@ -593,7 +804,7 @@ function renderRootConstellationBody({
                   data-map-node="${escapeHtml(node.slug)}"
                   tabindex="0"
                   role="button"
-                  aria-label="${escapeHtml(`${node.family.root}：${node.family.title}（${node.family.coreMeaning}）`)}"
+                  aria-label="${escapeHtml(`${node.family.root}：${node.family.title}（共 ${node.wordTotal} 个同源词）`)}"
                 >
                   <circle
                     class="starmap-node-halo"
@@ -609,8 +820,8 @@ function renderRootConstellationBody({
                     r="${radius.toFixed(1)}"
                     fill="${isSelected ? '#fffef9' : node.domain.color}"
                     stroke="${isSelected ? node.domain.color : '#0c221d'}"
-                    stroke-width="${isSelected ? '3' : '1.6'}"
-                    ${isSelected || isPair ? 'filter="url(#star-glow)"' : ''}
+                    stroke-width="${isSelected ? '3' : '1.4'}"
+                    ${isSelected || isPair || isPie ? 'filter="url(#star-glow)"' : ''}
                   />
                   ${
                     !isSelected
@@ -635,21 +846,23 @@ function renderRootConstellationBody({
               <circle
                 cx="${selectedNode.x.toFixed(1)}"
                 cy="${selectedNode.y.toFixed(1)}"
-                r="52"
-                fill="rgba(8, 23, 20, 0.32)"
+                r="62"
+                fill="rgba(8, 23, 20, 0.38)"
                 stroke="${selectedNode.domain.color}"
-                stroke-opacity="0.45"
-                stroke-width="1"
+                stroke-opacity="0.52"
+                stroke-width="1.1"
                 stroke-dasharray="3 4"
                 pointer-events="none"
               />
               ${satellites
                 .map((sat) => {
-                  const isWordSelected = selectedWord && normWord(selectedWord) === normWord(sat.word);
+                  const isWordSelected =
+                    selectedWord && normWord(selectedWord) === normWord(sat.word);
                   const hasCrossBridge = sat.links.some((l) => {
                     const other = wordIndex.get(normWord(l.otherWord));
                     return other && other.family.slug !== selectedNode.slug;
                   });
+                  const halfW = Math.max(28, sat.word.length * 4.1 + 12);
                   return `
                   <line
                     x1="${selectedNode.x.toFixed(1)}"
@@ -657,7 +870,7 @@ function renderRootConstellationBody({
                     x2="${sat.x.toFixed(1)}"
                     y2="${sat.y.toFixed(1)}"
                     stroke="${isWordSelected ? '#cef579' : selectedNode.domain.color}"
-                    stroke-opacity="${isWordSelected ? '0.95' : '0.55'}"
+                    stroke-opacity="${isWordSelected ? '0.95' : '0.58'}"
                     stroke-width="${isWordSelected ? '1.8' : '1.1'}"
                     pointer-events="none"
                   />
@@ -669,12 +882,12 @@ function renderRootConstellationBody({
                     aria-label="${escapeHtml(`单词 ${sat.word}：${sat.item.meaning}`)}"
                   >
                     <rect
-                      x="${(sat.x - Math.max(28, sat.word.length * 4.2 + 12)).toFixed(1)}"
+                      x="${(sat.x - halfW).toFixed(1)}"
                       y="${(sat.y - 10).toFixed(1)}"
-                      width="${(Math.max(28, sat.word.length * 4.2 + 12) * 2).toFixed(1)}"
+                      width="${(halfW * 2).toFixed(1)}"
                       height="20"
                       rx="10"
-                      fill="${isWordSelected ? '#cef579' : 'rgba(11, 31, 26, 0.92)'}"
+                      fill="${isWordSelected ? '#cef579' : 'rgba(11, 31, 26, 0.94)'}"
                       stroke="${isWordSelected ? '#fffef9' : hasCrossBridge ? '#f5c76b' : selectedNode.domain.color}"
                       stroke-width="${isWordSelected ? '1.6' : '1.1'}"
                     />
@@ -692,9 +905,9 @@ function renderRootConstellationBody({
               <text
                 class="starmap-node-label"
                 x="${selectedNode.x.toFixed(1)}"
-                y="${(selectedNode.y - 15).toFixed(1)}"
+                y="${(selectedNode.y - 16).toFixed(1)}"
                 text-anchor="middle"
-                style="fill:#cef579;font-size:13px;font-weight:800"
+                style="fill:#cef579;font-size:13.5px;font-weight:800"
               >${escapeHtml(selectedNode.label)}</text>
             </g>`
               : ''
@@ -705,17 +918,26 @@ function renderRootConstellationBody({
           <span><i class="legend-line solid" style="border-color:#f5c76b"></i> 实线：远古 PIE 同源</span>
           <span><i class="legend-line dashed" style="border-color:#cef579"></i> 虚线：复合词枢纽</span>
           <span><i class="legend-line dotted" style="border-color:#6bd3c2"></i> 点线：平行意象镜像</span>
-          <span class="starmap-canvas-tip">点击词根展开卫星词 · 点击卫星词查看词间关系</span>
+          <span class="starmap-canvas-tip">支持顶部搜索定位与缩放 · 点击词根展开卫星词</span>
         </div>
       </div>
 
       <aside class="starmap-inspector" aria-label="星辰与单词详情面板">
-        ${renderRootInspector({ atlas, nodes, wordIndex, selectedNode, selectedWord, activeDomain, activeRelation })}
+        ${renderRootInspector({
+          atlas,
+          nodes,
+          wordIndex,
+          selectedNode,
+          selectedWord,
+          activeDomain,
+          activeRelation,
+          activePieObj,
+        })}
       </aside>
     </div>
 
     <div class="starmap-featured-bar">
-      <span class="starmap-featured-label">${ICONS.sparkles} 惊艳跨族连接：</span>
+      <span class="starmap-featured-label">${ICONS.sparkles} 惊艳跨族连接导览：</span>
       <div class="starmap-featured-chips">
         ${atlas.featuredLinks
           .map((item) => {
@@ -748,17 +970,49 @@ function renderRootInspector({
   selectedWord,
   activeDomain,
   activeRelation,
+  activePieObj,
 }) {
+  if (activePieObj && !selectedNode) {
+    const pieNodes = activePieObj.slugs.map((s) => nodes.get(s)).filter(Boolean);
+    return `
+      <div class="inspector-domain-head">
+        <span class="inspector-badge" style="color:#f5c76b;border-color:#f5c76b66">
+          PROTO-INDO-EUROPEAN · 原始印欧超词根
+        </span>
+        <h3>${escapeHtml(activePieObj.pie)} · ${escapeHtml(activePieObj.meaning)}</h3>
+        <p>${escapeHtml(activePieObj.story)}</p>
+      </div>
+      <div class="inspector-domain-list">
+        ${pieNodes
+          .map(
+            (n) => `
+          <button type="button" class="inspector-mini-node" data-map-node="${escapeHtml(n.slug)}">
+            <div>
+              <strong>${escapeHtml(n.family.root)}</strong>
+              <span>${escapeHtml(n.family.coreMeaning)}</span>
+            </div>
+            <small>${n.wordTotal} 词</small>
+          </button>`,
+          )
+          .join('')}
+      </div>
+      <button type="button" class="button outline inspector-reset-btn" data-action="reset-map-view">
+        返回全星图概览
+      </button>
+    `;
+  }
+
   if (!selectedNode) {
     const focusedDomain =
       activeDomain !== 'all' ? atlas.domains.find((d) => d.id === activeDomain) : null;
 
     if (focusedDomain) {
       const domainNodes = focusedDomain.slugs.map((s) => nodes.get(s)).filter(Boolean);
+      const totalWords = domainNodes.reduce((s, n) => s + n.wordTotal, 0);
       return `
         <div class="inspector-domain-head" style="--domain-color:${focusedDomain.color}">
           <span class="inspector-badge" style="color:${focusedDomain.color};border-color:${focusedDomain.color}55">
-            ${escapeHtml(focusedDomain.en)}
+            ${escapeHtml(focusedDomain.en)} · ${domainNodes.length} 词源 · ${totalWords} 词
           </span>
           <h3>${escapeHtml(focusedDomain.name)}</h3>
           <p>${escapeHtml(focusedDomain.subtitle)}</p>
@@ -772,12 +1026,12 @@ function renderRootInspector({
                 <strong>${escapeHtml(n.family.root)}</strong>
                 <span>${escapeHtml(n.family.coreMeaning)}</span>
               </div>
-              <small>${n.family.words.length} 词</small>
+              <small>${n.wordTotal} 词</small>
             </button>`,
             )
             .join('')}
         </div>
-        <button type="button" class="button outline inspector-reset-btn" data-map-domain="all">
+        <button type="button" class="button outline inspector-reset-btn" data-action="reset-map-view">
           返回全星图概览
         </button>
       `;
@@ -785,29 +1039,29 @@ function renderRootInspector({
 
     return `
       <div class="inspector-intro">
-        <span class="inspector-badge">CONSTELLATION GUIDE</span>
-        <h3>点亮词源星辰与卫星词</h3>
+        <span class="inspector-badge">CONSTELLATION NAVIGATOR</span>
+        <h3>点亮任意词源之星</h3>
         <p>
-          点击任意词源之星，它的同源单词会像卫星一样环绕展开；继续点击任意单词卫星，就能看到它和其他单词的隐藏血缘。
+          点击任意星辰展开它的卫星词，或使用上方搜索框直接定位任意常见英语单词（如 <strong>knowledge</strong>、<strong>believe</strong>、<strong>president</strong>）。
         </p>
         <div class="inspector-stat-grid">
-          <div>
-            <strong>${atlas.domains.length}</strong>
-            <span>认知星域</span>
-          </div>
           <div>
             <strong>${nodes.size}</strong>
             <span>词源星辰</span>
           </div>
           <div>
-            <strong>${atlas.wordLinks?.length || 0}</strong>
-            <span>单词关系桥</span>
+            <strong>${wordIndex.size.toLocaleString()}</strong>
+            <span>常见同源词</span>
+          </div>
+          <div>
+            <strong>${atlas.links.length + (atlas.wordLinks?.length || 0)}</strong>
+            <span>溯源连线</span>
           </div>
         </div>
         <div class="inspector-highlights">
-          <p class="inspector-subhead">试试点击这些枢纽星辰：</p>
+          <p class="inspector-subhead">热门超大词源枢纽：</p>
           <div class="inspector-hub-chips">
-            ${['kard-heart', 'specere-look', 'manus-hand', 'scribere-write', 'panis-bread', 'bios-life']
+            ${['stare-stand', 'facere-make', 'capere-take', 'regere-rule', 'gen-birth', 'gno-know']
               .map((slug) => nodes.get(slug))
               .filter(Boolean)
               .map(
@@ -815,7 +1069,7 @@ function renderRootInspector({
               <button type="button" class="inspector-hub-chip" data-map-node="${escapeHtml(n.slug)}">
                 <i style="background:${n.domain.color}"></i>
                 <strong>${escapeHtml(n.label)}</strong>
-                <span>${escapeHtml(n.family.coreMeaning.split('（')[0])}</span>
+                <span>${n.wordTotal} 词</span>
               </button>`,
               )
               .join('')}
@@ -825,24 +1079,37 @@ function renderRootInspector({
     `;
   }
 
-  // If a specific satellite word is selected inside this root, show word-level focus card
-  const satEntry = selectedWord
-    ? selectedNode.family.words.find((w) => normWord(w.word) === normWord(selectedWord))
-    : null;
+  // Word-level focus card when a satellite/extended word is selected
+  const satLookup = selectedWord ? wordIndex.get(normWord(selectedWord)) : null;
+  const satEntry =
+    satLookup && satLookup.family.slug === selectedNode.slug ? satLookup.item : null;
 
   if (satEntry) {
     const wordLinks = getWordLinksForWord(atlas, satEntry.word);
     return `
       <div class="inspector-selected">
-        <div class="inspector-thumb">
-          <img src="./${escapeHtml(satEntry.imageUrl)}" alt="${escapeHtml(satEntry.word)}" />
-          <span class="inspector-domain-tag" style="background:${selectedNode.domain.color}">
-            ${escapeHtml(satEntry.branch)}
-          </span>
-          <button type="button" class="inspector-back-root" data-map-node="${escapeHtml(selectedNode.slug)}">
-            ← 回到词根 ${escapeHtml(selectedNode.label)}
-          </button>
-        </div>
+        ${
+          satEntry.imageUrl
+            ? `
+          <div class="inspector-thumb">
+            <img src="./${escapeHtml(satEntry.imageUrl)}" alt="${escapeHtml(satEntry.word)}" />
+            <span class="inspector-domain-tag" style="background:${selectedNode.domain.color}">
+              ${escapeHtml(satEntry.branch)}
+            </span>
+            <button type="button" class="inspector-back-root" data-map-node="${escapeHtml(selectedNode.slug)}">
+              ← 回到词根 ${escapeHtml(selectedNode.label)}
+            </button>
+          </div>`
+            : `
+          <div class="inspector-no-thumb" style="--domain-color:${selectedNode.domain.color}">
+            <span class="inspector-domain-pill-inline" style="background:${selectedNode.domain.color}">
+              ${escapeHtml(selectedNode.domain.name)}
+            </span>
+            <button type="button" class="inspector-back-root-inline" data-map-node="${escapeHtml(selectedNode.slug)}">
+              ← 回到词根 ${escapeHtml(selectedNode.label)}
+            </button>
+          </div>`
+        }
         <div class="inspector-body">
           <div class="inspector-root-row">
             <h3>${escapeHtml(satEntry.word)}</h3>
@@ -853,7 +1120,7 @@ function renderRootInspector({
           <p class="inspector-word-conn">${escapeHtml(satEntry.connection)}</p>
 
           <a class="button primary inspector-open-btn" href="#/roots/${escapeHtml(selectedNode.slug)}">
-            查看完整词族「${escapeHtml(selectedNode.label)}」 ${ICONS.arrowRight}
+            进入词族「${escapeHtml(selectedNode.label)}」（${selectedNode.wordTotal} 词） ${ICONS.arrowRight}
           </a>
 
           <div class="inspector-links-section">
@@ -889,7 +1156,7 @@ function renderRootInspector({
                   })
                   .join('')}
               </div>`
-                : `<p class="inspector-empty-links">同属「${escapeHtml(selectedNode.family.root)}」家族的 ${selectedNode.family.words.length} 个词彼此皆为同源兄弟，可点击上方其他卫星词对比。</p>`
+                : `<p class="inspector-empty-links">它与同族其余 ${selectedNode.wordTotal - 1} 个常见词血脉相连，点击上方按钮查看完整同源词云。</p>`
             }
           </div>
         </div>
@@ -898,20 +1165,33 @@ function renderRootInspector({
   }
 
   const family = selectedNode.family;
-  const lead = family.words[0];
+  const lead = family.words?.[0];
   const links = getLinksForSlug(atlas, selectedNode.slug).filter(
     (l) => activeRelation === 'all' || l.type === activeRelation,
   );
+  const extPreview = (family.extendedWords || []).slice(0, 10);
+  const extMore = Math.max(0, (family.extendedWords?.length || 0) - extPreview.length);
 
   return `
     <div class="inspector-selected">
-      <div class="inspector-thumb">
-        <img src="./${escapeHtml(lead.imageUrl)}" alt="${escapeHtml(lead.word)}" />
-        <span class="inspector-domain-tag" style="background:${selectedNode.domain.color}">
-          ${escapeHtml(selectedNode.domain.name)}
-        </span>
-        <span class="inspector-origin-tag">${escapeHtml(family.originLanguage)}</span>
-      </div>
+      ${
+        lead?.imageUrl
+          ? `
+        <div class="inspector-thumb">
+          <img src="./${escapeHtml(lead.imageUrl)}" alt="${escapeHtml(lead.word)}" />
+          <span class="inspector-domain-tag" style="background:${selectedNode.domain.color}">
+            ${escapeHtml(selectedNode.domain.name)}
+          </span>
+          <span class="inspector-origin-tag">${escapeHtml(family.originLanguage)}</span>
+        </div>`
+          : `
+        <div class="inspector-no-thumb" style="--domain-color:${selectedNode.domain.color}">
+          <span class="inspector-domain-pill-inline" style="background:${selectedNode.domain.color}">
+            ${escapeHtml(selectedNode.domain.name)}
+          </span>
+          <span class="inspector-origin-inline">${escapeHtml(family.originLanguage)}</span>
+        </div>`
+      }
 
       <div class="inspector-body">
         <div class="inspector-root-row">
@@ -920,21 +1200,28 @@ function renderRootInspector({
         </div>
         <p class="inspector-title">${escapeHtml(family.title)}</p>
         <div class="inspector-words">
-          ${family.words
+          ${(family.words || [])
             .map(
               (w) =>
                 `<button type="button" class="inspector-word-btn" data-map-sat-word="${escapeHtml(w.word)}">${escapeHtml(w.word)}</button>`,
             )
             .join('')}
+          ${extPreview
+            .map(
+              (w) =>
+                `<button type="button" class="inspector-word-btn is-ext" data-map-sat-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`,
+            )
+            .join('')}
+          ${extMore > 0 ? `<span class="inspector-word-more">+${extMore} 词</span>` : ''}
         </div>
 
         <a class="button primary inspector-open-btn" href="#/roots/${escapeHtml(family.slug)}">
-          进入词族完整图解（${family.words.length} 词） ${ICONS.arrowRight}
+          进入完整词族（共 ${selectedNode.wordTotal} 个常见同源词） ${ICONS.arrowRight}
         </a>
 
         <div class="inspector-links-section">
           <div class="inspector-links-head">
-            <span>跨词族引力连线</span>
+            <span>跨词族溯源连线</span>
             <strong>${links.length} 条</strong>
           </div>
           ${
@@ -964,7 +1251,7 @@ function renderRootInspector({
                 })
                 .join('')}
             </div>`
-              : `<p class="inspector-empty-links">当前筛选条件下暂无连线，可切换上方“全部关系”查看。</p>`
+              : `<p class="inspector-empty-links">当前筛选条件下暂无连线，可切换上方“全部连线”查看。</p>`
           }
         </div>
       </div>
@@ -975,9 +1262,9 @@ function renderRootInspector({
 /* ============================================================================
    Mode 2: Global Word-to-Word Relationship Constellation Network
    ============================================================================ */
-function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelation }) {
-  const W = 1080;
-  const H = 660;
+function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelation, mapZoom }) {
+  const W = 1200;
+  const H = 740;
   const cx = W / 2;
   const cy = H / 2;
   const wordIndex = buildWordIndex(families);
@@ -987,7 +1274,6 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
     (l) => activeWordRelation === 'all' || l.type === activeWordRelation,
   );
 
-  // Collect unique words participating in visibleLinks, ordered by domain angle for clean clustering
   const domainOrder = new Map(atlas.domains.map((d, i) => [d.id, i]));
   const participating = new Map();
   for (const l of visibleLinks) {
@@ -1018,7 +1304,7 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
       a.word.localeCompare(b.word),
   );
 
-  // Place words on three concentric rings when > 55 words participate so labels remain super legible
+  // 3 clean concentric rings for up to 140+ linked words
   const innerNodes = wordNodes.filter((n) => n.degree >= 2);
   const restNodes = wordNodes.filter((n) => n.degree < 2);
   const midNodes = restNodes.filter((_, i) => i % 2 === 0);
@@ -1029,9 +1315,8 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
     const a = (i / Math.max(1, innerNodes.length)) * Math.PI * 2 - Math.PI / 2;
     positioned.set(node.key, {
       ...node,
-      x: cx + Math.cos(a) * 188,
-      y: cy + Math.sin(a) * 118,
-      ring: 'inner',
+      x: cx + Math.cos(a) * 198,
+      y: cy + Math.sin(a) * 124,
     });
   });
 
@@ -1039,19 +1324,17 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
     const a = (i / Math.max(1, midNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.05;
     positioned.set(node.key, {
       ...node,
-      x: cx + Math.cos(a) * 336,
-      y: cy + Math.sin(a) * 204,
-      ring: 'mid',
+      x: cx + Math.cos(a) * 372,
+      y: cy + Math.sin(a) * 224,
     });
   });
 
   outerNodes.forEach((node, i) => {
-    const a = (i / Math.max(1, outerNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.12;
+    const a = (i / Math.max(1, outerNodes.length)) * Math.PI * 2 - Math.PI / 2 + 0.11;
     positioned.set(node.key, {
       ...node,
-      x: cx + Math.cos(a) * 474,
-      y: cy + Math.sin(a) * 288,
-      ring: 'outer',
+      x: cx + Math.cos(a) * 532,
+      y: cy + Math.sin(a) * 318,
     });
   });
 
@@ -1060,6 +1343,13 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
       ? normWord(selectedWord)
       : wordNodes[0]?.key || null;
   const activeNode = activeKey ? positioned.get(activeKey) : null;
+
+  const viewBox = computeViewBox({
+    baseW: W,
+    baseH: H,
+    zoom: mapZoom,
+    focusPoint: activeNode ? { x: activeNode.x, y: activeNode.y } : null,
+  });
 
   const connectedKeys = new Set();
   if (activeNode) {
@@ -1086,7 +1376,7 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
       <div class="starmap-canvas-wrap">
         <svg
           class="starmap-svg"
-          viewBox="0 0 ${W} ${H}"
+          viewBox="${viewBox}"
           role="img"
           aria-label="英语单词双生同源、跨族拼合与意象跳变交互关系网"
         >
@@ -1108,9 +1398,9 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
           <rect x="0" y="0" width="${W}" height="${H}" rx="20" fill="url(#wordweb-sky)" />
 
           <g fill="none" stroke="rgba(206, 245, 121, 0.08)">
-            <ellipse cx="${cx}" cy="${cy}" rx="205" ry="132" stroke-dasharray="3 6" />
-            <ellipse cx="${cx}" cy="${cy}" rx="392" ry="239" stroke-dasharray="2 8" />
-            <ellipse cx="${cx}" cy="${cy}" rx="455" ry="278" stroke="rgba(255,254,249,0.06)" />
+            <ellipse cx="${cx}" cy="${cy}" rx="198" ry="124" stroke-dasharray="3 6" />
+            <ellipse cx="${cx}" cy="${cy}" rx="372" ry="224" stroke-dasharray="2 8" />
+            <ellipse cx="${cx}" cy="${cy}" rx="532" ry="318" stroke="rgba(255,254,249,0.06)" />
           </g>
 
           <g>
@@ -1123,12 +1413,11 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
           </g>
 
           <g pointer-events="none">
-            <circle cx="${cx}" cy="${cy}" r="50" fill="rgba(10, 29, 25, 0.78)" stroke="rgba(245, 199, 107, 0.34)" stroke-width="1.2" />
-            <text x="${cx}" y="${cy - 6}" text-anchor="middle" fill="#cef579" font-size="11" font-weight="800" letter-spacing="1.4">WORD WEB</text>
+            <circle cx="${cx}" cy="${cy}" r="52" fill="rgba(10, 29, 25, 0.8)" stroke="rgba(245, 199, 107, 0.36)" stroke-width="1.2" />
+            <text x="${cx}" y="${cy - 6}" text-anchor="middle" fill="#cef579" font-size="11.5" font-weight="800" letter-spacing="1.4">WORD WEB</text>
             <text x="${cx}" y="${cy + 10}" text-anchor="middle" fill="#bcd3c5" font-size="10">${wordNodes.length} 词 · ${visibleLinks.length} 桥</text>
           </g>
 
-          <!-- Word-to-word edges -->
           <g>
             ${visibleLinks
               .map((l) => {
@@ -1154,7 +1443,6 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
               .join('')}
           </g>
 
-          <!-- Word star nodes -->
           <g>
             ${Array.from(positioned.values())
               .map((node) => {
@@ -1206,8 +1494,8 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
         </svg>
 
         <div class="starmap-canvas-legend">
-          <span><i class="legend-line solid" style="border-color:#f59e6c"></i> 实线：双生同源词（如 shirt × skirt）</span>
-          <span><i class="legend-line dashed" style="border-color:#cef579"></i> 虚线：跨族构词拼合（如 bio- / tele-）</span>
+          <span><i class="legend-line solid" style="border-color:#f59e6c"></i> 实线：双生同源词（rule × right、shirt × skirt）</span>
+          <span><i class="legend-line dashed" style="border-color:#cef579"></i> 虚线：跨族构词拼合（bio- / tele- / -logy）</span>
           <span><i class="legend-line dotted" style="border-color:#b7a6ff"></i> 点线：意象跳变与反差</span>
         </div>
       </div>
@@ -1217,13 +1505,24 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
           activeNode
             ? `
           <div class="inspector-selected">
-            <div class="inspector-thumb">
-              <img src="./${escapeHtml(activeNode.item.imageUrl)}" alt="${escapeHtml(activeNode.word)}" />
-              <span class="inspector-domain-tag" style="background:${activeNode.domain.color}">
-                ${escapeHtml(activeNode.domain.name)}
-              </span>
-              <span class="inspector-origin-tag">词根 ${escapeHtml(shortRootLabel(activeNode.family.root))}</span>
-            </div>
+            ${
+              activeNode.item.imageUrl
+                ? `
+              <div class="inspector-thumb">
+                <img src="./${escapeHtml(activeNode.item.imageUrl)}" alt="${escapeHtml(activeNode.word)}" />
+                <span class="inspector-domain-tag" style="background:${activeNode.domain.color}">
+                  ${escapeHtml(activeNode.domain.name)}
+                </span>
+                <span class="inspector-origin-tag">词根 ${escapeHtml(shortRootLabel(activeNode.family.root))}</span>
+              </div>`
+                : `
+              <div class="inspector-no-thumb" style="--domain-color:${activeNode.domain.color}">
+                <span class="inspector-domain-pill-inline" style="background:${activeNode.domain.color}">
+                  ${escapeHtml(activeNode.domain.name)}
+                </span>
+                <span class="inspector-origin-inline">词根 ${escapeHtml(shortRootLabel(activeNode.family.root))}</span>
+              </div>`
+            }
             <div class="inspector-body">
               <div class="inspector-root-row">
                 <h3>${escapeHtml(activeNode.word)}</h3>
@@ -1256,7 +1555,7 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
                           <span class="inspector-rel-tag" style="color:${meta.color};border-color:${meta.color}55">
                             ${escapeHtml(meta.short)}
                           </span>
-                          <strong>${escapeHtml(other.word)} · ${escapeHtml(other.item.meaning.split('；')[0])}</strong>
+                          <strong>${escapeHtml(other.word)}</strong>
                         </div>
                         <div class="inspector-link-bridge">${escapeHtml(l.label)}</div>
                         <p>${escapeHtml(l.detail)}</p>
@@ -1278,15 +1577,14 @@ function renderWordNetworkBody({ atlas, families, selectedWord, activeWordRelati
    Detail Page: Interactive Radial Root -> Branch -> Word -> Cross-Family Word Graph
    ============================================================================ */
 export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord }) {
-  const W = 1040;
-  const H = 560;
+  const W = 1080;
+  const H = 580;
   const cx = W / 2;
   const cy = H / 2;
   const wordIndex = buildWordIndex(families);
   const domain = atlas?.domains.find((d) => d.slugs.includes(family.slug));
   const accent = domain?.color || '#cef579';
 
-  // Group words by branch
   const branchMap = new Map();
   for (const item of family.words) {
     const list = branchMap.get(item.branch) || [];
@@ -1295,7 +1593,6 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
   }
   const branches = Array.from(branchMap.entries()).map(([name, items]) => ({ name, items }));
 
-  // Lay out branches evenly around center, and words on an outer ring grouped under their branch
   const branchNodes = [];
   const wordNodes = new Map();
   const totalWords = family.words.length;
@@ -1306,15 +1603,15 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
     const endIdx = runningIdx + b.items.length - 1;
     const midFrac = (startIdx + endIdx) / 2 / totalWords;
     const bAngle = midFrac * Math.PI * 2 - Math.PI / 2;
-    const bx = cx + Math.cos(bAngle) * 145;
+    const bx = cx + Math.cos(bAngle) * 148;
     const by = cy + Math.sin(bAngle) * 102;
     branchNodes.push({ name: b.name, x: bx, y: by, angle: bAngle });
 
     b.items.forEach((item) => {
       const wFrac = runningIdx / totalWords;
       const wAngle = wFrac * Math.PI * 2 - Math.PI / 2;
-      const wx = cx + Math.cos(wAngle) * 300;
-      const wy = cy + Math.sin(wAngle) * 195;
+      const wx = cx + Math.cos(wAngle) * 308;
+      const wy = cy + Math.sin(wAngle) * 198;
       wordNodes.set(normWord(item.word), {
         item,
         branch: b.name,
@@ -1327,7 +1624,6 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
     });
   });
 
-  // Collect intra-family and cross-family word links involving this family
   const allFamilyWordLinks = getWordLinksForFamily(atlas, family);
   const intraLinks = [];
   const crossLinks = [];
@@ -1346,11 +1642,10 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
       const extInfo = wordIndex.get(extKey);
       if (!extInfo) continue;
       if (!externalNodes.has(extKey)) {
-        // Place external linked word just outside its local anchor word
         const idxOffset = externalNodes.size * 0.22 - 0.11;
         const angle = localNode.angle + idxOffset;
-        const ex = Math.max(82, Math.min(W - 82, cx + Math.cos(angle) * 432));
-        const ey = Math.max(46, Math.min(H - 42, cy + Math.sin(angle) * 246));
+        const ex = Math.max(84, Math.min(W - 84, cx + Math.cos(angle) * 448));
+        const ey = Math.max(46, Math.min(H - 42, cy + Math.sin(angle) * 252));
         externalNodes.set(extKey, {
           key: extKey,
           word: extInfo.item.word,
@@ -1360,15 +1655,12 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
           y: ey,
         });
       }
-      crossLinks.push({
-        ...l,
-        local: localNode,
-        ext: externalNodes.get(extKey),
-      });
+      crossLinks.push({ ...l, local: localNode, ext: externalNodes.get(extKey) });
     }
   }
 
-  const activeWordKey = focusedWord && wordNodes.has(normWord(focusedWord)) ? normWord(focusedWord) : null;
+  const activeWordKey =
+    focusedWord && wordNodes.has(normWord(focusedWord)) ? normWord(focusedWord) : null;
 
   return `
     <section class="family-galaxy-section" aria-label="词根与同源词星系关系图">
@@ -1384,7 +1676,7 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
           class="family-galaxy-svg"
           viewBox="0 0 ${W} ${H}"
           role="img"
-          aria-label="${escapeHtml(`${family.root} 词根与 ${family.words.length} 个同源词的可视化关系图`)}"
+          aria-label="${escapeHtml(`${family.root} 词根与同源词的可视化关系图`)}"
         >
           <defs>
             <radialGradient id="fg-sky" cx="50%" cy="50%" r="65%">
@@ -1400,13 +1692,12 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
 
           <rect x="0" y="0" width="${W}" height="${H}" rx="20" fill="url(#fg-sky)" />
 
-          <!-- Subtle orbital guides -->
           <g fill="none" stroke="rgba(206, 245, 121, 0.1)">
-            <ellipse cx="${cx}" cy="${cy}" rx="145" ry="102" stroke-dasharray="3 5" />
-            <ellipse cx="${cx}" cy="${cy}" rx="300" ry="195" stroke-dasharray="2 7" />
+            <ellipse cx="${cx}" cy="${cy}" rx="148" ry="102" stroke-dasharray="3 5" />
+            <ellipse cx="${cx}" cy="${cy}" rx="308" ry="198" stroke-dasharray="2 7" />
             ${
               externalNodes.size
-                ? `<ellipse cx="${cx}" cy="${cy}" rx="432" ry="246" stroke="rgba(245, 199, 107, 0.12)" stroke-dasharray="2 9" />`
+                ? `<ellipse cx="${cx}" cy="${cy}" rx="448" ry="252" stroke="rgba(245, 199, 107, 0.12)" stroke-dasharray="2 9" />`
                 : ''
             }
           </g>
@@ -1418,9 +1709,8 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
             ).join('')}
           </g>
 
-          <circle cx="${cx}" cy="${cy}" r="112" fill="url(#fg-core-glow)" pointer-events="none" />
+          <circle cx="${cx}" cy="${cy}" r="115" fill="url(#fg-core-glow)" pointer-events="none" />
 
-          <!-- Root -> Branch -> Word structural rays -->
           <g fill="none">
             ${branchNodes
               .map(
@@ -1446,17 +1736,15 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
               .join('')}
           </g>
 
-          <!-- Intra-family Word-to-Word relationship arcs -->
           <g fill="none">
             ${intraLinks
               .map((l) => {
                 const meta = atlas.wordRelationTypes[l.type];
                 const midX = (l.a.x + l.b.x) / 2;
                 const midY = (l.a.y + l.b.y) / 2;
-                const path = linkCurvePath(l.a, l.b, cx, cy);
                 return `
                 <path
-                  d="${path}"
+                  d="${linkCurvePath(l.a, l.b, cx, cy)}"
                   stroke="${meta.color}"
                   stroke-width="2.2"
                   stroke-opacity="0.88"
@@ -1465,30 +1753,13 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
                   <title>${escapeHtml(`${l.from} ⟷ ${l.to}｜${meta.short}：${l.label}`)}</title>
                 </path>
                 <g pointer-events="none">
-                  <rect
-                    x="${(midX - 30).toFixed(1)}"
-                    y="${(midY - 9).toFixed(1)}"
-                    width="60"
-                    height="18"
-                    rx="9"
-                    fill="#0c241e"
-                    stroke="${meta.color}"
-                    stroke-width="1"
-                  />
-                  <text
-                    x="${midX.toFixed(1)}"
-                    y="${(midY + 3.5).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="${meta.color}"
-                    font-size="9.5"
-                    font-weight="700"
-                  >${escapeHtml(meta.short)}</text>
+                  <rect x="${(midX - 30).toFixed(1)}" y="${(midY - 9).toFixed(1)}" width="60" height="18" rx="9" fill="#0c241e" stroke="${meta.color}" stroke-width="1" />
+                  <text x="${midX.toFixed(1)}" y="${(midY + 3.5).toFixed(1)}" text-anchor="middle" fill="${meta.color}" font-size="9.5" font-weight="700">${escapeHtml(meta.short)}</text>
                 </g>`;
               })
               .join('')}
           </g>
 
-          <!-- Cross-family external word bridges -->
           <g fill="none">
             ${crossLinks
               .map((l) => {
@@ -1507,53 +1778,33 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
               .join('')}
           </g>
 
-          <!-- Branch pills -->
           <g>
             ${branchNodes
               .map((b) => {
                 const pw = Math.max(76, b.name.length * 12 + 20);
                 return `
                 <g pointer-events="none">
-                  <rect
-                    x="${(b.x - pw / 2).toFixed(1)}"
-                    y="${(b.y - 12).toFixed(1)}"
-                    width="${pw}"
-                    height="24"
-                    rx="12"
-                    fill="rgba(13, 38, 32, 0.92)"
-                    stroke="${accent}"
-                    stroke-opacity="0.6"
-                    stroke-width="1.1"
-                  />
-                  <text
-                    x="${b.x.toFixed(1)}"
-                    y="${(b.y + 4).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="#e4f2d8"
-                    font-size="11"
-                    font-weight="700"
-                  >${escapeHtml(b.name)}</text>
+                  <rect x="${(b.x - pw / 2).toFixed(1)}" y="${(b.y - 12).toFixed(1)}" width="${pw}" height="24" rx="12" fill="rgba(13, 38, 32, 0.92)" stroke="${accent}" stroke-opacity="0.6" stroke-width="1.1" />
+                  <text x="${b.x.toFixed(1)}" y="${(b.y + 4).toFixed(1)}" text-anchor="middle" fill="#e4f2d8" font-size="11" font-weight="700">${escapeHtml(b.name)}</text>
                 </g>`;
               })
               .join('')}
           </g>
 
-          <!-- Center Etymon Sun -->
           <g pointer-events="none">
-            <circle cx="${cx}" cy="${cy}" r="58" fill="#12342c" stroke="${accent}" stroke-width="2.4" />
-            <circle cx="${cx}" cy="${cy}" r="50" fill="none" stroke="rgba(255,254,249,0.18)" stroke-dasharray="2 4" />
-            <text x="${cx}" y="${cy - 15}" text-anchor="middle" fill="${accent}" font-size="9.5" font-weight="800" letter-spacing="1.2">ETYMON</text>
+            <circle cx="${cx}" cy="${cy}" r="60" fill="#12342c" stroke="${accent}" stroke-width="2.4" />
+            <circle cx="${cx}" cy="${cy}" r="51" fill="none" stroke="rgba(255,254,249,0.18)" stroke-dasharray="2 4" />
+            <text x="${cx}" y="${cy - 16}" text-anchor="middle" fill="${accent}" font-size="9.5" font-weight="800" letter-spacing="1.2">ETYMON</text>
             <text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#fffef9" font-size="16" font-weight="800">${escapeHtml(shortRootLabel(family.root))}</text>
             <text x="${cx}" y="${cy + 21}" text-anchor="middle" fill="#c3d9cb" font-size="10.5">${escapeHtml(family.coreMeaning.split('（')[0])}</text>
           </g>
 
-          <!-- Family Word Nodes -->
           <g>
             ${Array.from(wordNodes.values())
               .map((w) => {
                 const norm = normWord(w.item.word);
                 const isFocus = activeWordKey === norm;
-                const shortZh = w.item.meaning.split('；')[0];
+                const shortZh = w.item.meaning.split('；')[0].slice(0, 8);
                 const bw = Math.max(96, Math.max(w.item.word.length * 8.2, shortZh.length * 10.5) + 24);
                 return `
                 <g
@@ -1563,42 +1814,18 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
                   role="button"
                   aria-label="${escapeHtml(`${w.item.word}：${w.item.meaning}`)}"
                 >
-                  <rect
-                    x="${(w.x - bw / 2).toFixed(1)}"
-                    y="${(w.y - 21).toFixed(1)}"
-                    width="${bw.toFixed(1)}"
-                    height="42"
-                    rx="14"
-                    fill="${isFocus ? '#cef579' : '#14372f'}"
-                    stroke="${isFocus ? '#fffef9' : accent}"
-                    stroke-width="${isFocus ? '2.2' : '1.4'}"
-                  />
-                  <text
-                    x="${w.x.toFixed(1)}"
-                    y="${(w.y - 2).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="${isFocus ? '#102922' : '#fffef9'}"
-                    font-size="14"
-                    font-weight="800"
-                  >${escapeHtml(w.item.word)}</text>
-                  <text
-                    x="${w.x.toFixed(1)}"
-                    y="${(w.y + 13).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="${isFocus ? '#224c3e' : '#b7cfc0'}"
-                    font-size="10.5"
-                    font-weight="600"
-                  >${escapeHtml(shortZh)}</text>
+                  <rect x="${(w.x - bw / 2).toFixed(1)}" y="${(w.y - 21).toFixed(1)}" width="${bw.toFixed(1)}" height="42" rx="14" fill="${isFocus ? '#cef579' : '#14372f'}" stroke="${isFocus ? '#fffef9' : accent}" stroke-width="${isFocus ? '2.2' : '1.4'}" />
+                  <text x="${w.x.toFixed(1)}" y="${(w.y - 2).toFixed(1)}" text-anchor="middle" fill="${isFocus ? '#102922' : '#fffef9'}" font-size="14" font-weight="800">${escapeHtml(w.item.word)}</text>
+                  <text x="${w.x.toFixed(1)}" y="${(w.y + 13).toFixed(1)}" text-anchor="middle" fill="${isFocus ? '#224c3e' : '#b7cfc0'}" font-size="10.5" font-weight="600">${escapeHtml(shortZh)}</text>
                 </g>`;
               })
               .join('')}
           </g>
 
-          <!-- External Cross-Family Word Nodes (clickable to jump to their root family!) -->
           <g>
             ${Array.from(externalNodes.values())
               .map((ext) => {
-                const bw = Math.max(92, ext.word.length * 8 + 26);
+                const bw = Math.max(94, ext.word.length * 8 + 26);
                 return `
                 <g
                   class="fg-ext-node"
@@ -1607,32 +1834,9 @@ export function renderFamilyWordGalaxy({ atlas, families, family, focusedWord })
                   role="button"
                   aria-label="${escapeHtml(`跨族关联词 ${ext.word}（属于 ${ext.family.root}）`)}"
                 >
-                  <rect
-                    x="${(ext.x - bw / 2).toFixed(1)}"
-                    y="${(ext.y - 19).toFixed(1)}"
-                    width="${bw.toFixed(1)}"
-                    height="38"
-                    rx="13"
-                    fill="rgba(245, 199, 107, 0.14)"
-                    stroke="#f5c76b"
-                    stroke-width="1.4"
-                    stroke-dasharray="4 3"
-                  />
-                  <text
-                    x="${ext.x.toFixed(1)}"
-                    y="${(ext.y - 1).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="#ffe5a3"
-                    font-size="13"
-                    font-weight="800"
-                  >${escapeHtml(ext.word)} ↗</text>
-                  <text
-                    x="${ext.x.toFixed(1)}"
-                    y="${(ext.y + 12).toFixed(1)}"
-                    text-anchor="middle"
-                    fill="#d7c99f"
-                    font-size="9.5"
-                  >词根 ${escapeHtml(shortRootLabel(ext.family.root))}</text>
+                  <rect x="${(ext.x - bw / 2).toFixed(1)}" y="${(ext.y - 19).toFixed(1)}" width="${bw.toFixed(1)}" height="38" rx="13" fill="rgba(245, 199, 107, 0.14)" stroke="#f5c76b" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <text x="${ext.x.toFixed(1)}" y="${(ext.y - 1).toFixed(1)}" text-anchor="middle" fill="#ffe5a3" font-size="13" font-weight="800">${escapeHtml(ext.word)} ↗</text>
+                  <text x="${ext.x.toFixed(1)}" y="${(ext.y + 12).toFixed(1)}" text-anchor="middle" fill="#d7c99f" font-size="9.5">词根 ${escapeHtml(shortRootLabel(ext.family.root))}</text>
                 </g>`;
               })
               .join('')}

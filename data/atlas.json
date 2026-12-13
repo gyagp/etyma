@@ -15,7 +15,14 @@
         "bios-life",
         "hal-whole",
         "sentire-feel",
-        "capere-take"
+        "capere-take",
+        "habere-have",
+        "gen-birth",
+        "animus-breath",
+        "spirare-breathe",
+        "curr-love-care",
+        "cur-heart-love",
+        "aqua-water"
       ]
     },
     {
@@ -34,7 +41,12 @@
         "lumin-light",
         "astron-star",
         "signum-mark",
-        "servare-keep"
+        "servare-keep",
+        "vocare-call",
+        "audire-hear",
+        "tact-touch",
+        "clar-clear",
+        "sol-alone-sun"
       ]
     },
     {
@@ -53,7 +65,13 @@
         "graph-write",
         "chronos-time",
         "dicere-say",
-        "legere-gather"
+        "legere-gather",
+        "gno-know",
+        "ver-true",
+        "quaer-seek",
+        "tempus-time",
+        "nov-new",
+        "auto-self"
       ]
     },
     {
@@ -77,7 +95,13 @@
         "movere-move",
         "vertere-turn",
         "cadere-fall",
-        "agere-act"
+        "agere-act",
+        "sequi-follow",
+        "grad-step",
+        "jacere-throw",
+        "pel-drive",
+        "volv-roll",
+        "flu-flow"
       ]
     },
     {
@@ -101,7 +125,12 @@
         "press-push",
         "claudere-close",
         "solvere-loosen",
-        "parare-ready"
+        "parare-ready",
+        "plicare-fold",
+        "pars-part",
+        "tendere-stretch",
+        "sedere-sit",
+        "work-erg"
       ]
     },
     {
@@ -120,7 +149,18 @@
         "panis-bread",
         "hospes-guest",
         "finire-end",
-        "regere-rule"
+        "regere-rule",
+        "dare-give",
+        "modus-measure",
+        "valere-strong",
+        "pend-hang",
+        "plen-full",
+        "prim-first",
+        "leg-law-word",
+        "loc-place",
+        "mag-great",
+        "min-small",
+        "terr-earth"
       ]
     }
   ],
@@ -613,6 +653,335 @@
       "type": "parallel",
       "bridge": "扶正王者（royal / rule）× 领头首脑（chief / capital）",
       "detail": "古代治理的两大隐喻：caput 源自“人体的头”（首都、船长、首领），regere 源自“拉直引领”（国王、规则、疆域）。"
+    },
+    {
+      "from": "dare-give",
+      "to": "credere-trust",
+      "type": "pie",
+      "bridge": "PIE *deh₃-（给）× *dʰeh₁-（放）",
+      "detail": "dare（给：data / tradition / donate）与 credere（把心放出去：credit）共同构成人类最古老的赠与与托付契约。"
+    },
+    {
+      "from": "dare-give",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "递交馈赠（date / donate）× 派送使命（mission）",
+      "detail": "dare 强调把资料与传统交到手中（data / tradition），mittere 强调把讯息与使者派向远方（message / transmit）。"
+    },
+    {
+      "from": "habere-have",
+      "to": "capere-take",
+      "type": "parallel",
+      "bridge": "持有习惯（habit / able）× 伸手接纳（capable / accept）",
+      "detail": "able（habere 拿得稳）与 capable（capere 装得下）堪称英语表达“有能力”的一对亲密拉丁姐妹！"
+    },
+    {
+      "from": "habere-have",
+      "to": "tenere-hold",
+      "type": "parallel",
+      "bridge": "持守栖居（habitat）× 牢握保持（maintain）",
+      "detail": "habere 描绘安居成习与持守状态（habit / exhibit），tenere 描绘双手托握不松开（contain / sustain）。"
+    },
+    {
+      "from": "plicare-fold",
+      "to": "filum-thread",
+      "type": "parallel",
+      "bridge": "层层折叠（simple / complex）× 细线串连（file / profile）",
+      "detail": "人类最初的手工造物动作：一根细线串起纸页，一双巧手把织物折出单层（simple）与繁复（complex）。"
+    },
+    {
+      "from": "plicare-fold",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "折叠编织（apply / imply）× 绳结捆绑（bind / bond）",
+      "detail": "同属造物连结星域：plicare 把多层线索折在一起，bind 用绳结把人与物牢牢系紧。"
+    },
+    {
+      "from": "gen-birth",
+      "to": "bios-life",
+      "type": "parallel",
+      "bridge": "血脉萌发（gene / nature / kind）× 生命历程（biology）",
+      "detail": "gen- 追溯物种与家族的诞生血脉（generation / nation / kind），bios 关注鲜活生命如何生长与共生（symbiosis）。"
+    },
+    {
+      "from": "gen-birth",
+      "to": "ferre-bear",
+      "type": "parallel",
+      "bridge": "诞生血脉（native / gene）× 怀胎孕育（birth / fertile）",
+      "detail": "英语谈论生命起源的两大印欧巨头：*ǵénh₁-（nature / kind / king）与 *bher-（birth / fertile）。"
+    },
+    {
+      "from": "gno-know",
+      "to": "videre-see",
+      "type": "pie",
+      "bridge": "看见即知晓（*weyd- 智 × *ǵneh₃- 知）",
+      "detail": "videre 的印欧本源生出 wise / wisdom（见多识广的智慧），与 *ǵneh₃-（know / recognize / diagnose）并立为人类认知双峰。"
+    },
+    {
+      "from": "gno-know",
+      "to": "memor-mindful",
+      "type": "parallel",
+      "bridge": "辨认认知（know / note）× 铭记回忆（memory / mind）",
+      "detail": "先认出并做记号（recognize / notice），再收入心湖长久铭记（remember / monument）。"
+    },
+    {
+      "from": "gno-know",
+      "to": "signum-mark",
+      "type": "parallel",
+      "bridge": "认知笔记（note / notify）× 视觉印记（sign / design）",
+      "detail": "note 是在纸边留下让人“知道”的注记，sign 是在世界留下让人一眼看懂的标志。"
+    },
+    {
+      "from": "pars-part",
+      "to": "skeran-cut",
+      "type": "parallel",
+      "bridge": "拉丁切分一份（part / partner）× 日耳曼利刃切分（share / shear）",
+      "detail": "拉丁 pars（part / apartment / department）与日耳曼 *skeraną（share / shore）是对“切分共享”的绝妙双语呼应！"
+    },
+    {
+      "from": "modus-measure",
+      "to": "metron-measure",
+      "type": "parallel",
+      "bridge": "拉丁分寸样板（model / modern）× 希腊精准尺规（meter / symmetry）",
+      "detail": "拉丁 modus 偏重恰如其分的分寸与医治（modest / medicine），希腊 metron 偏重精确丈量与几何对称（diameter / geometry）。"
+    },
+    {
+      "from": "sequi-follow",
+      "to": "cedere-go",
+      "type": "parallel",
+      "bridge": "紧随其后（second / consequence）× 步步前行（proceed / succeed）",
+      "detail": "sequi 描绘一环扣一环的因果跟随（sequence / pursue），cedere 描绘顺畅推进直至成功（process / succeed）。"
+    },
+    {
+      "from": "tendere-stretch",
+      "to": "tenere-hold",
+      "type": "pie",
+      "bridge": "PIE *ten-（拉紧伸展 → 握持不放）",
+      "detail": "tendere（tent / attention / extend）与 tenere（contain / maintain / sustain）出自完全相同的原始印欧词根 *ten-（拉紧）！"
+    },
+    {
+      "from": "tendere-stretch",
+      "to": "ster-spread",
+      "type": "parallel",
+      "bridge": "拉紧琴弦（tense / extend）× 平铺展开（street / structure）",
+      "detail": "两种延展之力：tendere 把帆布与注意力拉直绷紧，ster- 把石板与麦秆平平铺展开来。"
+    },
+    {
+      "from": "ver-true",
+      "to": "dicere-say",
+      "type": "compound",
+      "bridge": "verdict（真实 verus + 说出 dict）",
+      "detail": "verdict（裁决）把“真实”（verus）与“宣告”（dicere）焊成一体，字面正是“说出真相”。"
+    },
+    {
+      "from": "ver-true",
+      "to": "facere-make",
+      "type": "compound",
+      "bridge": "verify（真实 verus + 做实 facere）",
+      "detail": "verify（核实）把 verus（真实）与 facere（做出）拼合，意为“通过检验让真实落到实处”。"
+    },
+    {
+      "from": "animus-breath",
+      "to": "spirare-breathe",
+      "type": "parallel",
+      "bridge": "生命灵魂气息（animal / animate）× 一呼一吸灵感（spirit / inspire）",
+      "detail": "拉丁语里最诗意的呼吸双星：anima 赋予万物生命与动画活力，spirare 吹进灵感（inspire）与远大志向（aspire）。"
+    },
+    {
+      "from": "spirare-breathe",
+      "to": "bios-life",
+      "type": "parallel",
+      "bridge": "呼吸吐纳（respire / spirit）× 鲜活生命（biology / survive）",
+      "detail": "有呼吸便有生命：spirare 描绘生命每一次吸气呼气，bios 描绘生命体如何演化共存。"
+    },
+    {
+      "from": "vocare-call",
+      "to": "phone-sound",
+      "type": "parallel",
+      "bridge": "拉丁人声呼唤（voice / vocabulary）× 希腊声波乐音（symphony / telephone）",
+      "detail": "vocare 侧重开口呼唤与词汇命名（advocate / vocation），phone 侧重声学传播与交响共鸣（microphone / phonics）。"
+    },
+    {
+      "from": "audire-hear",
+      "to": "phone-sound",
+      "type": "parallel",
+      "bridge": "静心倾听（audio / audience）× 发出声响（telephone / symphony）",
+      "detail": "听与说的完美配对：phone 发出跨越空间的声波，audire 静静接住每一段乐声与指令（obey）。"
+    },
+    {
+      "from": "audire-hear",
+      "to": "videre-see",
+      "type": "parallel",
+      "bridge": "我听见（audio）× 我看见（video）",
+      "detail": "现代视听媒介的拉丁双子星：audio（audire 第一人称“我听”）与 video（videre 第一人称“我看”）。"
+    },
+    {
+      "from": "grad-step",
+      "to": "pes-foot",
+      "type": "parallel",
+      "bridge": "拾级迈步（grade / progress）× 双脚丈量（pedal / expedition）",
+      "detail": "pes 聚焦于双脚与起步远征（pioneer / pedestrian），gradus 聚焦于脚下步步攀登的台阶与进度（graduate / degree）。"
+    },
+    {
+      "from": "jacere-throw",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "用力抛射（project / reject / jet）× 派送传讯（mission / transmit）",
+      "detail": "一对充满方向感的拉丁动词：jacere 像抛球与光束投射（object / projector），mittere 像派信使与信号放行（message / permit）。"
+    },
+    {
+      "from": "sedere-sit",
+      "to": "stare-stand",
+      "type": "parallel",
+      "bridge": "安稳落座（sit / president / settle）⟷ 稳固站立（stand / state / stable）",
+      "detail": "坐与站共同铸就了人类制度词汇：站定成“国家”（state），坐到最前端主持成“总统”（president）！"
+    },
+    {
+      "from": "curr-love-care",
+      "to": "servare-keep",
+      "type": "parallel",
+      "bridge": "挂心照料（cure / secure / curious）× 守护留存（preserve / observe）",
+      "detail": "cura 带来治愈、无忧安全感与策展热忱，servare 带来珍藏古迹与自然保护。"
+    },
+    {
+      "from": "valere-strong",
+      "to": "hal-whole",
+      "type": "parallel",
+      "bridge": "强健价值（value / valid / available）× 完好健康（whole / heal / health）",
+      "detail": "拉丁 valere 与日耳曼 *hailaz 同为古代祝酒祈福词——祝你强健有力（value），祝你完好安康（health）！"
+    },
+    {
+      "from": "tact-touch",
+      "to": "sentire-feel",
+      "type": "parallel",
+      "bridge": "指尖触碰（contact / tactile / entire）× 五官知觉（sense / sensitive / scent）",
+      "detail": "人类感官图谱的紧密邻邦：tangere 聚焦肌肤触感与完整无损（integrity），sentire 聚焦五官洞察与常识判断（sense）。"
+    },
+    {
+      "from": "pel-drive",
+      "to": "agere-act",
+      "type": "parallel",
+      "bridge": "用力推动（impulse / propel / appeal）× 驱动行动（act / agent / react）",
+      "detail": "pellere 描绘猛推与心跳搏动（pulse / push），agere 描绘持续驱动与执行（action / agenda）。"
+    },
+    {
+      "from": "pend-hang",
+      "to": "sal-salt",
+      "type": "parallel",
+      "bridge": "天平称重付钱（spend / expensive）× 买盐津贴（salary）",
+      "detail": "古代货币史的两扇窗口：古罗马士兵领盐当薪水（salary），商人在天平上吊秤白银付账（spend / pound）！"
+    },
+    {
+      "from": "plen-full",
+      "to": "hal-whole",
+      "type": "parallel",
+      "bridge": "盈满丰沛（full / plenty / complete）× 完整无缺（whole / wholesome）",
+      "detail": "两种圆满之美：*pleh₁- 是杯中注满、众人汇聚（people / public），*hailaz 是器物无缺、身心健全（heal / holiday）。"
+    },
+    {
+      "from": "prim-first",
+      "to": "portare-carry",
+      "type": "pie",
+      "bridge": "PIE *per-（向前第一 → 穿过渡口）",
+      "detail": "first / prime / before（走在最前）与 port / transport / ferry（穿行渡过）竟同出自古老的原始印欧空间词根 *per-！"
+    },
+    {
+      "from": "quaer-seek",
+      "to": "venire-come",
+      "type": "parallel",
+      "bridge": "一路追问（question / acquire / require）× 探索撞见（invent / adventure）",
+      "detail": "科学发现的完整闭环：先满怀疑问不断追寻（quest / inquire），再深入未知撞见答案（invent）。"
+    },
+    {
+      "from": "cur-heart-love",
+      "to": "kard-heart",
+      "type": "parallel",
+      "bridge": "热爱信赖（love / believe / friend）× 心口勇气（courage / cordial）",
+      "detail": "英语最温暖的情感星团：一颗跳动的心（cor）生出勇气与诚挚，发自内心的珍视（*lewbʰ- / amare）生出爱、自由与信念。"
+    },
+    {
+      "from": "leg-law-word",
+      "to": "regere-rule",
+      "type": "parallel",
+      "bridge": "公正誓约（just / judge / law）× 直尺准绳（rule / right / correct）",
+      "detail": "法治与公平的两大支柱：regere 提供笔直无偏的准绳（rule / right），jus 与 lagu 确立众人共守的正义与法度（justice / law）。"
+    },
+    {
+      "from": "tempus-time",
+      "to": "chronos-time",
+      "type": "parallel",
+      "bridge": "拉丁时节（temporary / temperature / time）× 希腊时间轴（chronicle / synchronize）",
+      "detail": "英语时间词群的拉丁与希腊双璧：chronos 刻画严密年代线与同步，tempus 刻画季节冷暖、节拍与当代。"
+    },
+    {
+      "from": "loc-place",
+      "to": "ponere-place",
+      "type": "parallel",
+      "bridge": "大地坐标（local / locate / allocate）× 落子摆放（position / compose）",
+      "detail": "locus 标定空间里的具体地点，ponere 决定物体在这方地点上的姿态与摆放。"
+    },
+    {
+      "from": "mag-great",
+      "to": "min-small",
+      "type": "parallel",
+      "bridge": "宏大更多（major / master / much）⟷ 细微减少（minor / minute / menu）",
+      "detail": "星图上最工整的一组大小反义对仗：拉丁 magnus 与 minor 在现代英语里撑起了绝大多数“大小、主次、增减”表达！"
+    },
+    {
+      "from": "volv-roll",
+      "to": "vertere-turn",
+      "type": "parallel",
+      "bridge": "卷动演化（evolve / volume / revolution）× 翻转转向（universe / reverse）",
+      "detail": "volvere 像展开古书卷与星体公转，vertere 像轻轻转身与万物合一旋转。"
+    },
+    {
+      "from": "flu-flow",
+      "to": "aqua-water",
+      "type": "parallel",
+      "bridge": "奔涌流淌（flow / fluent / influence）× 清澈水源（water / marine / aquarium）",
+      "detail": "aqua / water 是生命的物质载体，fluere / flow 是水流动起来后的韵律、流畅与浸润人心的影响。"
+    },
+    {
+      "from": "clar-clear",
+      "to": "lumin-light",
+      "type": "parallel",
+      "bridge": "澄明宣告（clear / clarify / declare）× 温暖微光（lucid / illuminate / illustrate）",
+      "detail": "lumin 是照进暗夜的光束，clarus 是光线与声音共同带来的清澈透明与响亮明晰。"
+    },
+    {
+      "from": "nov-new",
+      "to": "gen-birth",
+      "type": "parallel",
+      "bridge": "新生创新（new / novel / innovate）× 孕育诞生（generate / nature / renaissance）",
+      "detail": "每一次创新（innovate）都是一次新生：nov- 捕捉前所未见的鲜活感，gen- 捕捉种子萌发与文艺复兴的源头。"
+    },
+    {
+      "from": "sol-alone-sun",
+      "to": "astron-star",
+      "type": "parallel",
+      "bridge": "温暖太阳（solar / sun / solid）× 浩瀚群星（astronaut / stellar / star）",
+      "detail": "白昼仰望的太阳（sol / sun）与黑夜仰望的群星（astron / star），共同照亮人类最早的仰望。"
+    },
+    {
+      "from": "terr-earth",
+      "to": "ghardh-enclose",
+      "type": "parallel",
+      "bridge": "广袤陆地（territory / terrace / Mediterranean）× 围合庭院（garden / courtyard）",
+      "detail": "人类先踏上干爽厚实的陆地（terra），再在上面围起篱笆种出花园与家园（garden / yard）。"
+    },
+    {
+      "from": "work-erg",
+      "to": "facere-make",
+      "type": "parallel",
+      "bridge": "劳作能量（work / energy / organize）× 造物成果（fact / factory / effect）",
+      "detail": "希腊-日耳曼词根 *wérǵom（work / energy）与拉丁词根 facere（factory / perfect）共同撑起了现代创造与工程词汇！"
+    },
+    {
+      "from": "auto-self",
+      "to": "graph-write",
+      "type": "compound",
+      "bridge": "autograph / autobiography（自己 auto- + 书写 graph）",
+      "detail": "亲手写下名字是 autograph，亲笔写下自己的一生就是 autobiography——把 autos 与 graphein 紧密焊接！"
     }
   ],
   "wordRelationTypes": {
@@ -1125,6 +1494,248 @@
       "type": "semantic-shift",
       "label": "讲台朗读 × 值得诵读的传奇",
       "detail": "同出拉丁 legere（拾取、阅读）：教授在台上逐字读讲是 lecture，代代相传“必读之故事”是 legend！"
+    },
+    {
+      "from": "able",
+      "to": "capable",
+      "type": "semantic-shift",
+      "label": "拉丁“拿得稳” × 拉丁“装得下”",
+      "detail": "able 来自 habere（容易握住上手），capable 来自 capere（容量大足以承接），共同撑起英语“有能力”的表达。"
+    },
+    {
+      "from": "simple",
+      "to": "complex",
+      "type": "semantic-shift",
+      "label": "单单一折（sim-plex）⟷ 多层折叠（com-plex）",
+      "detail": "同出拉丁 plicare（折叠）：只有一层毫不弯绕是 simple，多层交错叠在一起就成了 complex！"
+    },
+    {
+      "from": "kind",
+      "to": "nature",
+      "type": "doublet",
+      "label": "PIE *ǵénh₁-（同族本性 → 善良与自然）",
+      "detail": "英语里“善良”（kind）原本指“像对待同族血亲一样待人”，与拉丁 nature（天生本性）、gene（基因）远古同源！"
+    },
+    {
+      "from": "know",
+      "to": "can",
+      "type": "doublet",
+      "label": "懂得怎么做（know）→ 能够做到（can）",
+      "detail": "两者同源 PIE *ǵneh₃-（知晓）：古英语里 can 原本就是“知道、懂得”，因为懂得门道自然就能做到！"
+    },
+    {
+      "from": "audio",
+      "to": "video",
+      "type": "semantic-shift",
+      "label": "拉丁双子星：“我听见” × “我看见”",
+      "detail": "audire（听）与 videre（看）的第一人称现在时直接进入现代生活，成为声音与影像的代名词。"
+    },
+    {
+      "from": "president",
+      "to": "sit",
+      "type": "doublet",
+      "label": "PIE *sed-（坐）：落座 × 坐镇主席台",
+      "detail": "president 字面就是 pre-（最前面）+ sidere（坐）——“坐在最前面主持大局的人”，与日常动词 sit 同源！"
+    },
+    {
+      "from": "cure",
+      "to": "curious",
+      "type": "semantic-shift",
+      "label": "细心医治（cure）→ 满心关切发问（curious）",
+      "detail": "同出拉丁 cura（挂心照料）：对病患上心叫 cure，对世界万物无比上心、忍不住追根究底就是 curious！"
+    },
+    {
+      "from": "secure",
+      "to": "sure",
+      "type": "doublet",
+      "label": "se-cura（毫无挂念）的两种拼写演变",
+      "detail": "古罗马人把“脱离忧虑”（se- + cura）称作 securus，完整保留成了 secure（安全），经法语磨短成了 sure（确信）！"
+    },
+    {
+      "from": "minute",
+      "to": "menu",
+      "type": "doublet",
+      "label": "拉丁“细小份”：一分钟 × 详细菜单",
+      "detail": "同出拉丁 minutus（细微）：把一小时切成细小份成了 minute，把菜肴逐一细列的小清单成了 menu！"
+    },
+    {
+      "from": "fluent",
+      "to": "influence",
+      "type": "semantic-shift",
+      "label": "如水顺滑流淌 → 星辰流入人心",
+      "detail": "同出拉丁 fluere（流淌）：口语流畅是 fluent，古人觉得星辰能量“流入”（in-flu）人间影响命运，造出了 influence 与 flu（流感）！"
+    },
+    {
+      "from": "energy",
+      "to": "work",
+      "type": "doublet",
+      "label": "PIE *wérǵom：希腊“内在做功” × 古英语“工作”",
+      "detail": "physics 里的 energy（en- 在内 + ergon 劳作）和每天的 work，竟然源自同一个原始印欧“劳作”词根！"
+    },
+    {
+      "from": "new",
+      "to": "novel",
+      "type": "doublet",
+      "label": "古英语“新的” × 拉丁“新鲜故事”",
+      "detail": "同出 PIE *néwos（新）：古英语保留为 new / news，拉丁分支把 16 世纪兴起的新体裁长篇故事叫成了 novel（小说）！"
+    },
+    {
+      "from": "water",
+      "to": "hydrogen",
+      "type": "doublet",
+      "label": "PIE *wódr̥（水）：英语 water × 希腊 hydr-",
+      "detail": "日常喝的 water 与化学元素 hydrogen（生水之素：hydr- 水 + gen- 生成）在五千年前是同一个词！"
+    },
+    {
+      "from": "sun",
+      "to": "solar",
+      "type": "doublet",
+      "label": "PIE *sóh₂wl̥：古英语太阳 × 拉丁太阳",
+      "detail": "英语本土名词用 sun，形容词借拉丁同源词 solar，恰好构成“一对跨语支太阳双胞胎”！"
+    },
+    {
+      "from": "data",
+      "to": "date",
+      "type": "doublet",
+      "label": "拉丁 dare（给予）：已知数据 × 交付日期",
+      "detail": "两者完全同源于拉丁语“已经给出的”（data）：科学里“给定的已知事实”是 data，信末“写明交出之日”是 date！"
+    },
+    {
+      "from": "animal",
+      "to": "animation",
+      "type": "semantic-shift",
+      "label": "拥有呼吸的生灵 → 赋予画稿生命",
+      "detail": "同出拉丁 anima（气息灵魂）：有呼吸的生灵叫 animal，让静止画一帧帧“活起来”就是 animation（动画）！"
+    },
+    {
+      "from": "inspire",
+      "to": "spirit",
+      "type": "semantic-shift",
+      "label": "吹进一口气息 → 灵感与精神",
+      "detail": "同出拉丁 spirare（呼吸）：好创意像往胸膛里“吹进一口新气”（in-spire），点燃内在的 spirit（精神）。"
+    },
+    {
+      "from": "depend",
+      "to": "spend",
+      "type": "semantic-shift",
+      "label": "悬在天平上依靠 × 称出银两花费",
+      "detail": "同出拉丁 pendere（悬挂称重）：挂在上面倚靠叫 depend，在古老天平上称出银两付掉就成了 spend！"
+    },
+    {
+      "from": "full",
+      "to": "plenty",
+      "type": "doublet",
+      "label": "PIE *pleh₁-：古英语满盈 × 拉丁丰沛",
+      "detail": "日常形容词 full 和“大量充足” plenty 同源于原始印欧“盈满”，也连通 complete（完整）与 supply（供应）。"
+    },
+    {
+      "from": "first",
+      "to": "primary",
+      "type": "doublet",
+      "label": "PIE *per-：古英语第一 × 拉丁首要",
+      "detail": "英语本土数词 first 与拉丁词根 primary / prime / prince 同根，都指向“站在最前方的第一位”！"
+    },
+    {
+      "from": "love",
+      "to": "believe",
+      "type": "doublet",
+      "label": "PIE *lewbʰ-（珍爱）：爱 × 视作可信",
+      "detail": "英语里“相信”（believe）与“爱”（love）是远古亲戚——字面意思就是“珍视并放在心上信守”！"
+    },
+    {
+      "from": "friend",
+      "to": "free",
+      "type": "doublet",
+      "label": "日耳曼 *frijōną（珍爱）：挚友 × 自由人",
+      "detail": "古代家庭里受珍爱的亲友不是奴仆，由此从“挚爱之人”同时长出了 friend（朋友）与 free（自由）！"
+    },
+    {
+      "from": "evolve",
+      "to": "volume",
+      "type": "semantic-shift",
+      "label": "展开古羊皮卷 → 生物演化与书卷",
+      "detail": "同出拉丁 volvere（卷动展开）：卷成一轴的书是 volume，生命蓝图在亿万年间徐徐“向外展开”便是 evolve！"
+    }
+  ],
+  "pieSuperRoots": [
+    {
+      "id": "pie-per",
+      "pie": "*per-",
+      "meaning": "穿过、向前、第一",
+      "slugs": [
+        "portare-carry",
+        "faran-travel",
+        "prim-first"
+      ],
+      "story": "同一个原始印欧空间词根 *per-，沿着三条路径长出港口搬运（transport）、涉水渡口（ferry / Oxford）与最前第一（first / prime）！"
+    },
+    {
+      "id": "pie-spek",
+      "pie": "*speḱ-",
+      "meaning": "专注凝视与观察",
+      "slugs": [
+        "specere-look",
+        "skopein-view"
+      ],
+      "story": "拉丁 spect-（respect / perspective）与古希腊 -scope（telescope / kaleidoscope）是同一双远古眼睛的东西两支。"
+    },
+    {
+      "id": "pie-kerd",
+      "pie": "*ḱḗr",
+      "meaning": "心脏与托付真心",
+      "slugs": [
+        "kard-heart",
+        "credere-trust"
+      ],
+      "story": "从胸口跳动的心（cor / courage / heart）到把心交托给对方（credit / incredible），勇气与信任同出一颗心！"
+    },
+    {
+      "id": "pie-ten",
+      "pie": "*ten-",
+      "meaning": "拉紧、伸展与握持",
+      "slugs": [
+        "tenere-hold",
+        "tendere-stretch"
+      ],
+      "story": "拉紧帆布撑起帐篷（tent / attention），也化作双手稳稳托握不放（contain / maintain / sustain）。"
+    },
+    {
+      "id": "pie-leg",
+      "pie": "*leǵ-",
+      "meaning": "拾取挑选 → 阅读与逻辑",
+      "slugs": [
+        "legere-gather",
+        "logos-word"
+      ],
+      "story": "田野里弯腰拾穗的动作，在拉丁语里长出 collect / lecture / intelligent，在古希腊语里长出 logic / dialogue！"
+    },
+    {
+      "id": "pie-sker",
+      "pie": "*(s)ker-",
+      "meaning": "切开、裁剪与刻划",
+      "slugs": [
+        "skeran-cut",
+        "scribere-write"
+      ],
+      "story": "用利刃裁剪出 shirt / skirt / share，用尖笔在石板上划出痕迹便成了拉丁书写 scribere（script / describe）！"
+    },
+    {
+      "id": "pie-hreg",
+      "pie": "*h₃reǵ-",
+      "meaning": "笔直拉直与扶正治理",
+      "slugs": [
+        "regere-rule"
+      ],
+      "story": "一根拉直的线条同时长出古英语 right、法语回流 royal / rule 与拉丁 regular / correct / direct / region！"
+    },
+    {
+      "id": "pie-gno",
+      "pie": "*ǵneh₃-",
+      "meaning": "知晓、辨认与标记",
+      "slugs": [
+        "gno-know"
+      ],
+      "story": "横跨三大语支：古英语 know / can、拉丁 recognize / note / noble 与希腊 diagnose 皆出一源！"
     }
   ]
 }

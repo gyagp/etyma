@@ -1,5 +1,5 @@
 .word-roots {
-  max-width: 1140px;
+  max-width: 1460px;
   margin: 0 auto;
 }
 
@@ -2551,5 +2551,519 @@
 @media (max-width: 760px) {
   .phrases-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Star Map Navigation HUD, PIE Ancestry Bar, Cognate Cloud & Multi-Screen Layout
+   ========================================================================== */
+
+.starmap-nav-hud {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.3fr) minmax(180px, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: rgba(6, 20, 17, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  margin-bottom: 14px;
+}
+
+.starmap-nav-search-wrap {
+  position: relative;
+}
+
+.starmap-nav-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #bcd3c5;
+}
+
+.starmap-nav-search:focus-within {
+  border-color: #cef579;
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.starmap-nav-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  padding: 9px 2px;
+  color: #fffef9;
+  font: inherit;
+  font-size: 13px;
+}
+
+.starmap-nav-search input::placeholder {
+  color: #93b0a0;
+}
+
+.starmap-nav-search input:focus {
+  outline: none;
+}
+
+.starmap-clear-search {
+  border: none;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fffef9;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.starmap-jump-results {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  background: #0d2721;
+  border: 1px solid rgba(206, 245, 121, 0.38);
+  border-radius: 14px;
+  padding: 6px;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+  display: grid;
+  gap: 4px;
+}
+
+.starmap-jump-item {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #eef5e7;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.starmap-jump-item:hover {
+  background: rgba(206, 245, 121, 0.16);
+}
+
+.starmap-jump-item strong {
+  color: #cef579;
+}
+
+.starmap-jump-item span {
+  font-size: 12px;
+  color: #b7cfc0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.starmap-jump-empty {
+  display: block;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #a9c4b5;
+}
+
+.starmap-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 12px;
+  color: #9eb9aa;
+}
+
+.starmap-breadcrumb i {
+  font-style: normal;
+  opacity: 0.6;
+}
+
+.crumb-btn {
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #d9e9df;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.crumb-btn:hover,
+.crumb-btn.is-current {
+  background: rgba(206, 245, 121, 0.2);
+  color: #cef579;
+}
+
+.crumb-active {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #cef579;
+  color: #102b24;
+  font-weight: 700;
+}
+
+.starmap-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: end;
+}
+
+.starmap-hud-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+  color: #e6f0e4;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.starmap-hud-btn:hover {
+  border-color: #cef579;
+  background: rgba(206, 245, 121, 0.16);
+  color: #fffef9;
+}
+
+.starmap-zoom-readout {
+  min-width: 42px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #cef579;
+  font-variant-numeric: tabular-nums;
+}
+
+/* PIE Super-Roots Bar */
+.starmap-pie-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+
+.starmap-pie-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5c76b;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.starmap-pie-chips {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: nowrap;
+}
+
+.starmap-pie-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 199, 107, 0.28);
+  background: rgba(245, 199, 107, 0.08);
+  color: #ffe8b3;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.starmap-pie-chip:hover {
+  border-color: #f5c76b;
+  background: rgba(245, 199, 107, 0.18);
+}
+
+.starmap-pie-chip.is-active {
+  background: #f5c76b;
+  border-color: #f5c76b;
+  color: #162e26;
+}
+
+.starmap-pie-chip span {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+/* Emblem cover for cognate-rich roots without static WebP */
+.root-art-emblem {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 25%, #204f43 0%, #112d26 68%, #0a1c18 100%);
+  padding: 20px;
+}
+
+.root-emblem-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.root-emblem-inner small {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--domain-color, #cef579);
+  opacity: 0.9;
+}
+
+.root-emblem-inner strong {
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #fffef9;
+  line-height: 1.15;
+}
+
+.root-emblem-inner span {
+  font-size: 13px;
+  color: #c8ddd0;
+  font-weight: 600;
+}
+
+.root-family-words span.is-more {
+  background: #183d35;
+  color: #cef579;
+}
+
+.inspector-no-thumb {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.inspector-domain-pill-inline {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #102821;
+}
+
+.inspector-origin-inline {
+  font-size: 11px;
+  color: #c5dacc;
+}
+
+.inspector-back-root-inline {
+  border: 1px solid rgba(206, 245, 121, 0.35);
+  background: transparent;
+  color: #cef579;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.inspector-word-btn.is-ext {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: #c9ddd1;
+}
+
+.inspector-word-more {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(245, 199, 107, 0.16);
+  color: #f5c76b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.root-bridge-emblem {
+  width: 78px;
+  height: 58px;
+  border-radius: 12px;
+  border: 2px solid;
+  background: #13322b;
+  color: #cef579;
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+/* Extended Cognate Word Cloud on Detail Page */
+.root-cognates-section {
+  margin-top: 34px;
+}
+
+.root-cognates-section .section-heading h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.root-cognates-cloud {
+  background: #fffef9;
+  border: 1px solid #dce4d6;
+  border-radius: 22px;
+  padding: 20px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.cognate-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid #d5e0cf;
+  background: #f6f9ef;
+  color: #1c3f34;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.14s ease, border-color 0.14s ease;
+}
+
+.cognate-pill.is-core {
+  background: #eaf5cd;
+  border-color: #a9cb73;
+  color: #13362c;
+}
+
+.cognate-pill b {
+  color: #c06834;
+  font-size: 11px;
+}
+
+.cognate-pill:hover,
+.cognate-pill.is-focused {
+  transform: translateY(-1px);
+  border-color: #183d35;
+  background: #cef579;
+  color: #102a23;
+}
+
+.root-word-grid.is-compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ==========================================================================
+   Widescreen (1440px+) & Mobile (<760px) Responsive Enhancements
+   ========================================================================== */
+
+@media (min-width: 1320px) {
+  .starmap-stage-grid {
+    grid-template-columns: minmax(0, 2.05fr) minmax(340px, 0.85fr);
+  }
+  .roots-family-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .phrases-grid,
+  .root-bridges-grid,
+  .domain-atlas-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .root-word-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .starmap-featured-chips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1080px) {
+  .starmap-nav-hud {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .starmap-zoom-controls {
+    justify-self: start;
+  }
+  .root-word-grid.is-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .etyma-header-inner {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .etyma-nav {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .etyma-nav a {
+    white-space: nowrap;
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+  .starmap-domain-bar,
+  .starmap-relation-filters,
+  .roots-domain-tabs,
+  .roots-category-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .starmap-domain-pill,
+  .starmap-rel-pill,
+  .roots-domain-tabs button,
+  .roots-category-tabs button {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .starmap-canvas-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .starmap-svg {
+    min-width: 680px;
+  }
+  .family-galaxy-card {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .family-galaxy-svg {
+    min-width: 640px;
+  }
+  .root-word-grid.is-compact {
+    grid-template-columns: 1fr;
+  }
+  .cognate-pill {
+    padding: 6px 11px;
+    font-size: 13px;
   }
 }
