@@ -42,6 +42,9 @@ function readLocationPath(): string {
   if (window.location.hash.startsWith('#/')) {
     return window.location.hash.slice(1) || '/';
   }
+  if (useHashMode()) {
+    return '/';
+  }
   const base = getBasePath();
   let path = window.location.pathname;
   if (base && (path === base || path.startsWith(base + '/'))) {
