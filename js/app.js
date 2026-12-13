@@ -28,10 +28,25 @@ const QUICK_SUGGESTIONS = [
   'universe',
 ];
 
+function readInitialSidebarCollapsed() {
+  try {
+    const saved = localStorage.getItem('etyma.sidebar.collapsed');
+    if (saved === '1') return true;
+    if (saved === '0') return false;
+  } catch {
+    // ignore
+  }
+  return typeof window !== 'undefined' && window.innerWidth <= 960;
+}
+
 const state = {
   families: [],
   atlas: null,
   membership: null,
+  wordStatus: null,
+  wordIndex: new Map(),
+  allCatalogWords: [],
+  coreCatalogWords: [],
   domainBySlug: new Map(),
   loaded: false,
   loadError: '',
@@ -43,13 +58,23 @@ const state = {
     coveredCoreWords: 0,
     totalCoreWords: 3328,
   },
-  route: { page: 'catalog', slug: null },
+  sidebarCollapsed: readInitialSidebarCollapsed(),
+  route: { page: 'atlas', slug: null },
+  // Roots catalog filters
   category: '全部',
   listDomain: 'all',
   filterQuery: '',
   visibleLimit: 48,
+  // Phrases filters
   phraseQuery: '',
   phraseDomain: 'all',
+  // All words ledger filters
+  wordsScope: 'core', // 'core' | 'all'
+  wordsStatusFilter: 'all', // 'all' | 'in-map' | 'excluded' | 'pending' | specific reason code
+  wordsLetter: 'ALL',
+  wordsQuery: '',
+  wordsPage: 1,
+  // Quick lookup
   exploreInput: '',
   exploreError: '',
   highlightWord: null,
@@ -88,11 +113,14 @@ function parseRouteFromHash() {
   const hash = window.location.hash || '';
   const raw = hash.startsWith('#') ? hash.slice(1) : hash;
   const path = (raw.startsWith('/') ? raw : `/${raw}`).replace(/\/+$/, '') || '/';
-  if (path === '/' || path === '/roots' || path === '/index.html') {
-    return { page: 'catalog', slug: null };
-  }
-  if (path === '/atlas' || path === '/starmap') {
+  if (path === '/' || path === '/atlas' || path === '/starmap' || path === '/index.html') {
     return { page: 'atlas', slug: null };
+  }
+  if (path === '/roots') {
+    return { page: 'roots', slug: null };
+  }
+  if (path === '/words') {
+    return { page: 'words', slug: null };
   }
   if (path === '/phrases') {
     return { page: 'phrases', slug: null };
@@ -129,21 +157,26 @@ function syncRoute() {
     state.mapHighlightPair = null;
     pushMapHistory(state.route.slug);
   }
+  if (typeof window !== 'undefined' && window.innerWidth <= 960) {
+    state.sidebarCollapsed = true;
+  }
   window.scrollTo(0, 0);
   updateDocumentTitle();
   render();
 }
 
 function updateDocumentTitle() {
-  if (state.route.page === 'atlas') {
-    document.title = '词源关系星图 · Etyma';
+  if (state.route.page === 'roots') {
+    document.title = '全部词源家族 · Etyma';
+  } else if (state.route.page === 'words') {
+    document.title = '单词总表与覆盖状态 · Etyma';
   } else if (state.route.page === 'phrases') {
-    document.title = '词源常用词组 · Etyma';
+    document.title = '常用词源词组 · Etyma';
   } else if (state.route.page === 'detail') {
     const family = state.families.find((f) => f.slug === state.route.slug);
     document.title = family ? `${family.root} · ${family.title} · Etyma` : `${state.route.slug} · Etyma`;
   } else {
-    document.title = 'Etyma · 寻根溯源词源星图';
+    document.title = 'Etyma · 英语词源关系星图';
   }
 }
 
@@ -200,14 +233,8 @@ function groupWordsByBranch(words) {
 function findFamilyByWord(rawWord) {
   const normalized = normalizeWord(rawWord);
   if (!normalized) return null;
-  for (const family of state.families) {
-    const exact = (family.words || []).find((w) => normalizeWord(w.word) === normalized);
-    if (exact) return { family, word: normalized };
-  }
-  for (const family of state.families) {
-    const ext = (family.extendedWords || []).find((w) => normalizeWord(w) === normalized);
-    if (ext) return { family, word: normalized };
-  }
+  const hit = state.wordIndex.get(normalized);
+  if (hit) return { family: hit.family, word: normalized };
   for (const family of state.families) {
     const exactPhrase = (family.phrases || []).find(
       (p) => normalizeWord(p.phrase) === normalized,
@@ -226,6 +253,49 @@ function getAllPhrases() {
     }
   }
   return list;
+}
+
+function getWordStatusInfo(word) {
+  const norm = normalizeWord(word);
+  const hit = state.wordIndex.get(norm);
+  if (hit) {
+    return {
+      status: 'in-map',
+      code: 'in-map',
+      badge: '已在星图',
+      label: shortRootLabel(hit.family.root),
+      family: hit.family,
+      domain: state.domainBySlug.get(hit.family.slug),
+      reason: `归属「${hit.family.root}（${hit.family.coreMeaning}）」词源家族`,
+    };
+  }
+  const exCode = state.wordStatus?.exclusions?.[norm];
+  if (exCode && state.wordStatus?.reasons?.[exCode]) {
+    const r = state.wordStatus.reasons[exCode];
+    return {
+      status: 'excluded',
+      code: exCode,
+      badge: r.badge,
+      label: r.label,
+      family: null,
+      domain: null,
+      reason: r.reason,
+    };
+  }
+  const pendingMeta = state.wordStatus?.reasons?.pending || {
+    badge: '待处理',
+    label: '待补充词源',
+    reason: '具备真实历史词源，尚未在当前批次建族；后续可继续扩展纳入星图。',
+  };
+  return {
+    status: 'pending',
+    code: 'pending',
+    badge: pendingMeta.badge,
+    label: pendingMeta.label,
+    family: null,
+    domain: null,
+    reason: pendingMeta.reason,
+  };
 }
 
 function handleLookup(rawInput) {
@@ -252,11 +322,23 @@ function handleLookup(rawInput) {
     state.category = '全部';
     state.listDomain = 'all';
     state.filterQuery = raw;
-    render();
-    document.querySelector('.roots-controls')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    navigate('/roots');
     return;
   }
-  state.exploreError = `当前星图已连接 ${state.families.length} 组词族、${state.coverage.generatedWords.toLocaleString()} 个常见词，暂未收录 “${raw}”，试试点击下方热门词或在星图中漫游。`;
+  // If it exists in catalog (either excluded or pending), jump right to All Words ledger to explain why!
+  const norm = normalizeWord(raw);
+  if (state.membership?.[norm]) {
+    state.exploreError = '';
+    state.exploreInput = '';
+    state.wordsScope = state.membership[norm].includes('core') ? 'core' : 'all';
+    state.wordsStatusFilter = 'all';
+    state.wordsLetter = 'ALL';
+    state.wordsQuery = norm;
+    state.wordsPage = 1;
+    navigate('/words');
+    return;
+  }
+  state.exploreError = `未在当前 ${state.coverage.totalCatalogWords.toLocaleString()} 词库中找到 “${raw}”。`;
   render();
 }
 
@@ -295,35 +377,120 @@ function hydratePhonetics(rootEl) {
   }
 }
 
-function renderHeader() {
-  const isCatalog = state.route.page === 'catalog' || state.route.page === 'detail';
-  const isAtlas = state.route.page === 'atlas';
-  const isPhrases = state.route.page === 'phrases';
+/* ============================================================================
+   Collapsible Left Sidebar Navigation
+   ============================================================================ */
+function renderSidebar() {
+  const page = state.route.page;
+  const c = state.coverage;
   const phraseCount = getAllPhrases().length;
+  const coreSum = state.wordStatus?.summary?.core;
+  const coreExcl = coreSum
+    ? coreSum.func + coreSum.abbrev + coreSum.onomat + coreSum.proper + coreSum.loan + coreSum.obscure
+    : 0;
+  const coreDone = (coreSum?.inMap || c.coveredCoreWords) + coreExcl;
+
   return `
-    <header class="etyma-header">
-      <div class="etyma-header-inner">
-        <a href="#/" class="etyma-brand">
+    <aside class="etyma-sidebar ${state.sidebarCollapsed ? 'is-collapsed' : ''}" aria-label="主侧边导航">
+      <div class="sidebar-top">
+        <a href="#/" class="sidebar-brand">
           <span class="etyma-brand-mark">${ICONS.gitBranch}</span>
-          <span>etyma<span class="etyma-brand-dot">.</span></span>
-          <small>Visual Etymology Atlas</small>
+          <span class="sidebar-brand-text">
+            <strong>etyma<span class="etyma-brand-dot">.</span></strong>
+            <small>Visual Etymology Atlas</small>
+          </span>
         </a>
-        <nav class="etyma-nav" aria-label="主导航">
-          <a href="#/" class="${isCatalog ? 'active' : ''}">
-            ${ICONS.gitBranch}
-            <span>词源图鉴</span>
-          </a>
-          <a href="#/atlas" class="${isAtlas ? 'active' : ''}">
-            ${ICONS.compass}
-            <span>关系星图</span>
-          </a>
-          <a href="#/phrases" class="${isPhrases ? 'active' : ''}">
-            ${ICONS.quote}
-            <span>常用词组${phraseCount ? ` (${phraseCount})` : ''}</span>
-          </a>
-        </nav>
+        <button
+          type="button"
+          class="sidebar-toggle-btn"
+          data-action="toggle-sidebar"
+          aria-label="收起左侧导航"
+          title="隐藏菜单"
+        >
+          ${ICONS.panelLeftClose}
+        </button>
       </div>
-    </header>
+
+      <nav class="sidebar-nav" aria-label="站点导航">
+        <a href="#/" class="sidebar-link ${page === 'atlas' ? 'active' : ''}">
+          ${ICONS.compass}
+          <span>关系星图</span>
+          <b>${state.families.length || 381}</b>
+        </a>
+        <a href="#/roots" class="sidebar-link ${page === 'roots' || page === 'detail' ? 'active' : ''}">
+          ${ICONS.gitBranch}
+          <span>词源家族</span>
+          <b>${state.families.length || 381}</b>
+        </a>
+        <a href="#/words" class="sidebar-link ${page === 'words' ? 'active' : ''}">
+          ${ICONS.list}
+          <span>全部单词</span>
+          <b>${c.totalCoreWords.toLocaleString()}</b>
+        </a>
+        <a href="#/phrases" class="sidebar-link ${page === 'phrases' ? 'active' : ''}">
+          ${ICONS.quote}
+          <span>常用词组</span>
+          <b>${phraseCount}</b>
+        </a>
+      </nav>
+
+      ${
+        state.atlas
+          ? `
+        <div class="sidebar-section">
+          <p class="sidebar-section-title">六大认知星域</p>
+          <div class="sidebar-domains">
+            ${state.atlas.domains
+              .map(
+                (d) => `
+              <button
+                type="button"
+                class="sidebar-domain-btn ${page === 'atlas' && state.mapDomain === d.id ? 'is-active' : ''}"
+                data-sidebar-domain="${escapeHtml(d.id)}"
+              >
+                <i style="background:${d.color}"></i>
+                <span>${escapeHtml(d.name)}</span>
+                <small>${d.slugs.length}</small>
+              </button>`,
+              )
+              .join('')}
+          </div>
+        </div>`
+          : ''
+      }
+
+      <div class="sidebar-coverage-card">
+        <div class="sidebar-cov-row">
+          <span>常见核心词入图</span>
+          <strong>${c.coveredCoreWords.toLocaleString()} / ${c.totalCoreWords.toLocaleString()}</strong>
+        </div>
+        <div class="sidebar-cov-bar">
+          <i class="cov-in" style="width:${((c.coveredCoreWords / Math.max(1, c.totalCoreWords)) * 100).toFixed(1)}%"></i>
+          <i class="cov-ex" style="width:${((coreExcl / Math.max(1, c.totalCoreWords)) * 100).toFixed(1)}%"></i>
+        </div>
+        <small>
+          入图 ${formatCoverageRatio(c.coveredCoreWords, c.totalCoreWords)} · 不适合入图 ${coreExcl} · 已说明 ${formatCoverageRatio(coreDone, c.totalCoreWords)}
+        </small>
+        <a href="#/words" class="sidebar-cov-link">查看未入图原因与待处理词 →</a>
+      </div>
+    </aside>
+
+    ${
+      !state.sidebarCollapsed
+        ? `<div class="sidebar-backdrop" data-action="toggle-sidebar" aria-hidden="true"></div>`
+        : ''
+    }
+
+    <button
+      type="button"
+      class="sidebar-floating-open ${state.sidebarCollapsed ? 'is-visible' : ''}"
+      data-action="toggle-sidebar"
+      aria-label="展开左侧导航菜单"
+      title="展开菜单"
+    >
+      ${ICONS.panelLeftOpen}
+      <span>菜单</span>
+    </button>
   `;
 }
 
@@ -346,23 +513,474 @@ function renderStarMapProps(fullView) {
   };
 }
 
-function renderAtlasPage() {
+/* ============================================================================
+   Page 1 (Home): Single Deduplicated Interactive Constellation Star Map
+   ============================================================================ */
+function renderAtlasHomePage() {
+  const c = state.coverage;
+  const coreSum = state.wordStatus?.summary?.core;
+  const coreExcl = coreSum
+    ? coreSum.func + coreSum.abbrev + coreSum.onomat + coreSum.proper + coreSum.loan + coreSum.obscure
+    : 0;
+  const corePending = coreSum ? coreSum.pending : Math.max(0, c.totalCoreWords - c.coveredCoreWords);
+
   return `
     <div class="word-roots atlas-page">
-      <div class="root-detail-nav">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回词源图鉴首页
-        </button>
-        <span class="small muted">6 大星域 · ${state.families.length} 词源 · ${state.coverage.generatedWords.toLocaleString()} 同源常见词 · ${state.atlas?.links.length || 0} 词根桥</span>
+      <div class="page-heading page-heading-compact">
+        <p class="eyebrow">VISUAL ETYMOLOGY CONSTELLATION</p>
+        <h1>英语词源关系星图</h1>
+        <p>一张全景星空图把 <strong>${c.familyCount} 组词源</strong>、<strong>${c.generatedWords.toLocaleString()} 个常见同源词</strong> 与 <strong>${state.atlas?.links.length || 0} 条跨族血缘连线</strong> 连成完整网络。</p>
       </div>
 
       ${renderStarMap(renderStarMapProps(true))}
+
+      <section class="roots-coverage-bar" aria-label="核心与全量词库覆盖台账">
+        <div class="roots-coverage-main">
+          <div class="roots-coverage-stat">
+            <span class="roots-coverage-label">常见核心词（Core ${c.totalCoreWords.toLocaleString()}）台账进度</span>
+            <div class="roots-coverage-numbers">
+              <strong>${c.coveredCoreWords.toLocaleString()}</strong>
+              <span>已在星图（${formatCoverageRatio(c.coveredCoreWords, c.totalCoreWords)}）</span>
+              <b>不适合入图 ${coreExcl} · 待处理 ${corePending}</b>
+            </div>
+            <div class="roots-coverage-track is-segmented" aria-hidden="true">
+              <i class="seg-in" style="width:${((c.coveredCoreWords / Math.max(1, c.totalCoreWords)) * 100).toFixed(2)}%"></i>
+              <i class="seg-ex" style="width:${((coreExcl / Math.max(1, c.totalCoreWords)) * 100).toFixed(2)}%"></i>
+            </div>
+          </div>
+
+          <div class="roots-coverage-meta">
+            <div>
+              <span>全量词库已入图</span>
+              <strong>${c.coveredCatalogWords.toLocaleString()} / ${c.totalCatalogWords.toLocaleString()}（${formatCoverageRatio(c.coveredCatalogWords, c.totalCatalogWords)}）</strong>
+            </div>
+            <div>
+              <span>常用词源词组</span>
+              <strong>${getAllPhrases().length} 条地道搭配</strong>
+            </div>
+            <div>
+              <span>完整单词审计</span>
+              <a class="text-button" href="#/words">打开全部单词台账 ${ICONS.arrowRight}</a>
+            </div>
+          </div>
+        </div>
+      </section>
 
       ${renderDomainOverviewCards()}
     </div>
   `;
 }
 
+/* ============================================================================
+   Page 2: Roots Family Directory (No duplicate Star Map!)
+   ============================================================================ */
+function renderRootsDirectoryPage() {
+  const visibleFamilies = getVisibleFamilies();
+  const c = state.coverage;
+
+  return `
+    <div class="word-roots">
+      <div class="page-heading">
+        <p class="eyebrow">CURATED ROOT FAMILIES</p>
+        <h1>全部词源家族</h1>
+        <p>共收录 <strong>${c.familyCount} 组词源家族</strong>（含 353 张逐词原创插画与 ${c.generatedWords.toLocaleString()} 个常见同源词），可按认知星域、语源或任意英文词快速检索。</p>
+      </div>
+
+      <section class="roots-explorer-hero">
+        <div class="roots-explorer-copy">
+          <span class="roots-hero-badge">
+            ${ICONS.sparkles} 输入任意英文词或常用词组，直达它的词源家族或状态说明
+          </span>
+          <h2>想知道一个词的“老家”在哪？</h2>
+          <p>
+            试试输入 <strong>knowledge</strong>、<strong>president</strong>、<strong>believe</strong>、<strong>make sense</strong> 或 <strong>coffee</strong>（如暂未入图，将自动为你展示原因说明）。
+          </p>
+          <form class="roots-explore-form" id="explore-form">
+            <label class="sr-only" for="root-explore-input">输入英文单词或常用词组查找词源</label>
+            <input
+              id="root-explore-input"
+              value="${escapeHtml(state.exploreInput)}"
+              placeholder="输入英文单词或词组，例如 knowledge、president、believe、coffee…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="submit" class="button primary" id="explore-submit">
+              ${ICONS.sparkles} 寻根溯源
+            </button>
+          </form>
+          ${
+            state.exploreError
+              ? `<p class="error roots-explore-error" role="alert">${escapeHtml(state.exploreError)}</p>`
+              : ''
+          }
+          <div class="roots-quick-chips">
+            <span>热门试一试：</span>
+            ${QUICK_SUGGESTIONS.map(
+              (word) =>
+                `<button type="button" class="root-quick-chip" data-quick-word="${escapeHtml(word)}">${escapeHtml(word)}</button>`,
+            ).join('')}
+          </div>
+        </div>
+        <div class="roots-hero-preview" aria-hidden="true">
+          <div class="roots-preview-card">
+            <img src="${assetUrl('images/roots/filum-thread/file.webp')}" alt="" />
+            <span>filum（细线）→ file · profile · filament</span>
+          </div>
+          <div class="roots-preview-card">
+            <img src="${assetUrl('images/roots/regere-rule/right.webp')}" alt="" />
+            <span>*h₃reǵ-（拉直）→ right · rule · royal · direct</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="roots-controls">
+        <div class="roots-filter-stack">
+          ${
+            state.atlas
+              ? `
+            <div class="roots-domain-tabs" role="tablist" aria-label="按认知星域筛选">
+              <button
+                type="button"
+                role="tab"
+                aria-selected="${state.listDomain === 'all' ? 'true' : 'false'}"
+                class="${state.listDomain === 'all' ? 'active' : ''}"
+                data-list-domain="all"
+              >全部星域（${state.families.length}）</button>
+              ${state.atlas.domains
+                .map(
+                  (d) => `
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="${state.listDomain === d.id ? 'true' : 'false'}"
+                  class="${state.listDomain === d.id ? 'active' : ''}"
+                  data-list-domain="${escapeHtml(d.id)}"
+                ><i class="domain-chip-dot" style="background:${d.color}"></i>${escapeHtml(d.name)}</button>`,
+                )
+                .join('')}
+            </div>`
+              : ''
+          }
+          <div class="roots-category-tabs" role="tablist" aria-label="按语源筛选">
+            ${ROOT_CATEGORIES.map(
+              (cat) => `
+              <button
+                type="button"
+                role="tab"
+                aria-selected="${state.category === cat ? 'true' : 'false'}"
+                class="${state.category === cat ? 'active' : ''}"
+                data-category="${escapeHtml(cat)}"
+              >${escapeHtml(cat)}</button>`,
+            ).join('')}
+          </div>
+        </div>
+        <label class="roots-filter-box">
+          ${ICONS.search}
+          <input
+            id="root-filter-input"
+            aria-label="筛选已有词族或单词"
+            placeholder="筛选词根、星域、中文含义或任意已连单词…"
+            value="${escapeHtml(state.filterQuery)}"
+          />
+        </label>
+      </div>
+
+      ${renderFamilyGrid(visibleFamilies)}
+    </div>
+  `;
+}
+
+/* ============================================================================
+   Page 3: All Words Ledger (Common Core 3,328 vs Full 20,360 + Status & Reasons)
+   ============================================================================ */
+function getFilteredLedgerWords() {
+  const pool = state.wordsScope === 'core' ? state.coreCatalogWords : state.allCatalogWords;
+  const q = normalizeWord(state.wordsQuery);
+  const letter = state.wordsLetter;
+  const sf = state.wordsStatusFilter;
+
+  const out = [];
+  for (const word of pool) {
+    if (letter !== 'ALL' && word[0]?.toUpperCase() !== letter) continue;
+    const info = getWordStatusInfo(word);
+    if (sf === 'in-map' && info.status !== 'in-map') continue;
+    if (sf === 'excluded' && info.status !== 'excluded') continue;
+    if (sf === 'pending' && info.status !== 'pending') continue;
+    if (
+      sf !== 'all' &&
+      sf !== 'in-map' &&
+      sf !== 'excluded' &&
+      sf !== 'pending' &&
+      info.code !== sf
+    ) {
+      continue;
+    }
+    if (q) {
+      const hay = `${word} ${info.label} ${info.reason}`.toLowerCase();
+      if (!hay.includes(q)) continue;
+    }
+    out.push({ word, info, isCore: Boolean(state.membership?.[word]?.includes('core')) });
+  }
+  return out;
+}
+
+function renderWordsLedgerPage() {
+  const sum =
+    state.wordsScope === 'core'
+      ? state.wordStatus?.summary?.core
+      : state.wordStatus?.summary?.all;
+  const totalPool =
+    state.wordsScope === 'core' ? state.coreCatalogWords.length : state.allCatalogWords.length;
+  const inMapCount = sum?.inMap || 0;
+  const excludedCount = sum
+    ? sum.func + sum.abbrev + sum.onomat + sum.proper + sum.loan + sum.obscure
+    : 0;
+  const pendingCount = sum?.pending || Math.max(0, totalPool - inMapCount - excludedCount);
+  const reasons = state.wordStatus?.reasons || {};
+  const letters = ['ALL', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
+
+  return `
+    <div class="word-roots words-ledger-page">
+      <div class="page-heading">
+        <p class="eyebrow">COMPLETE VOCABULARY COVERAGE LEDGER</p>
+        <h1>全部单词与星图覆盖台账</h1>
+        <p>完整列出词库中每一个单词：已入星图的可一键定位词根，不适合入图的明确标注语言学原因，其余归入「待处理」清单，进度透明可查。</p>
+      </div>
+
+      <!-- Scope Switch: Common Core vs Full Catalog -->
+      <div class="ledger-scope-row">
+        <div class="ledger-scope-tabs" role="tablist" aria-label="切换常见词或全量词库">
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${state.wordsScope === 'core' ? 'true' : 'false'}"
+            class="${state.wordsScope === 'core' ? 'active' : ''}"
+            data-words-scope="core"
+          >常见核心词（${state.coreCatalogWords.length.toLocaleString()}）</button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${state.wordsScope === 'all' ? 'true' : 'false'}"
+            class="${state.wordsScope === 'all' ? 'active' : ''}"
+            data-words-scope="all"
+          >全量词库（${state.allCatalogWords.length.toLocaleString()}）</button>
+        </div>
+
+        <label class="roots-filter-box">
+          ${ICONS.search}
+          <input
+            id="words-ledger-search"
+            aria-label="搜索任意单词或未入图原因"
+            placeholder="搜索单词、词根或原因（如 coffee、dog、click…）"
+            value="${escapeHtml(state.wordsQuery)}"
+          />
+        </label>
+      </div>
+
+      <!-- 3-Part Coverage Breakdown Cards -->
+      <div class="ledger-summary-grid">
+        <button
+          type="button"
+          class="ledger-stat-card is-in ${state.wordsStatusFilter === 'in-map' ? 'is-selected' : ''}"
+          data-words-status="in-map"
+        >
+          <span>已在星图</span>
+          <strong>${inMapCount.toLocaleString()}</strong>
+          <small>${formatCoverageRatio(inMapCount, totalPool)} · 点击筛选查看</small>
+        </button>
+        <button
+          type="button"
+          class="ledger-stat-card is-ex ${state.wordsStatusFilter === 'excluded' ? 'is-selected' : ''}"
+          data-words-status="excluded"
+        >
+          <span>不适合入星图（已说明原因）</span>
+          <strong>${excludedCount.toLocaleString()}</strong>
+          <small>${formatCoverageRatio(excludedCount, totalPool)} · 功能词/缩写/拟声/外来借词等</small>
+        </button>
+        <button
+          type="button"
+          class="ledger-stat-card is-pending ${state.wordsStatusFilter === 'pending' ? 'is-selected' : ''}"
+          data-words-status="pending"
+        >
+          <span>待补充词源（尚未处理）</span>
+          <strong>${pendingCount.toLocaleString()}</strong>
+          <small>${formatCoverageRatio(pendingCount, totalPool)} · 后续可继续建族扩充</small>
+        </button>
+        <button
+          type="button"
+          class="ledger-stat-card is-all ${state.wordsStatusFilter === 'all' ? 'is-selected' : ''}"
+          data-words-status="all"
+        >
+          <span>当前词库总计</span>
+          <strong>${totalPool.toLocaleString()}</strong>
+          <small>已定性 ${formatCoverageRatio(inMapCount + excludedCount, totalPool)}</small>
+        </button>
+      </div>
+
+      <!-- Fine-grained Exclusion Reason Filter Chips -->
+      <div class="ledger-reason-bar" aria-label="按未入图原因细分筛选">
+        <span class="small muted">细化原因：</span>
+        ${['func', 'abbrev', 'onomat', 'proper', 'loan', 'obscure']
+          .map((code) => {
+            const meta = reasons[code];
+            const cnt = sum?.[code] || 0;
+            if (!meta) return '';
+            return `
+            <button
+              type="button"
+              class="ledger-reason-chip ${state.wordsStatusFilter === code ? 'is-active' : ''}"
+              data-words-status="${code}"
+              title="${escapeHtml(meta.reason)}"
+            >
+              ${escapeHtml(meta.label)}（${cnt}）
+            </button>`;
+          })
+          .join('')}
+      </div>
+
+      <!-- A-Z Quick Index -->
+      <div class="ledger-alpha-bar" role="navigation" aria-label="按首字母索引">
+        ${letters
+          .map(
+            (ch) => `
+          <button
+            type="button"
+            class="ledger-alpha-btn ${state.wordsLetter === ch ? 'is-active' : ''}"
+            data-words-letter="${ch}"
+          >${ch === 'ALL' ? '全部' : ch}</button>`,
+          )
+          .join('')}
+      </div>
+
+      ${renderWordsLedgerTable()}
+    </div>
+  `;
+}
+
+function renderWordsLedgerTable() {
+  const PAGE_SIZE = 120;
+  const rows = getFilteredLedgerWords();
+  const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+  const page = Math.min(state.wordsPage, totalPages);
+  const slice = rows.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+
+  if (!rows.length) {
+    return `
+      <div class="roots-empty" id="words-ledger-area">
+        ${ICONS.bookMarked}
+        <h2>当前筛选条件下没有匹配的单词</h2>
+        <button type="button" class="button outline" data-action="clear-words-filter">重置筛选条件</button>
+      </div>
+    `;
+  }
+
+  return `
+    <div id="words-ledger-area">
+      <div class="ledger-meta-bar">
+        <span>共匹配 <strong>${rows.length.toLocaleString()}</strong> 个单词（第 ${page} / ${totalPages} 页）</span>
+        ${
+          totalPages > 1
+            ? `
+          <div class="ledger-pager">
+            <button type="button" class="button outline" data-words-page="${page - 1}" ${page <= 1 ? 'disabled' : ''}>上一页</button>
+            <button type="button" class="button outline" data-words-page="${page + 1}" ${page >= totalPages ? 'disabled' : ''}>下一页</button>
+          </div>`
+            : ''
+        }
+      </div>
+
+      <div class="ledger-table-wrap">
+        <table class="ledger-table">
+          <thead>
+            <tr>
+              <th>单词</th>
+              <th>词库层级</th>
+              <th>星图状态</th>
+              <th>归属词源 / 未入图原因说明</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${slice
+              .map(({ word, info, isCore }) => {
+                const statusClass =
+                  info.status === 'in-map'
+                    ? 'badge-in'
+                    : info.status === 'excluded'
+                      ? 'badge-ex'
+                      : 'badge-pending';
+                return `
+                <tr>
+                  <td class="ledger-word-cell">
+                    <strong>${escapeHtml(word)}</strong>
+                    <button
+                      type="button"
+                      class="ledger-speak-btn"
+                      data-speak="${escapeHtml(word)}"
+                      aria-label="朗读 ${escapeHtml(word)}"
+                      title="浏览器朗读"
+                    >${ICONS.volume}</button>
+                  </td>
+                  <td>
+                    <span class="ledger-tier ${isCore ? 'is-core' : ''}">${isCore ? '常见核心词' : '全量扩展词'}</span>
+                  </td>
+                  <td>
+                    <span class="ledger-status-badge ${statusClass}">${escapeHtml(info.badge)}</span>
+                    ${
+                      info.status !== 'in-map'
+                        ? `<small class="ledger-sub-label">${escapeHtml(info.label)}</small>`
+                        : ''
+                    }
+                  </td>
+                  <td class="ledger-reason-cell">
+                    ${
+                      info.family
+                        ? `<span class="ledger-root-tag" style="--dom-color:${info.domain?.color || '#183d35'}">${escapeHtml(info.family.root)}</span> ${escapeHtml(info.family.coreMeaning)}`
+                        : escapeHtml(info.reason)
+                    }
+                  </td>
+                  <td class="ledger-action-cell">
+                    ${
+                      info.family
+                        ? `
+                      <div class="ledger-action-links">
+                        <a class="text-button" href="#/roots/${escapeHtml(info.family.slug)}">看词族</a>
+                        <button
+                          type="button"
+                          class="text-button"
+                          data-locate-word-slug="${escapeHtml(info.family.slug)}"
+                          data-locate-word="${escapeHtml(word)}"
+                        >星图定位</button>
+                      </div>`
+                        : `<span class="small muted">—</span>`
+                    }
+                  </td>
+                </tr>`;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+
+      ${
+        totalPages > 1
+          ? `
+        <div class="ledger-meta-bar bottom">
+          <span>第 ${page} / ${totalPages} 页 · 每页 ${PAGE_SIZE} 词</span>
+          <div class="ledger-pager">
+            <button type="button" class="button outline" data-words-page="${page - 1}" ${page <= 1 ? 'disabled' : ''}>上一页</button>
+            <button type="button" class="button outline" data-words-page="${page + 1}" ${page >= totalPages ? 'disabled' : ''}>下一页</button>
+          </div>
+        </div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
+/* ============================================================================
+   Page 4: Common Phrases Page
+   ============================================================================ */
 function renderPhrasesPage() {
   const all = getAllPhrases();
   const q = String(state.phraseQuery || '').trim().toLowerCase();
@@ -387,17 +1005,10 @@ function renderPhrasesPage() {
 
   return `
     <div class="word-roots phrases-page">
-      <div class="root-detail-nav">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回词源图鉴
-        </button>
-        <span class="small muted">共收录 ${all.length} 条高频词源词组与习语 · 点击直达所属词族</span>
-      </div>
-
       <div class="page-heading">
         <p class="eyebrow">EVERYDAY PHRASES & IDIOMS BY ROOT</p>
-        <h1>词源里的常用词组</h1>
-        <p>为什么「讲得通」叫 <strong>make sense</strong>、「顺其自然」叫 <strong>of course</strong>、「经验法则」叫 <strong>rule of thumb</strong>？看懂背后的词根画面，整串搭配一眼就记牢。</p>
+        <h1>常用词源词组</h1>
+        <p>精选 <strong>${all.length} 条高频日常词组与习语</strong>——只聚焦最高频实用的地道表达，拆解它们背后的词根画面，整串搭配一眼记牢。</p>
       </div>
 
       <div class="roots-controls">
@@ -505,13 +1116,16 @@ function renderDomainOverviewCards() {
     <section class="domain-atlas-section" aria-label="六大具身认知领域总览">
       <div class="section-heading">
         <h2>六大具身认知星域</h2>
-        <span class="small muted">从身体器官到宇宙秩序，看人类抽象词汇怎样由具体画面生长而出</span>
+        <span class="small muted">从身体器官到宇宙秩序，点击任意星辰进入对应词源图解</span>
       </div>
       <div class="domain-atlas-grid">
         ${state.atlas.domains
           .map((d) => {
             const items = d.slugs.map((s) => familyBySlug.get(s)).filter(Boolean);
             const wordTotal = items.reduce((sum, f) => sum + getFamilyTotalWordCount(f), 0);
+            const topItems = [...items]
+              .sort((a, b) => getFamilyTotalWordCount(b) - getFamilyTotalWordCount(a))
+              .slice(0, 14);
             return `
             <article class="domain-atlas-card" style="--domain-color:${d.color}">
               <div class="domain-atlas-head">
@@ -524,7 +1138,7 @@ function renderDomainOverviewCards() {
               </div>
               <p>${escapeHtml(d.subtitle)}</p>
               <div class="domain-atlas-chips">
-                ${items
+                ${topItems
                   .map(
                     (f) => `
                   <a href="#/roots/${escapeHtml(f.slug)}" class="domain-atlas-chip">
@@ -533,169 +1147,17 @@ function renderDomainOverviewCards() {
                   </a>`,
                   )
                   .join('')}
+                ${
+                  items.length > topItems.length
+                    ? `<button type="button" class="domain-atlas-chip is-more" data-open-domain-roots="${escapeHtml(d.id)}">查看全部 ${items.length} 组 →</button>`
+                    : ''
+                }
               </div>
             </article>`;
           })
           .join('')}
       </div>
     </section>
-  `;
-}
-
-function renderCatalog() {
-  const visibleFamilies = getVisibleFamilies();
-  const c = state.coverage;
-  const pctWidth = Math.min(
-    100,
-    Math.max(1.8, (c.coveredCoreWords / Math.max(1, c.totalCoreWords)) * 100),
-  );
-
-  return `
-    <div class="word-roots">
-      <div class="page-heading">
-        <p class="eyebrow">TRACE EVERY WORD BACK TO ITS IMAGE</p>
-        <h1>寻根溯源</h1>
-        <p>把同出一源的词织进一张星空图谱，用直观血缘和视觉意象看清数千常见英语词的共同源头。</p>
-      </div>
-
-      ${renderStarMap(renderStarMapProps(false))}
-
-      <section class="roots-explorer-hero">
-        <div class="roots-explorer-copy">
-          <span class="roots-hero-badge">
-            ${ICONS.sparkles} 搜索任意已连接单词或常用词组，一键直达它的词源家族
-          </span>
-          <h2>想知道一个词真正的“老家”在哪？</h2>
-          <p>
-            试试输入 <strong>knowledge</strong>、<strong>president</strong>、<strong>believe</strong>、<strong>make sense</strong>
-            或 <strong>rule of thumb</strong>。当前已把 <strong>${c.generatedWords.toLocaleString()} 个常见英文词</strong> 与 <strong>${getAllPhrases().length} 条常用词组</strong> 连进 <strong>${c.familyCount} 组</strong>词源网络。
-          </p>
-          <form class="roots-explore-form" id="explore-form">
-            <label class="sr-only" for="root-explore-input">输入英文单词或常用词组查找词源</label>
-            <input
-              id="root-explore-input"
-              value="${escapeHtml(state.exploreInput)}"
-              placeholder="输入英文单词或词组，例如 knowledge、president、believe、make sense…"
-              autocomplete="off"
-              spellcheck="false"
-            />
-            <button type="submit" class="button primary" id="explore-submit">
-              ${ICONS.sparkles} 寻根溯源
-            </button>
-          </form>
-          ${
-            state.exploreError
-              ? `<p class="error roots-explore-error" role="alert">${escapeHtml(state.exploreError)}</p>`
-              : ''
-          }
-          <div class="roots-quick-chips">
-            <span>热门试一试：</span>
-            ${QUICK_SUGGESTIONS.map(
-              (word) =>
-                `<button type="button" class="root-quick-chip" data-quick-word="${escapeHtml(word)}">${escapeHtml(word)}</button>`,
-            ).join('')}
-          </div>
-        </div>
-        <div class="roots-hero-preview" aria-hidden="true">
-          <div class="roots-preview-card">
-            <img src="${assetUrl('images/roots/filum-thread/file.webp')}" alt="" />
-            <span>filum（细线）→ file · profile · filament</span>
-          </div>
-          <div class="roots-preview-card">
-            <img src="${assetUrl('images/roots/regere-rule/right.webp')}" alt="" />
-            <span>*h₃reǵ-（拉直）→ right · rule · royal · direct</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="roots-coverage-bar" aria-label="寻根溯源词库覆盖进度">
-        <div class="roots-coverage-main">
-          <div class="roots-coverage-stat">
-            <span class="roots-coverage-label">核心常用词覆盖进度（Core 3,328）</span>
-            <div class="roots-coverage-numbers">
-              <strong>${c.coveredCoreWords.toLocaleString()}</strong>
-              <span>/ ${c.totalCoreWords.toLocaleString()} 核心词</span>
-              <b>${formatCoverageRatio(c.coveredCoreWords, c.totalCoreWords)}</b>
-            </div>
-            <div class="roots-coverage-track" aria-hidden="true">
-              <i style="width: ${pctWidth}%"></i>
-            </div>
-          </div>
-
-          <div class="roots-coverage-meta">
-            <div>
-              <span>已连接词源家族</span>
-              <strong>${c.familyCount} 组 · ${getAllPhrases().length} 词组</strong>
-            </div>
-            <div>
-              <span>已连接总词库</span>
-              <strong>${c.coveredCatalogWords.toLocaleString()} / ${c.totalCatalogWords.toLocaleString()}（${formatCoverageRatio(c.coveredCatalogWords, c.totalCatalogWords)}）</strong>
-            </div>
-            <div>
-              <span>跨词源 / 词间连线</span>
-              <strong>${state.atlas?.links.length || 0} 词根桥 · ${state.atlas?.wordLinks?.length || 0} 词桥</strong>
-            </div>
-          </div>
-        </div>
-        <p class="roots-coverage-hint">
-          纯原生零构建词源星图 · 收录 ${c.familyCount} 组词源家族、${c.generatedWords.toLocaleString()} 个常见同源词与 353 张原创词源插画。
-        </p>
-      </section>
-
-      <div class="roots-controls">
-        <div class="roots-filter-stack">
-          ${
-            state.atlas
-              ? `
-            <div class="roots-domain-tabs" role="tablist" aria-label="按认知星域筛选">
-              <button
-                type="button"
-                role="tab"
-                aria-selected="${state.listDomain === 'all' ? 'true' : 'false'}"
-                class="${state.listDomain === 'all' ? 'active' : ''}"
-                data-list-domain="all"
-              >全部星域（${state.families.length}）</button>
-              ${state.atlas.domains
-                .map(
-                  (d) => `
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected="${state.listDomain === d.id ? 'true' : 'false'}"
-                  class="${state.listDomain === d.id ? 'active' : ''}"
-                  data-list-domain="${escapeHtml(d.id)}"
-                ><i class="domain-chip-dot" style="background:${d.color}"></i>${escapeHtml(d.name)}</button>`,
-                )
-                .join('')}
-            </div>`
-              : ''
-          }
-          <div class="roots-category-tabs" role="tablist" aria-label="按语源筛选">
-            ${ROOT_CATEGORIES.map(
-              (cat) => `
-              <button
-                type="button"
-                role="tab"
-                aria-selected="${state.category === cat ? 'true' : 'false'}"
-                class="${state.category === cat ? 'active' : ''}"
-                data-category="${escapeHtml(cat)}"
-              >${escapeHtml(cat)}</button>`,
-            ).join('')}
-          </div>
-        </div>
-        <label class="roots-filter-box">
-          ${ICONS.search}
-          <input
-            id="root-filter-input"
-            aria-label="筛选已有词族或单词"
-            placeholder="筛选词根、星域、中文含义或任意已连单词…"
-            value="${escapeHtml(state.filterQuery)}"
-          />
-        </label>
-      </div>
-
-      ${renderFamilyGrid(visibleFamilies)}
-    </div>
   `;
 }
 
@@ -809,14 +1271,13 @@ function renderWordCardLinks(word, currentSlug) {
   if (!state.atlas?.wordLinks) return '';
   const links = getWordLinksForWord(state.atlas, word);
   if (!links.length) return '';
-  const wordIndex = buildWordIndex(state.families);
   return `
     <div class="word-card-links">
       <span class="word-card-links-label">${ICONS.link} 词间溯源关联</span>
       <div class="word-card-links-chips">
         ${links
           .map((l) => {
-            const info = wordIndex.get(normalizeWord(l.otherWord));
+            const info = state.wordIndex.get(normalizeWord(l.otherWord));
             const meta = state.atlas.wordRelationTypes[l.type];
             if (!info) return '';
             const cross = info.family.slug !== currentSlug;
@@ -849,7 +1310,7 @@ function renderExtendedCognatesSection(family) {
     <section class="root-cognates-section" aria-label="延伸常见同源词网络">
       <div class="section-heading">
         <h2>${ICONS.sparkles} 延伸常见同源词云（+${list.length} 词）</h2>
-        <span class="small muted">点按任意单词即可听美式朗读 · 带星标为 3,328 核心高频词</span>
+        <span class="small muted">点按任意单词即可听美式朗读 · 带星标为常见核心词</span>
       </div>
       <div class="root-cognates-cloud">
         ${list
@@ -940,12 +1401,12 @@ function renderDetail(slug) {
   if (!family) {
     return `
       <div class="word-roots">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回全部词族
+        <button type="button" class="text-button back-link" data-nav="/roots">
+          ${ICONS.arrowLeft} 返回词源家族
         </button>
         <div class="page-heading">
           <h1>暂时找不到这个词源家族</h1>
-          <p>你可以返回词根图鉴浏览全部 ${state.families.length} 组词源家族。</p>
+          <p>你可以返回词源家族列表浏览全部 ${state.families.length} 组词源家族。</p>
         </div>
       </div>
     `;
@@ -959,8 +1420,8 @@ function renderDetail(slug) {
   return `
     <div class="word-roots root-detail-page">
       <div class="root-detail-nav">
-        <button type="button" class="text-button back-link" data-nav="/">
-          ${ICONS.arrowLeft} 返回全部词族
+        <button type="button" class="text-button back-link" data-nav="/roots">
+          ${ICONS.arrowLeft} 返回全部词源家族
         </button>
         <div class="root-detail-actions">
           <button
@@ -1148,7 +1609,7 @@ function renderNotFound() {
         <h1>页面未找到</h1>
         <p>这个地址没有对应的词源页面。</p>
       </div>
-      <button type="button" class="button primary" data-nav="/">返回 Etyma 首页</button>
+      <button type="button" class="button primary" data-nav="/">返回关系星图</button>
     </div>
   `;
 }
@@ -1160,25 +1621,28 @@ function renderMain() {
   if (state.loadError) {
     return `<div class="word-roots"><div class="error">${escapeHtml(state.loadError)}</div></div>`;
   }
-  if (state.route.page === 'atlas') return renderAtlasPage();
+  if (state.route.page === 'roots') return renderRootsDirectoryPage();
+  if (state.route.page === 'words') return renderWordsLedgerPage();
   if (state.route.page === 'phrases') return renderPhrasesPage();
   if (state.route.page === 'detail') return renderDetail(state.route.slug);
   if (state.route.page === 'not-found') return renderNotFound();
-  return renderCatalog();
+  return renderAtlasHomePage();
 }
 
 function render() {
   const root = document.getElementById('root');
   if (!root) return;
   root.innerHTML = `
-    <div class="etyma-shell">
-      ${renderHeader()}
-      <main class="etyma-main" id="main">
-        ${renderMain()}
-      </main>
-      <footer class="etyma-footer">
-        <p>Etyma · Trace words back to their shared roots with visual stories.</p>
-      </footer>
+    <div class="etyma-layout ${state.sidebarCollapsed ? 'sidebar-collapsed' : ''}">
+      ${renderSidebar()}
+      <div class="etyma-content-shell">
+        <main class="etyma-main" id="main">
+          ${renderMain()}
+        </main>
+        <footer class="etyma-footer">
+          <p>Etyma · Visual English Etymology Constellation · 零构建原生静态站点</p>
+        </footer>
+      </div>
     </div>
   `;
   hydratePhonetics(root);
@@ -1192,7 +1656,7 @@ function updateStarMapOnly(preserveSearchFocus = false) {
   }
   const activeId = document.activeElement?.id;
   const selStart = document.activeElement?.selectionStart;
-  obs.outerHTML = renderStarMap(renderStarMapProps(state.route.page === 'atlas'));
+  obs.outerHTML = renderStarMap(renderStarMapProps(true));
   if (preserveSearchFocus && activeId === 'starmap-jump-input') {
     const input = document.getElementById('starmap-jump-input');
     if (input) {
@@ -1209,6 +1673,15 @@ function updateCatalogListOnly() {
     return;
   }
   area.outerHTML = renderFamilyGrid(getVisibleFamilies());
+}
+
+function updateWordsLedgerOnly() {
+  const area = document.getElementById('words-ledger-area');
+  if (!area) {
+    render();
+    return;
+  }
+  area.outerHTML = renderWordsLedgerTable();
 }
 
 function bindEvents() {
@@ -1237,6 +1710,10 @@ function bindEvents() {
     } else if (target.id === 'root-filter-input') {
       state.filterQuery = target.value;
       updateCatalogListOnly();
+    } else if (target.id === 'words-ledger-search') {
+      state.wordsQuery = target.value;
+      state.wordsPage = 1;
+      updateWordsLedgerOnly();
     } else if (target.id === 'phrase-filter-input') {
       state.phraseQuery = target.value;
       const area = document.getElementById('phrases-list-area');
@@ -1283,6 +1760,48 @@ function bindEvents() {
       return;
     }
 
+    const sidebarDomainBtn = event.target.closest('[data-sidebar-domain]');
+    if (sidebarDomainBtn) {
+      event.stopPropagation();
+      const domId = sidebarDomainBtn.getAttribute('data-sidebar-domain') || 'all';
+      state.mapMode = 'roots';
+      state.mapDomain = domId;
+      state.mapPieId = null;
+      state.mapSelectedSlug = null;
+      state.mapSelectedWord = null;
+      state.mapHighlightPair = null;
+      state.mapZoom = 1.45;
+      navigate('/');
+      return;
+    }
+
+    const openDomainRootsBtn = event.target.closest('[data-open-domain-roots]');
+    if (openDomainRootsBtn) {
+      event.stopPropagation();
+      state.listDomain = openDomainRootsBtn.getAttribute('data-open-domain-roots') || 'all';
+      state.category = '全部';
+      state.filterQuery = '';
+      navigate('/roots');
+      return;
+    }
+
+    const locateWordBtn = event.target.closest('[data-locate-word-slug]');
+    if (locateWordBtn) {
+      event.stopPropagation();
+      const slug = locateWordBtn.getAttribute('data-locate-word-slug') || '';
+      const word = locateWordBtn.getAttribute('data-locate-word') || null;
+      state.mapMode = 'roots';
+      state.mapSelectedSlug = slug;
+      state.mapSelectedWord = word;
+      state.mapDomain = 'all';
+      state.mapPieId = null;
+      state.mapHighlightPair = null;
+      state.mapZoom = 1.75;
+      pushMapHistory(slug);
+      navigate('/');
+      return;
+    }
+
     const openAtlasBtn = event.target.closest('[data-open-in-atlas]');
     if (openAtlasBtn) {
       event.stopPropagation();
@@ -1294,12 +1813,47 @@ function bindEvents() {
       state.mapRelation = 'all';
       state.mapPieId = null;
       state.mapHighlightPair = null;
-      state.mapZoom = 1.65;
+      state.mapZoom = 1.75;
       pushMapHistory(targetSlug);
-      navigate('/atlas');
+      navigate('/');
       return;
     }
 
+    // All Words Ledger controls
+    const scopeBtn = event.target.closest('[data-words-scope]');
+    if (scopeBtn) {
+      state.wordsScope = scopeBtn.getAttribute('data-words-scope') || 'core';
+      state.wordsPage = 1;
+      render();
+      return;
+    }
+
+    const statusBtn = event.target.closest('[data-words-status]');
+    if (statusBtn) {
+      const next = statusBtn.getAttribute('data-words-status') || 'all';
+      state.wordsStatusFilter = state.wordsStatusFilter === next && next !== 'all' ? 'all' : next;
+      state.wordsPage = 1;
+      render();
+      return;
+    }
+
+    const letterBtn = event.target.closest('[data-words-letter]');
+    if (letterBtn) {
+      state.wordsLetter = letterBtn.getAttribute('data-words-letter') || 'ALL';
+      state.wordsPage = 1;
+      render();
+      return;
+    }
+
+    const pageBtn = event.target.closest('[data-words-page]');
+    if (pageBtn && !pageBtn.disabled) {
+      state.wordsPage = Math.max(1, Number(pageBtn.getAttribute('data-words-page')) || 1);
+      updateWordsLedgerOnly();
+      document.getElementById('words-ledger-area')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+
+    // Star Map HUD controls
     const jumpStarBtn = event.target.closest('[data-jump-star-slug]');
     if (jumpStarBtn) {
       event.stopPropagation();
@@ -1312,7 +1866,7 @@ function bindEvents() {
       state.mapPieId = null;
       state.mapHighlightPair = null;
       state.mapSearch = '';
-      state.mapZoom = Math.max(state.mapZoom, 1.55);
+      state.mapZoom = Math.max(state.mapZoom, 1.7);
       pushMapHistory(slug);
       updateStarMapOnly();
       return;
@@ -1522,10 +2076,24 @@ function bindEvents() {
     const actionEl = event.target.closest('[data-action]');
     if (actionEl) {
       const action = actionEl.getAttribute('data-action');
-      if (action === 'clear-filter') {
+      if (action === 'toggle-sidebar') {
+        state.sidebarCollapsed = !state.sidebarCollapsed;
+        try {
+          localStorage.setItem('etyma.sidebar.collapsed', state.sidebarCollapsed ? '1' : '0');
+        } catch {
+          // ignore
+        }
+        render();
+      } else if (action === 'clear-filter') {
         state.category = '全部';
         state.listDomain = 'all';
         state.filterQuery = '';
+        render();
+      } else if (action === 'clear-words-filter') {
+        state.wordsStatusFilter = 'all';
+        state.wordsLetter = 'ALL';
+        state.wordsQuery = '';
+        state.wordsPage = 1;
         render();
       } else if (action === 'load-more-families') {
         state.visibleLimit += 60;
@@ -1572,47 +2140,6 @@ function bindEvents() {
   });
 }
 
-async function computeCoverage(families) {
-  const uniqueWords = new Set();
-  for (const family of families) {
-    for (const item of family.words || []) uniqueWords.add(normalizeWord(item.word));
-    for (const ext of family.extendedWords || []) uniqueWords.add(normalizeWord(ext));
-  }
-  state.coverage = {
-    ...state.coverage,
-    familyCount: families.length,
-    generatedWords: uniqueWords.size,
-    coveredCatalogWords: uniqueWords.size,
-  };
-  try {
-    const res = await fetch('./data/membership.json');
-    if (!res.ok) return;
-    const membership = await res.json();
-    state.membership = membership;
-    const keys = Object.keys(membership);
-    let coveredCatalogWords = 0;
-    let coveredCoreWords = 0;
-    for (const word of uniqueWords) {
-      const decks = membership[word];
-      if (decks) {
-        coveredCatalogWords += 1;
-        if (decks.includes('core')) coveredCoreWords += 1;
-      }
-    }
-    state.coverage = {
-      familyCount: families.length,
-      generatedWords: uniqueWords.size,
-      coveredCatalogWords,
-      totalCatalogWords: keys.length,
-      coveredCoreWords,
-      totalCoreWords: keys.filter((k) => membership[k]?.includes('core')).length,
-    };
-    render();
-  } catch {
-    // Keep fallback counts if membership.json is unavailable
-  }
-}
-
 async function boot() {
   bindEvents();
   state.route = parseRouteFromHash();
@@ -1620,13 +2147,17 @@ async function boot() {
   render();
 
   try {
-    const [rootsRes, atlasRes] = await Promise.all([
+    const [rootsRes, atlasRes, statusRes, memberRes] = await Promise.all([
       fetch('./data/word-roots.json'),
       fetch('./data/atlas.json'),
+      fetch('./data/word-status.json'),
+      fetch('./data/membership.json'),
     ]);
     if (!rootsRes.ok) throw new Error(`词源数据加载失败（HTTP ${rootsRes.status}）`);
     const families = await rootsRes.json();
     state.families = Array.isArray(families) ? families : [];
+    state.wordIndex = buildWordIndex(state.families);
+
     if (atlasRes.ok) {
       state.atlas = await atlasRes.json();
       state.domainBySlug = new Map();
@@ -1636,18 +2167,46 @@ async function boot() {
         }
       }
     }
+    if (statusRes.ok) {
+      state.wordStatus = await statusRes.json();
+    }
+    if (memberRes.ok) {
+      const membership = await memberRes.json();
+      state.membership = membership;
+      const keys = Object.keys(membership).sort();
+      state.allCatalogWords = keys;
+      state.coreCatalogWords = keys.filter((k) => membership[k]?.includes('core'));
+
+      let coveredCatalogWords = 0;
+      let coveredCoreWords = 0;
+      for (const word of state.wordIndex.keys()) {
+        const decks = membership[word];
+        if (decks) {
+          coveredCatalogWords += 1;
+          if (decks.includes('core')) coveredCoreWords += 1;
+        }
+      }
+      state.coverage = {
+        familyCount: state.families.length,
+        generatedWords: state.wordIndex.size,
+        coveredCatalogWords,
+        totalCatalogWords: keys.length,
+        coveredCoreWords,
+        totalCoreWords: state.coreCatalogWords.length,
+      };
+    } else {
+      state.coverage.familyCount = state.families.length;
+      state.coverage.generatedWords = state.wordIndex.size;
+      state.coverage.coveredCatalogWords = state.wordIndex.size;
+    }
+
     state.loaded = true;
-    const uniqueWords = buildWordIndex(state.families);
-    state.coverage.familyCount = state.families.length;
-    state.coverage.generatedWords = uniqueWords.size;
-    state.coverage.coveredCatalogWords = uniqueWords.size;
     if (state.route.page === 'detail' && state.route.slug) {
       state.mapSelectedSlug = state.route.slug;
       pushMapHistory(state.route.slug);
     }
     updateDocumentTitle();
     render();
-    void computeCoverage(state.families);
   } catch (error) {
     state.loaded = true;
     state.loadError = error instanceof Error ? error.message : '词源数据加载失败，请刷新重试。';

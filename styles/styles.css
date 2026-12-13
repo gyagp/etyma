@@ -343,3 +343,315 @@ button {
     padding: 22px 16px 48px;
   }
 }
+
+/* ==========================================================================
+   Collapsible Left Sidebar Shell
+   ========================================================================== */
+
+.etyma-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f8f2;
+}
+
+.etyma-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 256px;
+  z-index: 40;
+  background: linear-gradient(180deg, #163932 0%, #0f2923 100%);
+  color: #edf4ea;
+  border-right: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 18px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+  transition: transform 0.22s ease;
+  box-shadow: 4px 0 24px rgba(10, 29, 25, 0.16);
+}
+
+.etyma-sidebar.is-collapsed {
+  transform: translateX(-100%);
+  box-shadow: none;
+}
+
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 4px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fffef9;
+}
+
+.sidebar-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.sidebar-brand-text strong {
+  font-family: Manrope, 'DM Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.sidebar-brand-text small {
+  font-size: 10px;
+  color: #9cb9a9;
+  margin-top: 2px;
+}
+
+.sidebar-toggle-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: #d6e6dc;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(206, 245, 121, 0.18);
+  border-color: #cef579;
+  color: #cef579;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 5px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: #d7e6dc;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fffef9;
+}
+
+.sidebar-link.active {
+  background: #cef579;
+  color: #12312a;
+}
+
+.sidebar-link b {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar-link.active b {
+  background: rgba(18, 49, 42, 0.16);
+}
+
+.sidebar-section {
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.sidebar-section-title {
+  margin: 0 0 8px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #93b2a1;
+  text-transform: uppercase;
+}
+
+.sidebar-domains {
+  display: grid;
+  gap: 3px;
+}
+
+.sidebar-domain-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #cde0d4;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-domain-btn:hover,
+.sidebar-domain-btn.is-active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fffef9;
+}
+
+.sidebar-domain-btn i {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.sidebar-domain-btn small {
+  margin-left: auto;
+  font-size: 11px;
+  color: #8faf9e;
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar-coverage-card {
+  margin-top: auto;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(6, 20, 17, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sidebar-cov-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 12px;
+  color: #b7cfc0;
+}
+
+.sidebar-cov-row strong {
+  color: #cef579;
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar-cov-bar {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  display: flex;
+}
+
+.sidebar-cov-bar .cov-in {
+  display: block;
+  height: 100%;
+  background: #cef579;
+}
+
+.sidebar-cov-bar .cov-ex {
+  display: block;
+  height: 100%;
+  background: #f5c76b;
+}
+
+.sidebar-coverage-card small {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #9eb9aa;
+}
+
+.sidebar-cov-link {
+  font-size: 12px;
+  font-weight: 700;
+  color: #d9f78a;
+}
+
+.sidebar-cov-link:hover {
+  text-decoration: underline;
+}
+
+.sidebar-floating-open {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  z-index: 35;
+  display: none;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(206, 245, 121, 0.38);
+  background: rgba(22, 57, 50, 0.94);
+  color: #fffef9;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(13, 35, 30, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.sidebar-floating-open.is-visible {
+  display: inline-flex;
+}
+
+.sidebar-floating-open:hover {
+  background: #cef579;
+  color: #12312a;
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+.etyma-content-shell {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  margin-left: 256px;
+  transition: margin-left 0.22s ease;
+}
+
+.etyma-layout.sidebar-collapsed .etyma-content-shell {
+  margin-left: 0;
+}
+
+.etyma-layout.sidebar-collapsed .etyma-main {
+  padding-top: 62px;
+}
+
+@media (max-width: 960px) {
+  .etyma-content-shell {
+    margin-left: 0;
+  }
+  .etyma-main {
+    padding-top: 62px;
+  }
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 38;
+    background: rgba(8, 22, 19, 0.5);
+    backdrop-filter: blur(2px);
+  }
+}

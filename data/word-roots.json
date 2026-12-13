@@ -2472,6 +2472,8 @@
       "advise",
       "dislike",
       "guide",
+      "historical",
+      "history",
       "interview",
       "like",
       "likely",
@@ -2501,6 +2503,8 @@
       "evidently",
       "guidance",
       "guided",
+      "historian",
+      "historically",
       "interviewee",
       "interviewer",
       "interviews",
@@ -2643,6 +2647,7 @@
       "opposing",
       "opposite",
       "opposition",
+      "pose",
       "positive",
       "post",
       "proposal",
@@ -2684,6 +2689,7 @@
       "proposed",
       "purposeful",
       "recompose",
+      "repose",
       "repository",
       "superimpose",
       "supposed",
@@ -2982,6 +2988,7 @@
       }
     ],
     "extendedWords": [
+      "arrest",
       "assist",
       "assistance",
       "assistant",
@@ -3006,7 +3013,9 @@
       "rest",
       "restaurant",
       "restore",
+      "staff",
       "stage",
+      "stair",
       "standard",
       "statement",
       "stay",
@@ -3022,6 +3031,7 @@
       "understand",
       "understanding",
       "unsteady",
+      "arresting",
       "assistantship",
       "coexist",
       "consist",
@@ -3072,8 +3082,10 @@
       "stability",
       "stabilization",
       "stabilize",
+      "staffer",
       "stagy",
       "staid",
+      "stairs",
       "stall",
       "stallion",
       "stance",
@@ -4005,6 +4017,7 @@
       "meal",
       "measure",
       "measurement",
+      "metre",
       "millimetre",
       "month",
       "moon",
@@ -4540,6 +4553,8 @@
       }
     ],
     "extendedWords": [
+      "afford",
+      "afraid",
       "experience",
       "experienced",
       "experiment",
@@ -5515,6 +5530,7 @@
       "actual",
       "actually",
       "agency",
+      "ambulance",
       "essay",
       "exact",
       "exactly",
@@ -5536,8 +5552,10 @@
       "agitate",
       "agitated",
       "agitation",
+      "ambassador",
       "ambiguity",
       "ambiguous",
+      "ambush",
       "assay",
       "castigate",
       "castigation",
@@ -6882,6 +6900,7 @@
       "separately",
       "separation",
       "several",
+      "severe",
       "severely",
       "emperor",
       "empirical",
@@ -8440,6 +8459,7 @@
     ],
     "extendedWords": [
       "acknowledge",
+      "cannot",
       "enormous",
       "knowledge",
       "normal",
@@ -8739,7 +8759,8 @@
       "remedial",
       "remedy",
       "remodel",
-      "supermodel"
+      "supermodel",
+      "unpremeditated"
     ],
     "phrases": [
       {
@@ -11670,6 +11691,7 @@
       }
     ],
     "extendedWords": [
+      "flying",
       "influence",
       "affluent",
       "confluence",
@@ -12530,27 +12552,27 @@
       }
     ],
     "extendedWords": [
-      "interest",
-      "presence",
       "essential",
-      "represent",
-      "interested",
       "essentially",
+      "interest",
+      "interested",
       "interesting",
+      "presence",
       "presentation",
+      "represent",
       "representative",
-      "is",
-      "sin",
+      "disinterested",
       "entity",
       "essence",
+      "futuristic",
+      "interestingly",
+      "is",
+      "misrepresent",
       "nonentity",
       "presenter",
       "presently",
-      "futuristic",
-      "misrepresent",
-      "disinterested",
-      "interestingly",
-      "representation"
+      "representation",
+      "sin"
     ],
     "phrases": [
       {
@@ -12648,23 +12670,23 @@
     ],
     "extendedWords": [
       "confidently",
-      "defy",
-      "confide",
-      "defiant",
-      "perfidy",
-      "defiance",
-      "fidelity",
       "affidavit",
-      "federally",
-      "federalism",
-      "federation",
-      "infidelity",
-      "unfaithful",
       "confederate",
-      "confidential",
-      "faithfulness",
       "confederation",
-      "overconfident"
+      "confide",
+      "confidential",
+      "defiance",
+      "defiant",
+      "defy",
+      "faithfulness",
+      "federalism",
+      "federally",
+      "federation",
+      "fidelity",
+      "infidelity",
+      "overconfident",
+      "perfidy",
+      "unfaithful"
     ],
     "phrases": [
       {
@@ -12754,22 +12776,22 @@
       }
     ],
     "extendedWords": [
-      "farms",
-      "firms",
       "affirm",
-      "infirm",
-      "farmers",
-      "farmland",
-      "firmness",
-      "reaffirm",
-      "confirmed",
-      "farmhouse",
-      "infirmary",
-      "infirmity",
       "affirmation",
       "affirmative",
-      "unconfirmed",
-      "confirmation"
+      "confirmation",
+      "confirmed",
+      "farmers",
+      "farmhouse",
+      "farmland",
+      "farms",
+      "firmness",
+      "firms",
+      "infirm",
+      "infirmary",
+      "infirmity",
+      "reaffirm",
+      "unconfirmed"
     ],
     "phrases": [
       {
@@ -12859,24 +12881,24 @@
       }
     ],
     "extendedWords": [
-      "fort",
-      "forte",
-      "forty",
-      "forced",
-      "enforce",
-      "fortify",
-      "forceful",
-      "forcible",
-      "forcibly",
-      "fortress",
-      "fortitude",
-      "reinforce",
       "comforting",
       "discomfort",
       "effortless",
-      "forcefully",
-      "reinforced",
+      "enforce",
       "enforcement",
+      "forced",
+      "forceful",
+      "forcefully",
+      "forcible",
+      "forcibly",
+      "fort",
+      "forte",
+      "fortify",
+      "fortitude",
+      "fortress",
+      "forty",
+      "reinforce",
+      "reinforced",
       "reinforcement",
       "uncomfortably"
     ],
@@ -12968,22 +12990,22 @@
       }
     ],
     "extendedWords": [
-      "fuse",
-      "fuss",
-      "fused",
-      "fussy",
-      "funnel",
-      "fusion",
-      "futile",
-      "infuse",
-      "refund",
       "diffuse",
-      "profuse",
-      "suffuse",
-      "futility",
-      "infusion",
       "diffusion",
+      "funnel",
+      "fuse",
+      "fused",
+      "fusion",
+      "fuss",
+      "fussy",
+      "futile",
+      "futility",
+      "infuse",
+      "infusion",
+      "profuse",
       "profusion",
+      "refund",
+      "suffuse",
       "transfuse",
       "transfusion"
     ],
@@ -13077,13 +13099,13 @@
     "extendedWords": [
       "founded",
       "founder",
-      "profound",
-      "unfounded",
-      "profoundly",
-      "fundamentals",
-      "fundamentally",
       "fundamentalism",
-      "fundamentalist"
+      "fundamentalist",
+      "fundamentally",
+      "fundamentals",
+      "profound",
+      "profoundly",
+      "unfounded"
     ],
     "phrases": [
       {
@@ -13174,16 +13196,16 @@
     ],
     "extendedWords": [
       "political",
-      "politician",
       "politically",
-      "politic",
+      "politician",
+      "impolitic",
+      "metropolis",
+      "metropolitan",
+      "policeman",
       "policing",
       "polished",
-      "impolitic",
-      "policeman",
-      "metropolis",
-      "politicize",
-      "metropolitan"
+      "politic",
+      "politicize"
     ],
     "phrases": [
       {
@@ -13273,20 +13295,20 @@
       }
     ],
     "extendedWords": [
+      "relationship",
       "relatively",
       "translation",
-      "relationship",
-      "dilate",
-      "elated",
       "collate",
       "correlate",
-      "relations",
       "correlated",
-      "relational",
-      "relativity",
-      "translator",
       "correlation",
-      "superlative"
+      "dilate",
+      "elated",
+      "relational",
+      "relations",
+      "relativity",
+      "superlative",
+      "translator"
     ],
     "phrases": [
       {
@@ -13376,17 +13398,17 @@
       }
     ],
     "extendedWords": [
-      "impair",
-      "parity",
-      "umpire",
-      "impaired",
-      "peerless",
-      "disparity",
-      "nonpareil",
       "comparable",
-      "impairment",
       "comparative",
-      "comparatively"
+      "comparatively",
+      "disparity",
+      "impair",
+      "impaired",
+      "impairment",
+      "nonpareil",
+      "parity",
+      "peerless",
+      "umpire"
     ],
     "phrases": [
       {
@@ -13477,25 +13499,25 @@
     ],
     "extendedWords": [
       "competitive",
-      "impetus",
-      "symptom",
       "appetite",
-      "petition",
       "appetizer",
-      "competent",
-      "competing",
-      "feathered",
-      "perpetual",
       "competence",
       "competency",
+      "competent",
+      "competing",
       "competitor",
+      "feathered",
       "helicopter",
+      "impetus",
+      "incompetence",
+      "incompetent",
+      "perpetual",
       "perpetuate",
+      "petition",
       "petitioner",
       "repetition",
       "repetitive",
-      "incompetent",
-      "incompetence"
+      "symptom"
     ],
     "phrases": [
       {
@@ -13585,31 +13607,31 @@
       }
     ],
     "extendedWords": [
-      "deputy",
-      "impute",
-      "repute",
-      "compute",
-      "dispute",
-      "recount",
-      "reputed",
-      "amputate",
-      "counting",
-      "disputes",
-      "putative",
-      "computers",
-      "countless",
-      "disrepute",
-      "reputable",
-      "accountant",
-      "accounting",
-      "imputation",
       "accountable",
+      "accountant",
       "accountants",
+      "accounting",
+      "amputate",
       "computation",
+      "compute",
       "computerize",
       "computerized",
+      "computers",
+      "counting",
+      "countless",
+      "deputy",
+      "dispute",
+      "disputes",
       "disreputable",
-      "indisputable"
+      "disrepute",
+      "imputation",
+      "impute",
+      "indisputable",
+      "putative",
+      "recount",
+      "reputable",
+      "repute",
+      "reputed"
     ],
     "phrases": [
       {
@@ -13706,44 +13728,44 @@
       }
     ],
     "extendedWords": [
-      "critical",
-      "secretly",
       "certainly",
       "concerned",
+      "concerning",
       "criterion",
+      "critical",
       "criticism",
       "criticize",
       "secretary",
+      "secretly",
       "uncertain",
-      "concerning",
-      "critic",
-      "decree",
-      "riddle",
-      "discern",
-      "riddled",
-      "secrete",
-      "criteria",
-      "discreet",
-      "discrete",
       "ascertain",
       "certainty",
-      "criticise",
-      "hypocrite",
-      "secretion",
-      "secretive",
+      "criteria",
+      "critic",
       "critically",
-      "discerning",
-      "discretion",
+      "criticise",
+      "decree",
+      "discern",
       "discernible",
-      "secretarial",
-      "uncertainty",
-      "unconcerned",
+      "discerning",
+      "discreet",
+      "discrete",
+      "discretion",
       "discriminate",
-      "hypocritical",
       "discrimination",
+      "hypocrite",
+      "hypocritical",
       "indiscriminate",
       "indiscriminately",
-      "indiscrimination"
+      "indiscrimination",
+      "riddle",
+      "riddled",
+      "secretarial",
+      "secrete",
+      "secretion",
+      "secretive",
+      "uncertainty",
+      "unconcerned"
     ],
     "phrases": [
       {
@@ -13833,20 +13855,20 @@
       }
     ],
     "extendedWords": [
-      "commons",
       "commoner",
-      "immunity",
-      "immunize",
-      "uncommon",
+      "commonplace",
+      "commons",
+      "commonwealth",
+      "communicative",
       "communion",
       "communism",
       "communist",
+      "immunity",
+      "immunize",
       "remunerate",
-      "commonplace",
-      "commonwealth",
       "remuneration",
       "remunerative",
-      "communicative"
+      "uncommon"
     ],
     "phrases": [
       {
@@ -13937,19 +13959,19 @@
     ],
     "extendedWords": [
       "commerce",
+      "commercialize",
+      "commercially",
+      "commercials",
+      "marketable",
       "marketer",
+      "marketplace",
+      "mercenary",
+      "merchandise",
       "merchant",
       "merciful",
-      "mercenary",
-      "merciless",
-      "mercurial",
-      "marketable",
       "mercifully",
-      "commercials",
-      "marketplace",
-      "merchandise",
-      "commercially",
-      "commercialize"
+      "merciless",
+      "mercurial"
     ],
     "phrases": [
       {
@@ -14040,15 +14062,15 @@
     ],
     "extendedWords": [
       "unpleasant",
-      "plea",
-      "plead",
-      "placid",
+      "complacent",
+      "displease",
+      "displeasure",
       "placate",
       "placebo",
+      "placid",
+      "plea",
+      "plead",
       "pleading",
-      "displease",
-      "complacent",
-      "displeasure",
       "pleasurable"
     ],
     "phrases": [
@@ -14139,12 +14161,12 @@
       }
     ],
     "extendedWords": [
-      "slack",
-      "slacks",
       "languid",
-      "slacken",
       "languish",
-      "relaxation"
+      "relaxation",
+      "slack",
+      "slacken",
+      "slacks"
     ],
     "phrases": [
       {
@@ -14234,9 +14256,9 @@
       }
     ],
     "extendedWords": [
-      "hundredth",
       "centennial",
       "centigrade",
+      "hundredth",
       "percentage"
     ],
     "phrases": [
@@ -14327,15 +14349,15 @@
       }
     ],
     "extendedWords": [
-      "centrally",
-      "eccentric",
+      "centralization",
       "centralize",
-      "concentric",
-      "egocentric",
       "centralized",
+      "centrally",
       "concentrated",
+      "concentric",
+      "eccentric",
       "eccentricity",
-      "centralization"
+      "egocentric"
     ],
     "phrases": [
       {
@@ -14425,20 +14447,20 @@
       }
     ],
     "extendedWords": [
-      "tribute",
-      "tributes",
+      "attributable",
       "attribute",
-      "tributary",
       "attribution",
+      "contributing",
       "contributor",
+      "contributory",
       "distributed",
       "distributor",
-      "retribution",
-      "attributable",
-      "contributing",
-      "contributory",
       "redistribute",
-      "redistribution"
+      "redistribution",
+      "retribution",
+      "tributary",
+      "tribute",
+      "tributes"
     ],
     "phrases": [
       {
@@ -14528,9 +14550,9 @@
       }
     ],
     "extendedWords": [
-      "uncover",
       "coverage",
       "rediscover",
+      "uncover",
       "undercover"
     ],
     "phrases": [
@@ -14622,13 +14644,13 @@
     ],
     "extendedWords": [
       "explanation",
+      "aeroplane",
+      "airplane",
+      "explanatory",
       "plainly",
       "planner",
-      "plateau",
-      "airplane",
       "planners",
-      "aeroplane",
-      "explanatory"
+      "plateau"
     ],
     "phrases": [
       {
@@ -14718,16 +14740,16 @@
       }
     ],
     "extendedWords": [
+      "realisation",
       "realise",
       "realism",
       "realist",
+      "realistically",
+      "realization",
       "surreal",
       "surrealism",
       "surrealist",
-      "realisation",
-      "realization",
-      "unrealistic",
-      "realistically"
+      "unrealistic"
     ],
     "phrases": [
       {
@@ -14818,8 +14840,8 @@
     ],
     "extendedWords": [
       "immanent",
-      "remainder",
-      "impermanent"
+      "impermanent",
+      "remainder"
     ],
     "phrases": [
       {
@@ -14909,26 +14931,26 @@
       }
     ],
     "extendedWords": [
-      "stressed",
       "restricted",
-      "strings",
+      "stressed",
+      "constrain",
+      "constrained",
+      "constraint",
       "outstrip",
       "prestige",
-      "restrain",
-      "strained",
-      "stringer",
-      "constrain",
-      "restraint",
-      "stringent",
-      "constraint",
-      "restrained",
-      "straighten",
-      "constrained",
       "prestigious",
+      "restrain",
+      "restrained",
+      "restraint",
       "restrictive",
+      "straighten",
+      "straightforward",
+      "strained",
+      "stringent",
+      "stringer",
+      "strings",
       "unrestrained",
-      "unrestricted",
-      "straightforward"
+      "unrestricted"
     ],
     "phrases": [
       {
@@ -15019,29 +15041,29 @@
     ],
     "extendedWords": [
       "passenger",
-      "span",
-      "spawn",
       "bypass",
       "compass",
-      "expanse",
-      "impasse",
-      "outpace",
-      "pastime",
-      "surpass",
-      "expanded",
-      "overpass",
-      "passerby",
-      "trespass",
+      "dispassionate",
       "encompass",
+      "expanded",
+      "expanse",
       "expansion",
       "expansive",
-      "impassive",
+      "impasse",
       "impassible",
+      "impassive",
+      "outpace",
+      "overpass",
       "passengers",
+      "passerby",
       "passionate",
-      "trespasser",
       "passionately",
-      "dispassionate"
+      "pastime",
+      "span",
+      "spawn",
+      "surpass",
+      "trespass",
+      "trespasser"
     ],
     "phrases": [
       {
@@ -15131,18 +15153,18 @@
       }
     ],
     "extendedWords": [
-      "sponsored",
       "correspond",
-      "responsive",
-      "sponsorship",
-      "spontaneous",
+      "correspondence",
       "correspondent",
       "corresponding",
+      "correspondingly",
       "irresponsible",
-      "spontaneously",
-      "correspondence",
+      "responsive",
       "responsiveness",
-      "correspondingly"
+      "sponsored",
+      "sponsorship",
+      "spontaneous",
+      "spontaneously"
     ],
     "phrases": [
       {
@@ -15232,11 +15254,11 @@
       }
     ],
     "extendedWords": [
+      "invariable",
+      "invariably",
       "variable",
       "variance",
-      "variously",
-      "invariable",
-      "invariably"
+      "variously"
     ],
     "phrases": [
       {
@@ -15326,43 +15348,45 @@
       }
     ],
     "extendedWords": [
-      "artist",
       "alarmed",
-      "article",
       "alarming",
+      "armed",
+      "article",
+      "artist",
       "artistic",
-      "ordinary",
       "extraordinary",
+      "ordinary",
       "armor",
+      "armored",
       "armory",
       "armour",
-      "disarm",
-      "ornate",
-      "armored",
-      "armoury",
-      "artisan",
-      "harmony",
-      "orderly",
       "armoured",
+      "armoury",
       "artefact",
       "articles",
-      "artifact",
-      "disorder",
-      "ordering",
-      "ornament",
-      "artifacts",
       "articulate",
-      "coordinate",
-      "harmonious",
-      "ordinarily",
-      "ornamental",
-      "coordinated",
-      "coordinator",
-      "subordinate",
       "articulation",
+      "artifact",
+      "artifacts",
+      "artisan",
+      "coordinate",
+      "coordinated",
       "coordination",
+      "coordinator",
+      "disarm",
+      "disorder",
+      "harmonious",
+      "harmony",
       "insubordinate",
-      "ornamentation"
+      "ordering",
+      "orderly",
+      "ordinarily",
+      "ornament",
+      "ornamental",
+      "ornamentation",
+      "ornate",
+      "subordinate",
+      "unarmed"
     ],
     "phrases": [
       {
@@ -15452,18 +15476,23 @@
       }
     ],
     "extendedWords": [
+      "call",
+      "recall",
       "calendar",
+      "called",
+      "caller",
+      "calling",
       "classical",
       "classless",
       "classmate",
-      "counselor",
-      "reconcile",
       "classmates",
       "councillor",
       "counseling",
       "counsellor",
-      "underclass",
-      "reconciliation"
+      "counselor",
+      "reconcile",
+      "reconciliation",
+      "underclass"
     ],
     "phrases": [
       {
@@ -15553,21 +15582,21 @@
       }
     ],
     "extendedWords": [
-      "crew",
       "accrue",
-      "creator",
-      "recruit",
       "creation",
       "creative",
-      "crescent",
-      "recreate",
-      "increased",
-      "recruiter",
       "creativity",
+      "creator",
+      "crescent",
+      "crew",
+      "increased",
+      "recreate",
       "recreation",
+      "recreational",
+      "recruit",
+      "recruiter",
       "recruiting",
-      "recruitment",
-      "recreational"
+      "recruitment"
     ],
     "phrases": [
       {
@@ -15657,9 +15686,9 @@
       }
     ],
     "extendedWords": [
-      "terminate",
       "determining",
       "exterminate",
+      "terminate",
       "termination"
     ],
     "phrases": [
@@ -15752,15 +15781,15 @@
     "extendedWords": [
       "unconscious",
       "conscience",
+      "conscientious",
+      "consciously",
+      "consciousness",
       "omniscient",
       "prescience",
+      "scientifically",
       "scientists",
-      "consciously",
       "subconscious",
-      "conscientious",
-      "consciousness",
-      "unconsciously",
-      "scientifically"
+      "unconsciously"
     ],
     "phrases": [
       {
@@ -15850,27 +15879,27 @@
       }
     ],
     "extendedWords": [
-      "exempt",
-      "redeem",
-      "resume",
-      "consume",
-      "presume",
-      "sampler",
-      "vintage",
       "assuming",
-      "consuming",
-      "exemplify",
-      "exemption",
-      "prompting",
-      "sumptuous",
       "assumption",
-      "presumable",
-      "redemption",
-      "unassuming",
+      "consume",
       "consumerism",
+      "consuming",
       "consumption",
+      "exemplify",
+      "exempt",
+      "exemption",
+      "presumable",
+      "presume",
       "presumption",
-      "presumptuous"
+      "presumptuous",
+      "prompting",
+      "redeem",
+      "redemption",
+      "resume",
+      "sampler",
+      "sumptuous",
+      "unassuming",
+      "vintage"
     ],
     "phrases": [
       {
@@ -15960,13 +15989,13 @@
       }
     ],
     "extendedWords": [
-      "serving",
-      "sergeant",
       "deserving",
       "disservice",
-      "undeserved",
+      "sergeant",
       "serviceable",
-      "subservient"
+      "serving",
+      "subservient",
+      "undeserved"
     ],
     "phrases": [
       {
@@ -16056,24 +16085,24 @@
       }
     ],
     "extendedWords": [
-      "sonata",
-      "sonnet",
-      "unison",
-      "resound",
-      "soundly",
-      "unsound",
-      "resonant",
-      "resonate",
       "consonant",
+      "impersonal",
+      "interpersonal",
+      "personable",
+      "personalize",
       "personnel",
       "resonance",
-      "impersonal",
-      "personable",
+      "resonant",
+      "resonate",
+      "resound",
       "resounding",
+      "sonata",
+      "sonnet",
+      "soundly",
       "soundtrack",
       "supersonic",
-      "personalize",
-      "interpersonal"
+      "unison",
+      "unsound"
     ],
     "phrases": [
       {
@@ -16255,11 +16284,11 @@
       }
     ],
     "extendedWords": [
+      "imaginable",
+      "imaginative",
       "imagined",
       "imitation",
       "imitative",
-      "imaginable",
-      "imaginative",
       "unimaginable"
     ],
     "phrases": [
@@ -16350,13 +16379,13 @@
       }
     ],
     "extendedWords": [
-      "vestige",
+      "investigative",
+      "investigator",
+      "investigators",
       "investor",
       "travesty",
-      "vestment",
-      "investigator",
-      "investigative",
-      "investigators"
+      "vestige",
+      "vestment"
     ],
     "phrases": [
       {
@@ -16449,15 +16478,15 @@
       "alias",
       "alibi",
       "alien",
-      "altered",
       "alienate",
-      "altruism",
-      "alternate",
       "alienation",
       "alteration",
-      "altruistic",
+      "altered",
+      "alternate",
       "alternately",
       "alternation",
+      "altruism",
+      "altruistic",
       "parallelism"
     ],
     "phrases": [
@@ -16548,12 +16577,12 @@
       }
     ],
     "extendedWords": [
-      "based",
-      "basics",
-      "debase",
-      "bastion",
       "baseball",
-      "basement"
+      "based",
+      "basement",
+      "basics",
+      "bastion",
+      "debase"
     ],
     "phrases": [
       {
@@ -16720,10 +16749,10 @@
       }
     ],
     "extendedWords": [
-      "campsite",
-      "champion",
-      "champagne",
       "campaigner",
+      "campsite",
+      "champagne",
+      "champion",
       "championship"
     ],
     "phrases": [
@@ -16814,35 +16843,35 @@
       }
     ],
     "extendedWords": [
-      "decor",
       "decent",
-      "decorum",
-      "dignity",
-      "disdain",
-      "doctors",
-      "paradox",
-      "disciple",
-      "doctoral",
-      "doctrine",
-      "indecent",
-      "orthodox",
+      "decor",
       "decorated",
-      "dignified",
-      "documents",
-      "indignant",
-      "indignity",
-      "orthodoxy",
-      "redecorate",
-      "unorthodox",
       "decorations",
-      "disciplined",
-      "documentary",
-      "indignation",
-      "paradoxical",
+      "decorum",
+      "dignified",
+      "dignity",
+      "disciple",
       "disciplinary",
+      "disciplined",
+      "disdain",
+      "doctoral",
+      "doctors",
+      "doctrine",
+      "documentary",
       "documentation",
+      "documents",
+      "indecent",
+      "indignant",
+      "indignation",
+      "indignity",
+      "orthodox",
+      "orthodoxy",
+      "paradox",
+      "paradoxical",
       "paradoxically",
-      "subdiscipline"
+      "redecorate",
+      "subdiscipline",
+      "unorthodox"
     ],
     "phrases": [
       {
@@ -16933,22 +16962,22 @@
     ],
     "extendedWords": [
       "deserted",
-      "exert",
       "assert",
-      "serial",
-      "consort",
-      "assorted",
-      "deserter",
-      "exertion",
-      "reassert",
       "assertion",
       "assertive",
-      "concerted",
-      "desertion",
-      "insertion",
-      "disconcert",
       "assertiveness",
-      "disconcerting"
+      "assorted",
+      "concerted",
+      "consort",
+      "deserter",
+      "desertion",
+      "disconcert",
+      "disconcerting",
+      "exert",
+      "exertion",
+      "insertion",
+      "reassert",
+      "serial"
     ],
     "phrases": [
       {
@@ -17038,35 +17067,35 @@
       }
     ],
     "extendedWords": [
+      "distinct",
+      "distinction",
+      "distinctive",
+      "distinctively",
+      "distinctly",
+      "distinguished",
+      "etiquette",
+      "extinct",
+      "extinction",
+      "extinguish",
+      "instinct",
+      "instinctive",
+      "instinctively",
+      "lifestyle",
+      "sticker",
+      "stimulate",
+      "stimulating",
+      "stimulation",
+      "stimulus",
+      "stinginess",
       "stingy",
       "stitch",
       "styles",
-      "extinct",
-      "sticker",
       "styling",
       "stylish",
       "stylist",
-      "tickets",
-      "distinct",
-      "instinct",
-      "stimulus",
-      "stylized",
-      "etiquette",
-      "lifestyle",
-      "stimulate",
       "stylistic",
-      "distinctly",
-      "extinction",
-      "extinguish",
-      "stinginess",
-      "distinction",
-      "distinctive",
-      "instinctive",
-      "stimulating",
-      "stimulation",
-      "distinctively",
-      "distinguished",
-      "instinctively"
+      "stylized",
+      "tickets"
     ],
     "phrases": [
       {
@@ -17156,14 +17185,14 @@
       }
     ],
     "extendedWords": [
-      "turmoil",
-      "troubled",
-      "disturbed",
-      "troubling",
-      "turbulent",
-      "turbulence",
       "disturbance",
+      "disturbed",
+      "troubled",
       "troublesome",
+      "troubling",
+      "turbulence",
+      "turbulent",
+      "turmoil",
       "undisturbed"
     ],
     "phrases": [
@@ -17254,15 +17283,15 @@
       }
     ],
     "extendedWords": [
-      "incite",
-      "recite",
-      "kinetic",
-      "recital",
-      "solicit",
       "citation",
       "excitable",
-      "solicitor",
-      "resuscitate"
+      "incite",
+      "kinetic",
+      "recital",
+      "recite",
+      "resuscitate",
+      "solicit",
+      "solicitor"
     ],
     "phrases": [
       {
@@ -17352,13 +17381,13 @@
       }
     ],
     "extendedWords": [
-      "civility",
-      "civilize",
-      "civilised",
-      "civilized",
       "citizenship",
       "civilisation",
-      "civilization"
+      "civilised",
+      "civility",
+      "civilization",
+      "civilize",
+      "civilized"
     ],
     "phrases": [
       {
@@ -17448,17 +17477,17 @@
       }
     ],
     "extendedWords": [
-      "tester",
-      "pretest",
-      "testify",
-      "testing",
-      "protester",
-      "testament",
-      "testimony",
-      "testiness",
       "contestant",
       "detestable",
-      "testimonial"
+      "pretest",
+      "protester",
+      "testament",
+      "tester",
+      "testify",
+      "testimonial",
+      "testimony",
+      "testiness",
+      "testing"
     ],
     "phrases": [
       {
@@ -17548,22 +17577,22 @@
       }
     ],
     "extendedWords": [
-      "subtly",
-      "tissue",
-      "pretext",
-      "textile",
-      "texture",
-      "subtlety",
-      "textbook",
-      "textured",
       "architect",
+      "architectural",
+      "architecture",
       "contextual",
+      "pretext",
+      "subtlety",
+      "subtly",
+      "technicality",
+      "technically",
       "technician",
       "techniques",
-      "technically",
-      "architecture",
-      "technicality",
-      "architectural"
+      "textbook",
+      "textile",
+      "texture",
+      "textured",
+      "tissue"
     ],
     "phrases": [
       {
@@ -17653,14 +17682,14 @@
       }
     ],
     "extendedWords": [
-      "appraise",
-      "precious",
       "appraisal",
-      "priceless",
-      "depreciate",
+      "appraise",
       "appreciation",
       "appreciative",
-      "depreciation"
+      "depreciate",
+      "depreciation",
+      "precious",
+      "priceless"
     ],
     "phrases": [
       {
@@ -17751,15 +17780,15 @@
     ],
     "extendedWords": [
       "approximately",
-      "improper",
-      "reproach",
-      "proximity",
       "approaches",
       "approaching",
       "appropriately",
       "appropriation",
       "approximation",
-      "inappropriate"
+      "improper",
+      "inappropriate",
+      "proximity",
+      "reproach"
     ],
     "phrases": [
       {
@@ -17851,18 +17880,18 @@
     "extendedWords": [
       "unwillingly",
       "willingness",
-      "wells",
+      "benevolent",
+      "involuntary",
+      "malevolent",
       "unwell",
-      "wealthy",
-      "willful",
       "volition",
+      "voluntarily",
       "voluntary",
       "volunteer",
-      "benevolent",
-      "malevolent",
       "volunteers",
-      "involuntary",
-      "voluntarily"
+      "wealthy",
+      "wells",
+      "willful"
     ],
     "phrases": [
       {
@@ -17959,34 +17988,34 @@
       }
     ],
     "extendedWords": [
-      "himself",
       "customer",
-      "yourself",
+      "himself",
       "ourselves",
       "themselves",
-      "ethic",
-      "idiom",
-      "idiot",
-      "ethics",
-      "ethnic",
-      "gossip",
-      "costume",
-      "ethical",
-      "idiotic",
-      "oneself",
-      "selfish",
-      "sibling",
+      "yourself",
       "accustom",
-      "selfless",
+      "accustomed",
+      "costume",
+      "customarily",
       "customary",
       "customers",
       "customize",
+      "ethic",
+      "ethical",
       "ethically",
+      "ethics",
+      "ethnic",
       "ethnicity",
-      "unselfish",
-      "accustomed",
-      "customarily",
-      "selfishness"
+      "gossip",
+      "idiom",
+      "idiot",
+      "idiotic",
+      "oneself",
+      "selfish",
+      "selfishness",
+      "selfless",
+      "sibling",
+      "unselfish"
     ],
     "phrases": [
       {
@@ -18076,17 +18105,17 @@
       }
     ],
     "extendedWords": [
-      "deplore",
-      "implore",
       "applause",
+      "deplorable",
+      "deplore",
+      "exploration",
       "explorer",
       "explosive",
-      "plaintiff",
-      "plausible",
-      "deplorable",
       "explosives",
-      "exploration",
-      "implausible"
+      "implausible",
+      "implore",
+      "plaintiff",
+      "plausible"
     ],
     "phrases": [
       {
@@ -18177,10 +18206,10 @@
     ],
     "extendedWords": [
       "granddaughter",
-      "grandma",
-      "grandpa",
       "grandeur",
       "grandiose",
+      "grandma",
+      "grandpa",
       "grandparents"
     ],
     "phrases": [
@@ -18271,18 +18300,18 @@
       }
     ],
     "extendedWords": [
-      "liberty",
-      "liberate",
+      "deliberation",
       "illiberal",
-      "liberally",
-      "librarian",
-      "libraries",
       "liberalism",
       "liberality",
+      "liberalization",
       "liberalize",
+      "liberally",
+      "liberate",
       "liberation",
-      "deliberation",
-      "liberalization"
+      "liberty",
+      "librarian",
+      "libraries"
     ],
     "phrases": [
       {
@@ -18372,21 +18401,21 @@
       }
     ],
     "extendedWords": [
-      "peg",
-      "fang",
-      "pact",
-      "pages",
-      "repay",
       "appease",
       "compact",
-      "pacific",
-      "payable",
-      "propagate",
-      "repayment",
+      "fang",
       "nonpayment",
+      "pacific",
+      "pact",
+      "pages",
+      "payable",
       "peacefully",
+      "peg",
       "propaganda",
-      "propagation"
+      "propagate",
+      "propagation",
+      "repay",
+      "repayment"
     ],
     "phrases": [
       {
@@ -18476,14 +18505,14 @@
       }
     ],
     "extendedWords": [
-      "acute",
-      "eager",
-      "edged",
       "acidic",
       "acidity",
       "acrobat",
+      "acute",
       "acutely",
+      "eager",
       "eagerly",
+      "edged",
       "vinegar"
     ],
     "phrases": [
@@ -18574,11 +18603,11 @@
       }
     ],
     "extendedWords": [
+      "adaptable",
+      "adaptation",
       "adaptive",
       "aptitude",
-      "coupling",
-      "adaptable",
-      "adaptation"
+      "coupling"
     ],
     "phrases": [
       {
@@ -18668,16 +18697,16 @@
       }
     ],
     "extendedWords": [
-      "equator",
-      "unequal",
       "equality",
       "equalize",
       "equation",
-      "inequity",
+      "equator",
+      "equilibrium",
       "equitable",
       "inadequate",
       "inequality",
-      "equilibrium"
+      "inequity",
+      "unequal"
     ],
     "phrases": [
       {
@@ -18767,15 +18796,15 @@
       }
     ],
     "extendedWords": [
-      "mirage",
+      "admirable",
       "admiral",
       "admirer",
-      "miracle",
-      "smiling",
-      "admirable",
-      "marvelous",
       "marvellous",
-      "miraculous"
+      "marvelous",
+      "miracle",
+      "miraculous",
+      "mirage",
+      "smiling"
     ],
     "phrases": [
       {
@@ -18865,15 +18894,15 @@
       }
     ],
     "extendedWords": [
-      "options",
       "adoption",
       "adoptive",
       "optimism",
       "optimist",
+      "optimistic",
+      "optimization",
       "optimize",
       "optional",
-      "optimistic",
-      "optimization"
+      "options"
     ],
     "phrases": [
       {
@@ -18963,21 +18992,21 @@
       }
     ],
     "extendedWords": [
-      "eldest",
       "abolish",
-      "alumnus",
-      "worldly",
-      "altitude",
       "abolition",
-      "adulthood",
-      "coalition",
-      "unworldly",
-      "worldwide",
-      "adolescent",
-      "alimentary",
-      "underworld",
+      "abolitionist",
       "adolescence",
-      "abolitionist"
+      "adolescent",
+      "adulthood",
+      "alimentary",
+      "altitude",
+      "alumnus",
+      "coalition",
+      "eldest",
+      "underworld",
+      "unworldly",
+      "worldly",
+      "worldwide"
     ],
     "phrases": [
       {
@@ -19067,13 +19096,13 @@
       }
     ],
     "extendedWords": [
-      "antique",
-      "vanguard",
-      "antiquity",
-      "advantages",
       "advancement",
       "advantageous",
-      "disadvantaged"
+      "advantages",
+      "antique",
+      "antiquity",
+      "disadvantaged",
+      "vanguard"
     ],
     "phrases": [
       {
@@ -19170,8 +19199,8 @@
       }
     ],
     "extendedWords": [
-      "angst",
       "angina",
+      "angst",
       "anguish",
       "anguished"
     ],
@@ -19263,18 +19292,18 @@
       }
     ],
     "extendedWords": [
-      "repent",
+      "impenitent",
+      "impunity",
+      "painfully",
+      "painless",
+      "painstaking",
+      "penalize",
       "penalty",
       "penance",
-      "impunity",
-      "painless",
-      "penalize",
       "penitent",
-      "subpoena",
-      "painfully",
       "punishing",
-      "impenitent",
-      "painstaking"
+      "repent",
+      "subpoena"
     ],
     "phrases": [
       {
@@ -19364,10 +19393,10 @@
       }
     ],
     "extendedWords": [
-      "pigment",
-      "pictures",
       "depiction",
-      "picturesque"
+      "pictures",
+      "picturesque",
+      "pigment"
     ],
     "phrases": [
       {
@@ -19457,9 +19486,9 @@
       }
     ],
     "extendedWords": [
-      "cooked",
       "apricot",
       "concoct",
+      "cooked",
       "cookery",
       "cuisine",
       "precocious"
@@ -19552,9 +19581,9 @@
       }
     ],
     "extendedWords": [
-      "electronics",
+      "electromagnetic",
       "electronically",
-      "electromagnetic"
+      "electronics"
     ],
     "phrases": [
       {
@@ -19645,10 +19674,10 @@
     ],
     "extendedWords": [
       "impractical",
+      "impracticality",
       "practicable",
       "practicality",
-      "practitioner",
-      "impracticality"
+      "practitioner"
     ],
     "phrases": [
       {
@@ -19739,10 +19768,10 @@
     ],
     "extendedWords": [
       "unhappiness",
-      "mishap",
-      "hapless",
       "haphazard",
-      "happening"
+      "hapless",
+      "happening",
+      "mishap"
     ],
     "phrases": [
       {
@@ -19832,35 +19861,35 @@
       }
     ],
     "extendedWords": [
-      "somehow",
-      "somebody",
-      "somewhat",
       "similarly",
       "sincerely",
+      "somebody",
+      "somehow",
       "something",
+      "somewhat",
       "somewhere",
-      "seemly",
-      "someday",
-      "someone",
       "assemble",
       "assembly",
-      "ensemble",
-      "resemble",
-      "simulate",
-      "singular",
-      "unseemly",
-      "seemingly",
-      "simulated",
       "assimilate",
-      "dissimilar",
-      "similarity",
-      "simulation",
-      "dissimulate",
-      "resemblance",
-      "singularity",
       "assimilation",
+      "dissimilar",
+      "dissimulate",
+      "ensemble",
+      "resemblance",
+      "resemble",
+      "seemingly",
+      "seemly",
+      "similarity",
+      "simulate",
+      "simulated",
+      "simulation",
       "simultaneous",
-      "simultaneously"
+      "simultaneously",
+      "singular",
+      "singularity",
+      "someday",
+      "someone",
+      "unseemly"
     ],
     "phrases": [
       {
@@ -19950,24 +19979,24 @@
       }
     ],
     "extendedWords": [
-      "decline",
       "climbing",
-      "climax",
-      "clinic",
-      "ladder",
-      "clients",
-      "climber",
-      "incline",
-      "recline",
-      "climatic",
-      "clinical",
-      "inclined",
-      "listener",
-      "declining",
-      "listening",
+      "decline",
       "anticlimax",
+      "clients",
+      "climatic",
+      "climax",
+      "climber",
+      "clinic",
+      "clinical",
       "declination",
-      "inclination"
+      "declining",
+      "inclination",
+      "incline",
+      "inclined",
+      "ladder",
+      "listener",
+      "listening",
+      "recline"
     ],
     "phrases": [
       {
@@ -20057,11 +20086,11 @@
       }
     ],
     "extendedWords": [
-      "readily",
-      "readable",
       "proofread",
-      "readiness",
-      "readership"
+      "readable",
+      "readership",
+      "readily",
+      "readiness"
     ],
     "phrases": [
       {
@@ -20151,10 +20180,10 @@
       }
     ],
     "extendedWords": [
-      "typewriter",
-      "underwrite",
       "handwriting",
       "handwritten",
+      "typewriter",
+      "underwrite",
       "underwriter"
     ],
     "phrases": [
@@ -20245,20 +20274,22 @@
       }
     ],
     "extendedWords": [
-      "fraction",
-      "fracture",
-      "fragment",
-      "infringe",
-      "outbreak",
+      "broken",
       "breakdown",
-      "fragility",
+      "breakthrough",
+      "fraction",
       "fractional",
+      "fracture",
+      "fragility",
+      "fragment",
+      "fragmentation",
       "fragmented",
       "infraction",
-      "refraction",
-      "breakthrough",
+      "infringe",
       "infringement",
-      "fragmentation"
+      "outbreak",
+      "refraction",
+      "unbroken"
     ],
     "phrases": [
       {
@@ -20356,11 +20387,11 @@
     ],
     "extendedWords": [
       "careen",
-      "caring",
-      "daycare",
       "carefree",
       "caretaker",
-      "childcare"
+      "caring",
+      "childcare",
+      "daycare"
     ],
     "phrases": [
       {
@@ -20540,22 +20571,22 @@
       }
     ],
     "extendedWords": [
-      "skilled",
       "skilfully",
+      "skilled",
       "halve",
-      "scald",
-      "shoal",
-      "scaled",
-      "skills",
-      "scallop",
-      "scalding",
-      "skillful",
-      "subscale",
       "preschool",
+      "preschooler",
+      "scald",
+      "scalding",
+      "scaled",
+      "scallop",
       "schooling",
-      "unskilled",
+      "shoal",
+      "skillful",
       "skillfully",
-      "preschooler"
+      "skills",
+      "subscale",
+      "unskilled"
     ],
     "phrases": [
       {
@@ -20645,13 +20676,13 @@
       }
     ],
     "extendedWords": [
-      "stern",
       "steely",
       "steeped",
-      "stiffen",
       "steering",
-      "stubborn",
+      "stern",
+      "stiffen",
       "stiffness",
+      "stubborn",
       "stubbornness"
     ],
     "phrases": [
@@ -20742,9 +20773,9 @@
       }
     ],
     "extendedWords": [
-      "unpack",
+      "backpack",
       "packing",
-      "backpack"
+      "unpack"
     ],
     "phrases": [
       {
@@ -20835,13 +20866,13 @@
     ],
     "extendedWords": [
       "broadcast",
-      "widen",
       "breadth",
-      "broaden",
-      "widespread",
       "broadcaster",
+      "broadcasting",
+      "broaden",
       "rebroadcast",
-      "broadcasting"
+      "widen",
+      "widespread"
     ],
     "phrases": [
       {
@@ -21021,8 +21052,8 @@
       }
     ],
     "extendedWords": [
-      "melodrama",
-      "drastically"
+      "drastically",
+      "melodrama"
     ],
     "phrases": [
       {
@@ -21268,8 +21299,8 @@
       }
     ],
     "extendedWords": [
-      "endearing",
-      "charitable"
+      "charitable",
+      "endearing"
     ],
     "phrases": [
       {
@@ -21359,15 +21390,15 @@
       }
     ],
     "extendedWords": [
-      "chant",
       "cantata",
-      "enchant",
-      "incentive",
+      "chant",
       "disenchant",
+      "disenchanted",
+      "enchant",
       "enchanting",
-      "songwriter",
       "incantation",
-      "disenchanted"
+      "incentive",
+      "songwriter"
     ],
     "phrases": [
       {
@@ -21513,13 +21544,13 @@
     ],
     "extendedWords": [
       "estrange",
+      "estranged",
       "exterior",
       "external",
-      "estranged",
-      "extremity",
-      "extraneous",
       "externalize",
-      "extraordinarily"
+      "extraneous",
+      "extraordinarily",
+      "extremity"
     ],
     "phrases": [
       {
@@ -21609,22 +21640,22 @@
       }
     ],
     "extendedWords": [
-      "inside",
-      "within",
-      "indoors",
       "entrance",
+      "indoors",
+      "inside",
       "interior",
       "internal",
       "interval",
+      "within",
+      "entrancing",
       "insider",
       "interim",
+      "intermediate",
+      "internalize",
       "intimacy",
       "intimate",
-      "intrinsic",
-      "entrancing",
       "intimately",
-      "internalize",
-      "intermediate"
+      "intrinsic"
     ],
     "phrases": [
       {
@@ -21791,9 +21822,9 @@
       }
     ],
     "extendedWords": [
+      "announcement",
       "enunciate",
       "pronounced",
-      "announcement",
       "pronouncement"
     ],
     "phrases": [
@@ -21885,11 +21916,11 @@
     ],
     "extendedWords": [
       "discussion",
-      "dishes",
       "concussion",
+      "dishes",
       "percussion",
-      "repercussion",
-      "percussionist"
+      "percussionist",
+      "repercussion"
     ],
     "phrases": [
       {
@@ -21979,24 +22010,24 @@
       }
     ],
     "extendedWords": [
-      "surround",
       "controlled",
+      "surround",
       "surrounding",
       "surroundings",
       "uncontrolled",
+      "controller",
       "enrol",
-      "rodeo",
-      "rolls",
-      "rotor",
       "enroll",
+      "enrollment",
+      "enrolment",
+      "rodeo",
       "roller",
+      "rolling",
+      "rolls",
       "rotary",
       "rotate",
-      "rolling",
       "rotation",
-      "enrolment",
-      "controller",
-      "enrollment"
+      "rotor"
     ],
     "phrases": [
       {
@@ -22093,8 +22124,8 @@
       }
     ],
     "extendedWords": [
-      "countries",
-      "counterproductive"
+      "counterproductive",
+      "countries"
     ],
     "phrases": [
       {
@@ -22184,22 +22215,22 @@
       }
     ],
     "extendedWords": [
-      "grace",
-      "greet",
-      "agreed",
-      "disgrace",
-      "graceful",
-      "gracious",
-      "greeting",
       "agreeable",
-      "disgraced",
-      "gratitude",
-      "gracefully",
-      "gratefully",
-      "disgraceful",
+      "agreed",
       "congratulate",
+      "congratulation",
       "disagreeable",
-      "congratulation"
+      "disgrace",
+      "disgraced",
+      "disgraceful",
+      "grace",
+      "graceful",
+      "gracefully",
+      "gracious",
+      "gratefully",
+      "gratitude",
+      "greet",
+      "greeting"
     ],
     "phrases": [
       {
@@ -22289,9 +22320,9 @@
       }
     ],
     "extendedWords": [
+      "disappearance",
       "reappear",
-      "transparency",
-      "disappearance"
+      "transparency"
     ],
     "phrases": [
       {
@@ -22470,10 +22501,10 @@
     ],
     "extendedWords": [
       "embarrassment",
-      "debar",
+      "bargaining",
       "barrel",
-      "embargo",
-      "bargaining"
+      "debar",
+      "embargo"
     ],
     "phrases": [
       {
@@ -22564,9 +22595,9 @@
     ],
     "extendedWords": [
       "musician",
-      "muse",
+      "amusement",
       "mosaic",
-      "amusement"
+      "muse"
     ],
     "phrases": [
       {
@@ -22656,8 +22687,8 @@
       }
     ],
     "extendedWords": [
-      "chosen",
-      "choices"
+      "choices",
+      "chosen"
     ],
     "phrases": [
       {
@@ -22747,11 +22778,11 @@
       }
     ],
     "extendedWords": [
-      "honesty",
-      "honorary",
-      "dishonour",
-      "honorable",
       "dishonesty",
+      "dishonour",
+      "honesty",
+      "honorable",
+      "honorary",
       "honourable"
     ],
     "phrases": [
@@ -22842,11 +22873,11 @@
       }
     ],
     "extendedWords": [
-      "cheery",
       "armchair",
       "cathedral",
-      "wheelchair",
-      "chairmanship"
+      "chairmanship",
+      "cheery",
+      "wheelchair"
     ],
     "phrases": [
       {
@@ -22938,12 +22969,12 @@
     "extendedWords": [
       "cheaply",
       "shopping",
+      "cheaper",
       "sales",
+      "salesman",
       "sally",
       "seller",
-      "cheaper",
       "selling",
-      "salesman",
       "shopkeeper"
     ],
     "phrases": [
@@ -23125,15 +23156,15 @@
       }
     ],
     "extendedWords": [
-      "detach",
-      "stocky",
-      "attacks",
+      "attachment",
       "attacker",
+      "attacks",
+      "detach",
       "detached",
+      "detachment",
       "stocking",
       "stockist",
-      "attachment",
-      "detachment"
+      "stocky"
     ],
     "phrases": [
       {
@@ -23226,18 +23257,18 @@
       "everything",
       "everywhere",
       "nevertheless",
-      "aye",
       "aging",
+      "aye",
       "eternal",
-      "teenage",
       "eternity",
-      "everyday",
-      "medieval",
-      "teenager",
       "evergreen",
       "everybody",
+      "everyday",
       "longevity",
-      "middle-aged"
+      "medieval",
+      "middle-aged",
+      "teenage",
+      "teenager"
     ],
     "phrases": [
       {
@@ -23328,20 +23359,20 @@
     ],
     "extendedWords": [
       "downstairs",
-      "underneath",
       "underground",
+      "underneath",
       "downing",
-      "undergo",
       "downside",
       "downtown",
+      "underestimate",
+      "underestimated",
+      "undergo",
       "underline",
+      "underlying",
       "undermine",
       "undertake",
-      "underlying",
       "undertaker",
-      "undertaking",
-      "underestimate",
-      "underestimated"
+      "undertaking"
     ],
     "phrases": [
       {
@@ -23433,31 +23464,31 @@
     "extendedWords": [
       "overall",
       "summary",
-      "upwards",
       "superior",
       "upstairs",
-      "hyper",
-      "super",
+      "upwards",
       "coupon",
-      "overly",
-      "summit",
-      "superb",
-      "supreme",
+      "hyper",
       "overlook",
+      "overly",
+      "overnight",
       "overseas",
       "overtake",
-      "superbly",
-      "overnight",
       "overwhelm",
+      "overwhelming",
+      "overwhelmingly",
       "summarily",
       "summarize",
-      "supremely",
+      "summit",
+      "super",
+      "superb",
+      "superbly",
       "superficial",
-      "superiority",
-      "overwhelming",
+      "superficiality",
       "superficially",
-      "overwhelmingly",
-      "superficiality"
+      "superiority",
+      "supreme",
+      "supremely"
     ],
     "phrases": [
       {
@@ -23547,17 +23578,17 @@
       }
     ],
     "extendedWords": [
-      "utter",
       "outing",
       "outlet",
       "outlook",
       "outrage",
-      "utterly",
       "outraged",
       "outsider",
-      "outweigh",
       "outskirts",
-      "outspoken"
+      "outspoken",
+      "outweigh",
+      "utter",
+      "utterly"
     ],
     "phrases": [
       {
@@ -23647,11 +23678,11 @@
       }
     ],
     "extendedWords": [
-      "crusade",
       "crossing",
+      "crossroads",
       "crossword",
       "crucially",
-      "crossroads",
+      "crusade",
       "excruciating"
     ],
     "phrases": [
@@ -23742,9 +23773,9 @@
       }
     ],
     "extendedWords": [
-      "backing",
+      "aftermath",
       "backbone",
-      "aftermath"
+      "backing"
     ],
     "phrases": [
       {
@@ -23834,10 +23865,10 @@
       }
     ],
     "extendedWords": [
-      "lonely",
-      "although",
       "alongside",
+      "although",
       "altogether",
+      "lonely",
       "almighty",
       "loneliness"
     ],
@@ -23929,19 +23960,19 @@
       }
     ],
     "extendedWords": [
-      "brew",
-      "brood",
-      "broth",
-      "brewer",
+      "breathless",
+      "breathtaking",
       "breeder",
+      "breeding",
+      "brew",
+      "brewer",
       "brewery",
       "brewing",
-      "breeding",
+      "brood",
       "brooding",
-      "brothers",
-      "breathless",
+      "broth",
       "brotherhood",
-      "breathtaking"
+      "brothers"
     ],
     "phrases": [
       {
@@ -24031,17 +24062,17 @@
       }
     ],
     "extendedWords": [
-      "makeup",
-      "making",
-      "remake",
-      "matched",
       "handmade",
       "homemade",
+      "makeup",
+      "making",
+      "matched",
+      "matchless",
+      "remake",
       "roommate",
       "teammate",
-      "workmate",
-      "matchless",
-      "unmatched"
+      "unmatched",
+      "workmate"
     ],
     "phrases": [
       {
@@ -24131,18 +24162,18 @@
       }
     ],
     "extendedWords": [
+      "antithesis",
+      "boutique",
+      "hypothesis",
+      "misdeed",
       "outdo",
       "overdo",
-      "thesis",
-      "misdeed",
-      "boutique",
-      "treasure",
-      "treasury",
       "synthesis",
       "synthetic",
+      "thesis",
+      "treasure",
       "treasurer",
-      "antithesis",
-      "hypothesis"
+      "treasury"
     ],
     "phrases": [
       {
@@ -24232,9 +24263,9 @@
       }
     ],
     "extendedWords": [
-      "taking",
+      "mistakenly",
       "takeover",
-      "mistakenly"
+      "taking"
     ],
     "phrases": [
       {
@@ -24324,8 +24355,8 @@
       }
     ],
     "extendedWords": [
-      "forgiving",
-      "forgiveness"
+      "forgiveness",
+      "forgiving"
     ],
     "phrases": [
       {
@@ -24418,20 +24449,20 @@
       "surprised",
       "surprising",
       "surprisingly",
-      "prey",
-      "comprise",
-      "imprison",
       "apprehend",
-      "forgetful",
-      "comprehend",
-      "enterprise",
       "apprehension",
+      "comprehend",
+      "comprehension",
+      "comprehensive",
+      "comprise",
+      "enterprise",
       "enterprising",
       "entrepreneur",
+      "forgetful",
+      "imprison",
       "imprisonment",
-      "unsurprising",
-      "comprehension",
-      "comprehensive"
+      "prey",
+      "unsurprising"
     ],
     "phrases": [
       {
@@ -24522,9 +24553,9 @@
     ],
     "extendedWords": [
       "eyesight",
-      "sighting",
-      "oversight",
       "insightful",
+      "oversight",
+      "sighting",
       "sightseeing"
     ],
     "phrases": [
@@ -24615,14 +24646,14 @@
       }
     ],
     "extendedWords": [
-      "thinker",
       "thankful",
-      "thoughts",
       "thankfully",
-      "thoughtful",
-      "thoughtless",
       "thanksgiving",
-      "thoughtfully"
+      "thinker",
+      "thoughtful",
+      "thoughtfully",
+      "thoughtless",
+      "thoughts"
     ],
     "phrases": [
       {
@@ -24712,13 +24743,13 @@
       }
     ],
     "extendedWords": [
-      "livery",
-      "relive",
-      "outlive",
       "lifeless",
       "lifelong",
-      "wildlife",
-      "livelihood"
+      "livelihood",
+      "livery",
+      "outlive",
+      "relive",
+      "wildlife"
     ],
     "phrases": [
       {
@@ -24808,16 +24839,16 @@
       }
     ],
     "extendedWords": [
+      "grassland",
       "grassy",
+      "greenery",
+      "greenhouse",
       "grower",
       "growing",
-      "outgrow",
-      "greenery",
       "grown-up",
-      "grassland",
+      "outgrow",
       "outgrowth",
       "overgrown",
-      "greenhouse",
       "undergrowth"
     ],
     "phrases": [
@@ -24910,28 +24941,28 @@
     "extendedWords": [
       "highway",
       "obvious",
-      "railway",
-      "vehicle",
-      "previous",
-      "sideways",
       "obviously",
+      "previous",
       "previously",
-      "wagon",
+      "railway",
+      "sideways",
+      "vehicle",
       "convey",
       "convoy",
-      "runway",
-      "subway",
-      "voyage",
       "deviate",
+      "deviation",
       "gateway",
       "halfway",
       "invoice",
-      "pathway",
-      "trivial",
-      "weighty",
-      "deviation",
+      "lightweight",
       "overweight",
-      "lightweight"
+      "pathway",
+      "runway",
+      "subway",
+      "trivial",
+      "voyage",
+      "wagon",
+      "weighty"
     ],
     "phrases": [
       {
@@ -25021,18 +25052,18 @@
       }
     ],
     "extendedWords": [
-      "madam",
-      "domain",
-      "timber",
-      "dominant",
-      "endanger",
-      "dominance",
-      "domination",
-      "endangered",
       "dangerously",
+      "domain",
+      "dominance",
+      "dominant",
+      "domination",
+      "endanger",
+      "endangered",
+      "madam",
       "predominant",
+      "predominantly",
       "predominate",
-      "predominantly"
+      "timber"
     ],
     "phrases": [
       {
@@ -25122,8 +25153,8 @@
       }
     ],
     "extendedWords": [
-      "incorporeal",
-      "incorporation"
+      "incorporation",
+      "incorporeal"
     ],
     "phrases": [
       {
@@ -25213,15 +25244,15 @@
       }
     ],
     "extendedWords": [
-      "numerous",
+      "economical",
+      "economically",
       "economics",
       "economist",
       "enumerate",
-      "numerical",
-      "outnumber",
-      "economical",
       "innumerable",
-      "economically"
+      "numerical",
+      "numerous",
+      "outnumber"
     ],
     "phrases": [
       {
@@ -25311,26 +25342,26 @@
       }
     ],
     "extendedWords": [
-      "unit",
-      "onion",
-      "union",
-      "unite",
       "anyone",
-      "unique",
-      "united",
       "anything",
       "anywhere",
-      "ounce",
-      "unity",
+      "onion",
+      "union",
+      "unique",
+      "unit",
+      "unite",
+      "united",
+      "disunite",
       "eleven",
+      "ounce",
+      "reunification",
       "reunion",
       "reunite",
-      "disunite",
+      "unification",
       "unionism",
       "unionist",
       "uniquely",
-      "unification",
-      "reunification"
+      "unity"
     ],
     "phrases": [
       {
@@ -25421,25 +25452,25 @@
     ],
     "extendedWords": [
       "between",
+      "combination",
       "combine",
       "twisted",
-      "combination",
-      "two",
-      "dual",
-      "duel",
-      "duet",
-      "twelve",
-      "twenty",
-      "dubious",
       "balanced",
       "combined",
       "doubtful",
-      "twilight",
       "doubtless",
+      "dual",
+      "dubious",
+      "duel",
+      "duet",
       "imbalance",
-      "recombine",
-      "unbalanced",
       "overbalance",
+      "recombine",
+      "twelve",
+      "twenty",
+      "twilight",
+      "two",
+      "unbalanced",
       "undoubtedly"
     ],
     "phrases": [
@@ -25530,21 +25561,21 @@
       }
     ],
     "extendedWords": [
-      "inhuman",
+      "bridegroom",
       "grooming",
       "humanism",
       "humanist",
-      "humanity",
-      "humility",
-      "inhumane",
-      "nonhuman",
-      "humiliate",
-      "bridegroom",
       "humanistic",
+      "humanitarian",
       "humanities",
+      "humanity",
+      "humiliate",
       "humiliating",
       "humiliation",
-      "humanitarian"
+      "humility",
+      "inhuman",
+      "inhumane",
+      "nonhuman"
     ],
     "phrases": [
       {
@@ -25634,15 +25665,15 @@
       }
     ],
     "extendedWords": [
-      "matrix",
-      "maternal",
+      "immaterial",
+      "materialism",
+      "materialize",
       "materials",
+      "maternal",
       "maternity",
       "matrimony",
-      "immaterial",
-      "motherhood",
-      "materialism",
-      "materialize"
+      "matrix",
+      "motherhood"
     ],
     "phrases": [
       {
@@ -25732,19 +25763,19 @@
       }
     ],
     "extendedWords": [
+      "expatriate",
       "paternal",
-      "patterns",
       "patriarch",
+      "patriarchal",
+      "patriarchy",
       "patriotic",
+      "patriotism",
       "patronage",
       "patronize",
+      "patronizing",
       "patterned",
-      "expatriate",
-      "patriarchy",
-      "patriotism",
-      "repatriate",
-      "patriarchal",
-      "patronizing"
+      "patterns",
+      "repatriate"
     ],
     "phrases": [
       {
@@ -25836,19 +25867,19 @@
     "extendedWords": [
       "possibility",
       "potentially",
-      "potent",
       "empower",
-      "impotent",
-      "overpower",
-      "powerless",
-      "omnipotent",
-      "possessive",
-      "powerfully",
-      "superpower",
       "empowerment",
+      "impossibility",
+      "impotent",
+      "omnipotent",
+      "overpower",
       "overpowering",
+      "possessive",
+      "potent",
       "potentiality",
-      "impossibility"
+      "powerfully",
+      "powerless",
+      "superpower"
     ],
     "phrases": [
       {
@@ -25940,15 +25971,15 @@
     "extendedWords": [
       "auction",
       "augment",
+      "augmentation",
       "authorise",
+      "authoritative",
+      "authorization",
       "authorize",
       "auxiliary",
       "inaugurate",
-      "augmentation",
       "inauguration",
-      "unauthorized",
-      "authoritative",
-      "authorization"
+      "unauthorized"
     ],
     "phrases": [
       {
@@ -26038,19 +26069,19 @@
       }
     ],
     "extendedWords": [
-      "savor",
-      "salute",
-      "savior",
-      "solemn",
-      "unsafe",
-      "salvage",
-      "savings",
-      "saviour",
       "catholic",
-      "salvation",
-      "solemnity",
+      "catholicism",
       "salutation",
-      "catholicism"
+      "salute",
+      "salvage",
+      "salvation",
+      "savings",
+      "savior",
+      "saviour",
+      "savor",
+      "solemn",
+      "solemnity",
+      "unsafe"
     ],
     "phrases": [
       {
@@ -26318,15 +26349,15 @@
       }
     ],
     "extendedWords": [
-      "surmount",
       "eminently",
+      "insurmountable",
+      "mountainous",
       "paramount",
-      "prominent",
       "preeminent",
       "prominence",
-      "mountainous",
+      "prominent",
       "prominently",
-      "insurmountable"
+      "surmount"
     ],
     "phrases": [
       {
@@ -26416,11 +26447,11 @@
       }
     ],
     "extendedWords": [
-      "archetype",
-      "hierarchy",
-      "archaeology",
+      "archaeological",
       "archaeologist",
-      "archaeological"
+      "archaeology",
+      "archetype",
+      "hierarchy"
     ],
     "phrases": [
       {
@@ -26691,24 +26722,24 @@
     ],
     "extendedWords": [
       "average",
-      "meaning",
-      "midnight",
       "immediate",
       "immediately",
-      "mid",
+      "meaning",
+      "midnight",
       "amid",
-      "midst",
       "amidst",
+      "comedian",
+      "meaningful",
+      "meaningless",
       "median",
       "mediate",
-      "comedian",
+      "mediation",
       "mediator",
       "mediocre",
-      "mediation",
-      "meaningful",
       "mediocrity",
-      "multimedia",
-      "meaningless"
+      "mid",
+      "midst",
+      "multimedia"
     ],
     "phrases": [
       {
@@ -26798,11 +26829,11 @@
       }
     ],
     "extendedWords": [
-      "prolong",
+      "belongings",
       "lengthen",
       "longitude",
-      "prolonged",
-      "belongings"
+      "prolong",
+      "prolonged"
     ],
     "phrases": [
       {
@@ -26892,16 +26923,16 @@
       }
     ],
     "extendedWords": [
+      "deepen",
+      "deeper",
       "dip",
       "dive",
       "diver",
-      "deepen",
-      "deeper",
       "diving",
       "heighten",
+      "heightened",
       "highland",
-      "highness",
-      "heightened"
+      "highness"
     ],
     "phrases": [
       {
@@ -26991,17 +27022,17 @@
       }
     ],
     "extendedWords": [
-      "detour",
-      "turner",
-      "upturn",
       "contour",
+      "detour",
+      "overturn",
       "touring",
       "tourism",
-      "turning",
-      "overturn",
       "tourists",
+      "tournament",
+      "turner",
+      "turning",
       "turnover",
-      "tournament"
+      "upturn"
     ],
     "phrases": [
       {
@@ -27092,24 +27123,24 @@
     ],
     "extendedWords": [
       "unusual",
+      "unusually",
       "useless",
       "usually",
-      "unusually",
-      "reuse",
-      "usage",
       "abuser",
-      "misuse",
-      "unused",
       "abusive",
-      "disused",
-      "utensil",
-      "utility",
-      "utilize",
       "disabuse",
+      "disused",
+      "misuse",
+      "reuse",
+      "unused",
+      "usage",
       "usefully",
-      "utensils",
       "usefulness",
-      "utilization"
+      "utensil",
+      "utensils",
+      "utility",
+      "utilization",
+      "utilize"
     ],
     "phrases": [
       {
@@ -27199,17 +27230,17 @@
       }
     ],
     "extendedWords": [
-      "thatch",
-      "detector",
-      "thatcher",
+      "detectable",
       "detection",
       "detective",
+      "detector",
       "protected",
-      "protector",
-      "detectable",
+      "protectionist",
       "protective",
-      "unprotected",
-      "protectionist"
+      "protector",
+      "thatch",
+      "thatcher",
+      "unprotected"
     ],
     "phrases": [
       {
@@ -27299,16 +27330,16 @@
       }
     ],
     "extendedWords": [
+      "defender",
+      "defense",
+      "defensive",
+      "fencing",
       "fend",
       "fender",
-      "defense",
-      "fencing",
-      "offense",
-      "defender",
+      "inoffensive",
       "offender",
-      "defensive",
       "offending",
-      "inoffensive"
+      "offense"
     ],
     "phrases": [
       {
@@ -27458,8 +27489,8 @@
       "fallacy",
       "falsehood",
       "faultless",
-      "unfailing",
-      "infallible"
+      "infallible",
+      "unfailing"
     ],
     "phrases": [
       {
@@ -27640,8 +27671,8 @@
       }
     ],
     "extendedWords": [
-      "threshold",
-      "threadlike"
+      "threadlike",
+      "threshold"
     ],
     "phrases": [
       {
@@ -27797,19 +27828,19 @@
       }
     ],
     "extendedWords": [
-      "color",
       "cellar",
-      "helmet",
       "cellist",
-      "colored",
-      "conceal",
-      "hallway",
-      "holster",
       "cellular",
+      "color",
+      "coloration",
+      "colored",
       "colorful",
       "colourful",
       "colouring",
-      "coloration"
+      "conceal",
+      "hallway",
+      "helmet",
+      "holster"
     ],
     "phrases": [
       {
@@ -27899,19 +27930,19 @@
       }
     ],
     "extendedWords": [
-      "lair",
-      "ledge",
-      "lodge",
-      "lower",
-      "layout",
-      "ledger",
-      "lodger",
-      "outlay",
-      "layered",
-      "lodging",
-      "overlay",
       "dislodge",
-      "fellowship"
+      "fellowship",
+      "lair",
+      "layered",
+      "layout",
+      "ledge",
+      "ledger",
+      "lodge",
+      "lodger",
+      "lodging",
+      "lower",
+      "outlay",
+      "overlay"
     ],
     "phrases": [
       {
@@ -28144,11 +28175,11 @@
       }
     ],
     "extendedWords": [
+      "leadership",
       "loading",
       "mislead",
-      "overload",
-      "leadership",
-      "misleading"
+      "misleading",
+      "overload"
     ],
     "phrases": [
       {
@@ -28238,13 +28269,13 @@
       }
     ],
     "extendedWords": [
-      "holding",
       "beholden",
       "beholder",
       "foothold",
-      "withhold",
       "goalkeeper",
-      "housekeeping"
+      "holding",
+      "housekeeping",
+      "withhold"
     ],
     "phrases": [
       {
@@ -28385,9 +28416,9 @@
       }
     ],
     "extendedWords": [
+      "arousal",
       "raised",
-      "rising",
-      "arousal"
+      "rising"
     ],
     "phrases": [
       {
@@ -28545,8 +28576,8 @@
     "extendedWords": [
       "helping",
       "helpless",
-      "unhelpful",
-      "helplessly"
+      "helplessly",
+      "unhelpful"
     ],
     "phrases": [
       {
@@ -28636,16 +28667,16 @@
       }
     ],
     "extendedWords": [
+      "beginner",
+      "beginners",
       "opener",
+      "openness",
       "reopen",
       "restart",
       "starter",
-      "startle",
-      "beginner",
-      "openness",
       "starting",
+      "startle",
       "startled",
-      "beginners",
       "startling"
     ],
     "phrases": [
@@ -28736,10 +28767,10 @@
       }
     ],
     "extendedWords": [
+      "distillation",
       "endless",
-      "weekends",
       "endlessly",
-      "distillation"
+      "weekends"
     ],
     "phrases": [
       {
@@ -28831,19 +28862,19 @@
     "extendedWords": [
       "initially",
       "initiative",
-      "issues",
-      "perish",
       "ambient",
-      "reissue",
-      "transit",
-      "initiate",
-      "obituary",
       "ambitious",
-      "itinerary",
-      "perishing",
-      "transient",
+      "initiate",
       "initiation",
+      "issues",
+      "itinerary",
+      "obituary",
+      "perish",
       "perishable",
+      "perishing",
+      "reissue",
+      "transient",
+      "transit",
       "transition",
       "transitional"
     ],
@@ -28935,13 +28966,13 @@
       }
     ],
     "extendedWords": [
-      "enjoin",
-      "rejoin",
-      "junction",
       "adjoining",
-      "injunction",
       "conjunction",
-      "disjunction"
+      "disjunction",
+      "enjoin",
+      "injunction",
+      "junction",
+      "rejoin"
     ],
     "phrases": [
       {
@@ -29032,13 +29063,13 @@
     ],
     "extendedWords": [
       "abortive",
-      "oriental",
-      "oriented",
-      "reorient",
       "disorient",
-      "originate",
+      "oriental",
       "orientation",
-      "originality"
+      "oriented",
+      "originality",
+      "originate",
+      "reorient"
     ],
     "phrases": [
       {
@@ -29129,13 +29160,13 @@
     ],
     "extendedWords": [
       "builder",
-      "rebuild",
       "buildings",
+      "metaphysics",
       "physician",
       "physicist",
       "physiology",
-      "rebuilding",
-      "metaphysics"
+      "rebuild",
+      "rebuilding"
     ],
     "phrases": [
       {
@@ -29225,18 +29256,18 @@
       }
     ],
     "extendedWords": [
+      "irrational",
       "ratify",
       "rating",
       "ration",
-      "reasons",
       "rational",
-      "reasoned",
-      "rationing",
-      "reasoning",
-      "underrate",
-      "irrational",
       "rationality",
-      "rationalize"
+      "rationalize",
+      "rationing",
+      "reasoned",
+      "reasoning",
+      "reasons",
+      "underrate"
     ],
     "phrases": [
       {
@@ -29328,17 +29359,17 @@
     "extendedWords": [
       "chisel",
       "concise",
-      "suicide",
       "decisive",
       "genocide",
       "homicide",
-      "incision",
-      "suicidal",
       "imprecise",
+      "incision",
+      "indecision",
+      "indecisive",
       "pesticide",
       "precision",
-      "indecision",
-      "indecisive"
+      "suicidal",
+      "suicide"
     ],
     "phrases": [
       {
@@ -29428,14 +29459,14 @@
       }
     ],
     "extendedWords": [
-      "cultured",
-      "cultivate",
-      "cultivated",
-      "culturally",
+      "agricultural",
       "agriculture",
       "colonialism",
+      "cultivate",
+      "cultivated",
       "cultivation",
-      "agricultural",
+      "culturally",
+      "cultured",
       "multicultural",
       "multiculturalism"
     ],
@@ -29619,13 +29650,13 @@
       }
     ],
     "extendedWords": [
-      "pungent",
-      "pinpoint",
-      "punctual",
-      "puncture",
-      "pointless",
       "compunction",
-      "punctuation"
+      "pinpoint",
+      "pointless",
+      "punctual",
+      "punctuation",
+      "puncture",
+      "pungent"
     ],
     "phrases": [
       {
@@ -29715,18 +29746,18 @@
       }
     ],
     "extendedWords": [
-      "margin",
-      "marked",
-      "marker",
-      "marking",
       "bookmark",
       "landmark",
+      "margin",
       "marginal",
-      "markedly",
-      "unmarked",
-      "trademark",
+      "marginalize",
       "marginally",
-      "marginalize"
+      "marked",
+      "markedly",
+      "marker",
+      "marking",
+      "trademark",
+      "unmarked"
     ],
     "phrases": [
       {
@@ -29962,8 +29993,8 @@
       }
     ],
     "extendedWords": [
-      "calculator",
       "calculating",
+      "calculator",
       "miscalculate"
     ],
     "phrases": [
@@ -30235,11 +30266,11 @@
       }
     ],
     "extendedWords": [
-      "vigorous",
-      "violation",
+      "nonviolence",
       "nonviolent",
+      "vigorous",
       "vigorously",
-      "nonviolence"
+      "violation"
     ],
     "phrases": [
       {
@@ -30513,8 +30544,8 @@
       "nearer",
       "nearest",
       "neighbor",
-      "neighboring",
       "neighborhood",
+      "neighboring",
       "neighbouring"
     ],
     "phrases": [
@@ -30695,20 +30726,20 @@
       }
     ],
     "extendedWords": [
+      "battalion",
       "batter",
+      "battered",
+      "battlefield",
+      "battleship",
       "beaten",
       "beater",
-      "combat",
-      "upbeat",
       "beating",
-      "battered",
-      "unbeaten",
-      "battalion",
+      "combat",
       "combative",
       "debatable",
       "heartbeat",
-      "battleship",
-      "battlefield"
+      "unbeaten",
+      "upbeat"
     ],
     "phrases": [
       {
@@ -31186,10 +31217,10 @@
       }
     ],
     "extendedWords": [
-      "rivalry",
-      "riverside",
       "derivation",
-      "derivative"
+      "derivative",
+      "rivalry",
+      "riverside"
     ],
     "phrases": [
       {
@@ -31279,11 +31310,11 @@
       }
     ],
     "extendedWords": [
+      "jeweler",
+      "jewelry",
       "jewels",
       "joyful",
       "joyous",
-      "jeweler",
-      "jewelry",
       "rejoice"
     ],
     "phrases": [
@@ -31622,22 +31653,22 @@
       }
     ],
     "extendedWords": [
-      "quote",
-      "where",
-      "which",
-      "while",
-      "whose",
-      "whilst",
       "however",
       "nowhere",
       "quality",
-      "whereas",
-      "whether",
-      "whoever",
       "quantity",
+      "quote",
       "whatever",
       "whenever",
+      "where",
+      "whereas",
       "wherever",
+      "whether",
+      "which",
+      "while",
+      "whilst",
+      "whoever",
+      "whose",
       "anyhow",
       "quotation",
       "whichever"
@@ -31730,16 +31761,16 @@
       }
     ],
     "extendedWords": [
-      "this",
-      "thus",
       "their",
-      "there",
       "theirs",
-      "though",
+      "there",
       "therefore",
+      "this",
+      "though",
+      "thus",
+      "thereby",
       "these",
-      "those",
-      "thereby"
+      "those"
     ],
     "phrases": [
       {
@@ -31829,8 +31860,8 @@
       }
     ],
     "extendedWords": [
-      "goodness",
-      "gathering"
+      "gathering",
+      "goodness"
     ],
     "phrases": [
       {
@@ -32085,11 +32116,11 @@
       }
     ],
     "extendedWords": [
-      "lately",
+      "everlasting",
       "lasting",
+      "lately",
       "lateral",
-      "outlast",
-      "everlasting"
+      "outlast"
     ],
     "phrases": [
       {
@@ -32344,8 +32375,8 @@
       }
     ],
     "extendedWords": [
-      "fright",
       "awesome",
+      "fright",
       "frightful"
     ],
     "phrases": [
@@ -32614,11 +32645,11 @@
       }
     ],
     "extendedWords": [
+      "cartoonist",
       "charter",
-      "discard",
-      "postcard",
       "chartered",
-      "cartoonist"
+      "discard",
+      "postcard"
     ],
     "phrases": [
       {
@@ -32708,12 +32739,12 @@
       }
     ],
     "extendedWords": [
-      "ranger",
+      "disarrange",
       "earring",
-      "ranking",
-      "ringing",
       "harangue",
-      "disarrange"
+      "ranger",
+      "ranking",
+      "ringing"
     ],
     "phrases": [
       {
@@ -33069,9 +33100,9 @@
       }
     ],
     "extendedWords": [
-      "mighty",
       "mainland",
-      "mainstream"
+      "mainstream",
+      "mighty"
     ],
     "phrases": [
       {
@@ -33409,9 +33440,9 @@
       }
     ],
     "extendedWords": [
+      "accusation",
       "accused",
-      "accuser",
-      "accusation"
+      "accuser"
     ],
     "phrases": [
       {
@@ -33501,17 +33532,17 @@
       }
     ],
     "extendedWords": [
-      "province",
-      "vanquish",
       "convicted",
-      "convinced",
       "conviction",
+      "convinced",
       "convincing",
       "invincible",
+      "province",
       "provincial",
-      "victorious",
+      "provincialism",
       "unconvincing",
-      "provincialism"
+      "vanquish",
+      "victorious"
     ],
     "phrases": [
       {
@@ -33694,15 +33725,15 @@
       }
     ],
     "extendedWords": [
-      "widowed",
       "dividend",
-      "subdivide",
-      "undivided",
       "divisional",
-      "subdivision",
-      "individually",
       "individualism",
-      "individuality"
+      "individuality",
+      "individually",
+      "subdivide",
+      "subdivision",
+      "undivided",
+      "widowed"
     ],
     "phrases": [
       {
@@ -33880,14 +33911,14 @@
       }
     ],
     "extendedWords": [
-      "copious",
-      "operator",
       "cooperate",
-      "operating",
-      "operative",
       "cooperation",
       "cooperative",
+      "copious",
+      "operating",
       "operational",
+      "operative",
+      "operator",
       "photocopies",
       "uncooperative"
     ],
@@ -33979,11 +34010,11 @@
       }
     ],
     "extendedWords": [
+      "configuration",
       "disfigure",
-      "prefigure",
       "figurative",
       "nonfiction",
-      "configuration"
+      "prefigure"
     ],
     "phrases": [
       {
@@ -34074,8 +34105,8 @@
     ],
     "extendedWords": [
       "emergence",
-      "submerged",
-      "emergencies"
+      "emergencies",
+      "submerged"
     ],
     "phrases": [
       {
@@ -34330,16 +34361,16 @@
       }
     ],
     "extendedWords": [
+      "diaphanous",
+      "emphasise",
+      "fanciful",
+      "fantastic",
       "infancy",
       "phantom",
-      "fanciful",
-      "emphasise",
-      "fantastic",
       "phenomena",
-      "diaphanous",
       "phenomenal",
-      "phenomenon",
-      "phenomenally"
+      "phenomenally",
+      "phenomenon"
     ],
     "phrases": [
       {
@@ -34430,12 +34461,12 @@
     ],
     "extendedWords": [
       "episodic",
-      "periodic",
-      "methodist",
       "methodical",
-      "periodical",
-      "methodology",
       "methodically",
+      "methodist",
+      "methodology",
+      "periodic",
+      "periodical",
       "periodically"
     ],
     "phrases": [
@@ -34773,20 +34804,20 @@
       }
     ],
     "extendedWords": [
-      "renown",
       "acronym",
+      "anonymous",
       "antonym",
+      "nickname",
       "nominal",
+      "nominate",
+      "nomination",
       "nominee",
       "pronoun",
-      "synonym",
-      "unnamed",
-      "nickname",
-      "nominate",
-      "renowned",
-      "anonymous",
       "pseudonym",
-      "nomination"
+      "renown",
+      "renowned",
+      "synonym",
+      "unnamed"
     ],
     "phrases": [
       {
@@ -34953,21 +34984,21 @@
       }
     ],
     "extendedWords": [
-      "nothing",
       "negative",
-      "denis",
+      "nothing",
       "denial",
+      "denis",
       "negate",
-      "neutral",
       "negation",
-      "negotiate",
       "negatively",
+      "negotiate",
+      "negotiating",
+      "negotiation",
       "negotiator",
+      "neutral",
       "neutrality",
       "neutralize",
-      "undeniable",
-      "negotiating",
-      "negotiation"
+      "undeniable"
     ],
     "phrases": [
       {
@@ -35506,12 +35537,12 @@
       }
     ],
     "extendedWords": [
-      "floral",
-      "blossom",
       "blooming",
+      "blossom",
+      "floral",
       "flourish",
-      "wildflower",
-      "flourishment"
+      "flourishment",
+      "wildflower"
     ],
     "phrases": [
       {
@@ -35601,8 +35632,8 @@
       }
     ],
     "extendedWords": [
-      "forestry",
       "foreigner",
+      "forestry",
       "rainforest"
     ],
     "phrases": [
@@ -35693,9 +35724,9 @@
       }
     ],
     "extendedWords": [
-      "voting",
       "devotion",
-      "devotional"
+      "devotional",
+      "voting"
     ],
     "phrases": [
       {
@@ -35785,22 +35816,22 @@
       }
     ],
     "extendedWords": [
+      "displace",
+      "displaced",
+      "displacement",
+      "fireplace",
       "flatly",
-      "places",
-      "plated",
       "flatten",
       "flatter",
-      "placing",
-      "displace",
-      "placings",
-      "displaced",
-      "fireplace",
       "flattered",
-      "placement",
-      "platelike",
       "flattering",
-      "replacement",
-      "displacement"
+      "placement",
+      "places",
+      "placing",
+      "placings",
+      "plated",
+      "platelike",
+      "replacement"
     ],
     "phrases": [
       {
@@ -35890,8 +35921,8 @@
       }
     ],
     "extendedWords": [
-      "supplant",
       "plantation",
+      "supplant",
       "transplant",
       "transplantation"
     ],
@@ -36049,10 +36080,10 @@
       }
     ],
     "extendedWords": [
-      "pollute",
       "dilution",
       "lavatory",
-      "pollutant"
+      "pollutant",
+      "pollute"
     ],
     "phrases": [
       {
@@ -36365,12 +36396,12 @@
       }
     ],
     "extendedWords": [
-      "patients",
-      "patiently",
       "compassion",
+      "compassionate",
       "impatience",
       "outpatient",
-      "compassionate"
+      "patiently",
+      "patients"
     ],
     "phrases": [
       {
@@ -36537,9 +36568,9 @@
       }
     ],
     "extendedWords": [
-      "requite",
       "disquiet",
       "requital",
+      "requite",
       "tranquil",
       "tranquility"
     ],
@@ -36631,10 +36662,10 @@
       }
     ],
     "extendedWords": [
+      "flexibility",
       "inflexible",
       "reflection",
-      "reflective",
-      "flexibility"
+      "reflective"
     ],
     "phrases": [
       {
@@ -36724,15 +36755,15 @@
       }
     ],
     "extendedWords": [
-      "relieve",
+      "alleviate",
       "carnival",
       "elevated",
-      "leverage",
-      "relieved",
-      "alleviate",
       "elevation",
+      "irrelevant",
+      "leverage",
       "relevance",
-      "irrelevant"
+      "relieve",
+      "relieved"
     ],
     "phrases": [
       {
@@ -36823,13 +36854,13 @@
     ],
     "extendedWords": [
       "assault",
-      "results",
-      "desultory",
-      "resilient",
       "consultant",
+      "consultation",
       "consulting",
+      "desultory",
       "resilience",
-      "consultation"
+      "resilient",
+      "results"
     ],
     "phrases": [
       {
@@ -37007,17 +37038,17 @@
       }
     ],
     "extendedWords": [
+      "dissect",
+      "dissection",
+      "insects",
+      "intersect",
+      "intersected",
+      "intersection",
       "risky",
       "scythe",
-      "dissect",
-      "insects",
-      "segment",
-      "intersect",
       "sectional",
-      "dissection",
-      "subsection",
-      "intersected",
-      "intersection"
+      "segment",
+      "subsection"
     ],
     "phrases": [
       {
@@ -37197,11 +37228,11 @@
       }
     ],
     "extendedWords": [
-      "gravity",
-      "grieving",
       "aggravate",
-      "grievance",
       "aggravating",
+      "gravity",
+      "grievance",
+      "grieving",
       "seriousness"
     ],
     "phrases": [
@@ -37384,8 +37415,8 @@
       }
     ],
     "extendedWords": [
-      "shuttle",
       "shutdown",
+      "shuttle",
       "snapshot"
     ],
     "phrases": [
@@ -37476,16 +37507,16 @@
       }
     ],
     "extendedWords": [
-      "slowly",
       "slightly",
+      "slowly",
+      "landslide",
+      "sliding",
       "slim",
       "slimy",
-      "sliding",
       "slipper",
-      "sloping",
       "slippery",
-      "slowdown",
-      "landslide"
+      "sloping",
+      "slowdown"
     ],
     "phrases": [
       {
@@ -37685,16 +37716,16 @@
       }
     ],
     "extendedWords": [
-      "rooted",
-      "uproot",
-      "radiant",
-      "radiate",
-      "radical",
-      "radiator",
       "eradicate",
       "irradiate",
+      "radiant",
+      "radiate",
       "radiation",
-      "radically"
+      "radiator",
+      "radical",
+      "radically",
+      "rooted",
+      "uproot"
     ],
     "phrases": [
       {
@@ -37873,19 +37904,19 @@
     ],
     "extendedWords": [
       "congest",
-      "gesture",
-      "registry",
       "congested",
+      "congestion",
       "digestion",
       "digestive",
-      "ingestion",
-      "suggested",
-      "congestion",
-      "registered",
-      "suggestive",
+      "gesture",
       "indigestion",
+      "ingestion",
+      "registered",
+      "registration",
+      "registry",
+      "suggested",
       "suggestions",
-      "registration"
+      "suggestive"
     ],
     "phrases": [
       {
@@ -37975,8 +38006,8 @@
       }
     ],
     "extendedWords": [
-      "showroom",
-      "living-room"
+      "living-room",
+      "showroom"
     ],
     "phrases": [
       {
