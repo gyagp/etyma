@@ -1,0 +1,412 @@
+{
+  "domains": [
+    {
+      "id": "body-life",
+      "name": "身体与生命",
+      "en": "BODY & LIFE",
+      "subtitle": "人类最初从头、手、脚、心与生命愈合出发，丈量并命名整个抽象世界。",
+      "color": "#f59e6c",
+      "angle": -150,
+      "slugs": [
+        "caput-head",
+        "manus-hand",
+        "pes-foot",
+        "kard-heart",
+        "bios-life",
+        "hal-whole"
+      ]
+    },
+    {
+      "id": "perception",
+      "name": "视听、光与星辰",
+      "en": "SENSES, LIGHT & STARS",
+      "subtitle": "一双望向世界与夜空的眼睛，和穿越空气的光束与声波。",
+      "color": "#73e2c8",
+      "angle": -90,
+      "slugs": [
+        "videre-see",
+        "specere-look",
+        "skopein-view",
+        "ward-watch",
+        "phone-sound",
+        "lumin-light",
+        "astron-star"
+      ]
+    },
+    {
+      "id": "mind-word",
+      "name": "心灵、时间与书写",
+      "en": "MIND, TIME & SCRIPT",
+      "subtitle": "把共情、信任、回忆与理性刻画在纸页和时间之河上。",
+      "color": "#b7a6ff",
+      "angle": -30,
+      "slugs": [
+        "pathos-feeling",
+        "credere-trust",
+        "memor-mindful",
+        "logos-word",
+        "scribere-write",
+        "graph-write",
+        "chronos-time"
+      ]
+    },
+    {
+      "id": "motion-flow",
+      "name": "行进、流动与承载",
+      "en": "MOTION, FLOW & CARRY",
+      "subtitle": "渡口、引渠、牵引、派送与奔流——一切流动与传递的底层力学。",
+      "color": "#7ec4ff",
+      "angle": 30,
+      "slugs": [
+        "portare-carry",
+        "ferre-bear",
+        "ducere-lead",
+        "trahere-draw",
+        "mitt-send",
+        "currere-run",
+        "faran-travel",
+        "tenere-hold"
+      ]
+    },
+    {
+      "id": "craft-form",
+      "name": "造物、连结与破立",
+      "en": "CRAFT, TIES & BREAK",
+      "subtitle": "一根线、一个结、一把剪、一次冲破，塑造出器物、结构与边界。",
+      "color": "#cef579",
+      "angle": 90,
+      "slugs": [
+        "filum-thread",
+        "bind-tie",
+        "skeran-cut",
+        "rupt-break",
+        "ster-spread",
+        "stare-stand",
+        "ponere-place",
+        "oddr-point"
+      ]
+    },
+    {
+      "id": "order-society",
+      "name": "秩序、家园与烟火",
+      "en": "ORDER, HOME & SOCIETY",
+      "subtitle": "尺规、圆环、星海秩序，落回篱笆庭院、一撮白盐与共分面包的温暖人间。",
+      "color": "#f5c76b",
+      "angle": 150,
+      "slugs": [
+        "metron-measure",
+        "kyklos-circle",
+        "kosmos-order",
+        "ghardh-enclose",
+        "sal-salt",
+        "panis-bread",
+        "hospes-guest"
+      ]
+    }
+  ],
+  "relationTypes": {
+    "pie": {
+      "label": "远古 PIE 同源",
+      "short": "PIE 同源",
+      "color": "#f5c76b",
+      "description": "跨越拉丁、古希腊与日耳曼语支，可追溯至同一原始印欧祖先词根"
+    },
+    "compound": {
+      "label": "复合词枢纽",
+      "short": "复合词桥",
+      "color": "#cef579",
+      "description": "高频英文词同时脚踏两座词根，构成跨家族的构词桥梁"
+    },
+    "parallel": {
+      "label": "平行意象镜像",
+      "short": "意象镜像",
+      "color": "#6bd3c2",
+      "description": "不同词根以平行或对仗的具身隐喻，共同编织同一人类概念"
+    }
+  },
+  "featuredLinks": [
+    {
+      "from": "kard-heart",
+      "to": "credere-trust",
+      "headline": "心 → 信任",
+      "teaser": "credit 竟源自“把心交出去”"
+    },
+    {
+      "from": "portare-carry",
+      "to": "faran-travel",
+      "headline": "港口 → 渡口",
+      "teaser": "transport 与 ferry/Oxford 同出 PIE *per-"
+    },
+    {
+      "from": "specere-look",
+      "to": "skopein-view",
+      "headline": "尊重 → 万花筒",
+      "teaser": "拉丁 spect- 与希腊 -scope 原是亲兄弟"
+    },
+    {
+      "from": "manus-hand",
+      "to": "scribere-write",
+      "headline": "手 + 写 → 手稿",
+      "teaser": "manuscript 把两大词族焊在一起"
+    },
+    {
+      "from": "panis-bread",
+      "to": "sal-salt",
+      "headline": "盐与面包造出职场",
+      "teaser": "salary（买盐钱）× company（同吃面包）"
+    },
+    {
+      "from": "scribere-write",
+      "to": "skeran-cut",
+      "headline": "刻写 → 衬衫与裙子",
+      "teaser": "拉丁“刻划”与日耳曼“裁剪”同源 *(s)ker-"
+    }
+  ],
+  "links": [
+    {
+      "from": "kard-heart",
+      "to": "credere-trust",
+      "type": "pie",
+      "bridge": "PIE *ḱḗr（心）→ *ḱred-dʰeh₁-（托心）",
+      "detail": "拉丁语 credere（相信、credit）的原始印欧结构正是“把心（*ḱred）放进对方手里”，与 cor / courage / heart 同根。"
+    },
+    {
+      "from": "specere-look",
+      "to": "skopein-view",
+      "type": "pie",
+      "bridge": "PIE *speḱ-（注视观察）",
+      "detail": "拉丁语 specere（respect、spectrum）与古希腊语 skopein（telescope、kaleidoscope）是同一原始印欧视觉词根分出的东西两支。"
+    },
+    {
+      "from": "portare-carry",
+      "to": "faran-travel",
+      "type": "pie",
+      "bridge": "PIE *per-（穿过、渡过）",
+      "detail": "拉丁语 portare / portus（港口、transport）与日耳曼语 *faraną（ferry 渡轮、ford 浅滩、farewell）共享“穿行渡过”的远古根源。"
+    },
+    {
+      "from": "scribere-write",
+      "to": "skeran-cut",
+      "type": "pie",
+      "bridge": "PIE *(s)ker-（切开、刻划）",
+      "detail": "古人最初用尖器在石板或蜡板上“划开痕迹”来写字——拉丁 scribere（describe、script）正是日耳曼 *skeraną（shear、shirt、skirt）的远房亲戚。"
+    },
+    {
+      "from": "manus-hand",
+      "to": "scribere-write",
+      "type": "compound",
+      "bridge": "manuscript（手 + 写）",
+      "detail": "manuscript（手稿）直接由拉丁语 manus（手）与 scriptum（书写）拼合而成，定格了印刷术前的手抄时代。"
+    },
+    {
+      "from": "manus-hand",
+      "to": "tenere-hold",
+      "type": "compound",
+      "bridge": "maintain（手 + 握住）",
+      "detail": "maintain（维持、保养）源自拉丁语 manu tenere——“用双手稳稳托握不松开”，把“手”与“握”两大高频词族连为一体。"
+    },
+    {
+      "from": "bios-life",
+      "to": "graph-write",
+      "type": "compound",
+      "bridge": "biography（生命 + 书写）",
+      "detail": "biography（传记）把古希腊语 bios（生命）与 graphein（书写）结合，字面正是“写下一个人的一生”。"
+    },
+    {
+      "from": "bios-life",
+      "to": "logos-word",
+      "type": "compound",
+      "bridge": "biology（生命 + 学问）",
+      "detail": "biology（生物学）由 bios（生命）与 logos（条理、研究）构成，开启了整个现代生命科学词群。"
+    },
+    {
+      "from": "chronos-time",
+      "to": "logos-word",
+      "type": "compound",
+      "bridge": "chronology（时间 + 条理）",
+      "detail": "chronology（年代学、时间线）把 khronos（时间）与 logos（秩序叙述）合二为一。"
+    },
+    {
+      "from": "pathos-feeling",
+      "to": "logos-word",
+      "type": "compound",
+      "bridge": "pathology（病痛 + 研究）",
+      "detail": "pathology（病理学）连接 pathos（身体承受的病痛感受）与 logos（探究规律）。"
+    },
+    {
+      "from": "pes-foot",
+      "to": "stare-stand",
+      "type": "compound",
+      "bridge": "pedestal（脚 + 站台）",
+      "detail": "pedestal（雕像底座）源自意大利语 piè di stallo，把拉丁“脚”与印欧“站立”合成“稳固承托的脚座”。"
+    },
+    {
+      "from": "graph-write",
+      "to": "metron-measure",
+      "type": "compound",
+      "bridge": "geography × geometry（同源 geo- 大地）",
+      "detail": "同样面对大地（geo-），geography 用画笔“描绘山河”，geometry 用尺规“丈量田界”。"
+    },
+    {
+      "from": "phone-sound",
+      "to": "skopein-view",
+      "type": "compound",
+      "bridge": "telephone × telescope（同源 tele- 远方）",
+      "detail": "人类拓展感官的两大发明：telephone 把声音传向远方，telescope 把目光投向远方。"
+    },
+    {
+      "from": "bios-life",
+      "to": "kosmos-order",
+      "type": "compound",
+      "bridge": "microbe × microcosm（同源 micro- 微观）",
+      "detail": "透过“微小”（micro-）的视角，一滴水里既藏着 microbe（微生物），也浓缩着 microcosm（小宇宙）。"
+    },
+    {
+      "from": "scribere-write",
+      "to": "graph-write",
+      "type": "parallel",
+      "bridge": "拉丁“契约刻写” × 希腊“光影描绘”",
+      "detail": "英语同时吸收了两套书写词根：拉丁 scribere 偏重文书、处方与契约，希腊 graph 偏重科学记录、图像与测绘。"
+    },
+    {
+      "from": "videre-see",
+      "to": "specere-look",
+      "type": "parallel",
+      "bridge": "看见远见 × 细致打量",
+      "detail": "同属拉丁视觉双核：videre 侧重肉眼所见与提前预见（video / provide），specere 侧重专注观察与审视态度（inspect / respect）。"
+    },
+    {
+      "from": "specere-look",
+      "to": "ward-watch",
+      "type": "parallel",
+      "bridge": "拉丁观察 × 日耳曼守望",
+      "detail": "一边是拉丁语的观察透视（perspective），一边是日耳曼语站在哨塔上的守护警觉（guard / aware / reward）。"
+    },
+    {
+      "from": "portare-carry",
+      "to": "ferre-bear",
+      "type": "parallel",
+      "bridge": "英语搬运双引擎 -port × -fer",
+      "detail": "transport（运输）与 transfer（换乘）、report 与 refer 构成英语里最常用的一对“携带搬运”平行词族。"
+    },
+    {
+      "from": "filum-thread",
+      "to": "bind-tie",
+      "type": "parallel",
+      "bridge": "细线串连 × 绳结羁绊",
+      "detail": "拉丁 filum 用一根细线串起档案与轮廓（file / profile），日耳曼 bind 用绳结系紧情谊与团队（bond / band）。"
+    },
+    {
+      "from": "rupt-break",
+      "to": "skeran-cut",
+      "type": "parallel",
+      "bridge": "冲破断裂 × 利刃切分",
+      "detail": "rupt 描绘火山喷发与瞬间中断的剧烈断裂（erupt / interrupt），skeran 则呈现裁剪分享与水陆分界（share / shore / skirt）。"
+    },
+    {
+      "from": "bind-tie",
+      "to": "rupt-break",
+      "type": "parallel",
+      "bridge": "系牢（bond）⟷ 断裂（bankrupt）",
+      "detail": "反义张力镜像：一边把人、书页与承诺牢牢绑在一起，一边将长凳、对话与秩序咔嚓截断。"
+    },
+    {
+      "from": "lumin-light",
+      "to": "astron-star",
+      "type": "parallel",
+      "bridge": "点亮灯火 × 仰望星海",
+      "detail": "lumin 捕捉穿透器物与文字的柔和光束（illuminate / illustrate），astron 记录夜空群星与命运隐喻（astronaut / disaster）。"
+    },
+    {
+      "from": "panis-bread",
+      "to": "hospes-guest",
+      "type": "parallel",
+      "bridge": "共分面包 × 款待远客",
+      "detail": "古代旅途的温暖法则：推门而入的陌生人是 guest，热情相迎的是 host，围桌共分一块面包的便成为 companion。"
+    },
+    {
+      "from": "panis-bread",
+      "to": "sal-salt",
+      "type": "parallel",
+      "bridge": "餐桌孕育的现代职场",
+      "detail": "古罗马军团的“买盐钱”变成 salary（薪水），同桌分享“面包”的伙伴聚成 company（公司）——现代职场竟诞生在餐桌上！"
+    },
+    {
+      "from": "stare-stand",
+      "to": "ponere-place",
+      "type": "parallel",
+      "bridge": "站稳确立 × 落子安放",
+      "detail": "共同支撑起抽象秩序词群：stare 强调稳固形态与立场（state / stable / status），ponere 强调布局摆放（position / compose / propose）。"
+    },
+    {
+      "from": "currere-run",
+      "to": "ducere-lead",
+      "type": "parallel",
+      "bridge": "奔涌溪流 × 顺渠引路",
+      "detail": "currere 描绘水流、电流与货币自发奔涌（current / currency），ducere 描绘架设引水渠与指挥棒去引导流向（aqueduct / conduct）。"
+    },
+    {
+      "from": "trahere-draw",
+      "to": "mitt-send",
+      "type": "parallel",
+      "bridge": "向内牵引 ⟷ 向外派送",
+      "detail": "一对优雅的双向力学：trahere 把目光与精华拉过来（attract / extract），mitt 把信号与使命送向远方（transmit / mission）。"
+    },
+    {
+      "from": "memor-mindful",
+      "to": "kard-heart",
+      "type": "parallel",
+      "bridge": "铭记于心（record × remember）",
+      "detail": "古代认为记忆住在心脏里：kard-heart 生出 record（重新放回心底），memor 生出 remember（再次唤回脑海）。"
+    },
+    {
+      "from": "hal-whole",
+      "to": "oddr-point",
+      "type": "parallel",
+      "bridge": "完好圆满 ⟷ 落单尖角",
+      "detail": "一组日耳曼哲学对照：hal 歌颂没有缺口的完整、健康与假日（whole / heal / holiday），oddr 捕捉配对后多出的奇数与奇特（odd / odds）。"
+    },
+    {
+      "from": "ghardh-enclose",
+      "to": "ster-spread",
+      "type": "parallel",
+      "bridge": "篱笆围合 ⟷ 大道铺展",
+      "detail": "人类营造空间的两大基本动作：用围栏圈出花园与庭院（garden / courtyard），用石板向外铺展街道与岩层（street / stratum）。"
+    },
+    {
+      "from": "caput-head",
+      "to": "pes-foot",
+      "type": "parallel",
+      "bridge": "从头到脚的身体隐喻",
+      "detail": "头（caput）象征顶端的首领与成就（capital / captain / achieve），脚（pes）象征出发的步履与开拓（expedition / pioneer）。"
+    },
+    {
+      "from": "kyklos-circle",
+      "to": "chronos-time",
+      "type": "parallel",
+      "bridge": "周而复始之环 × 奔流不息之河",
+      "detail": "人类理解时间的两种几何：kyklos 是四季轮回与循环再生（cycle / recycle），chronos 是不可逆的编年时间轴（chronicle / chronology）。"
+    },
+    {
+      "from": "metron-measure",
+      "to": "kosmos-order",
+      "type": "parallel",
+      "bridge": "精准尺度 × 和谐秩序",
+      "detail": "古希腊美学的一体两面：用 metron 丈量出对称与几何（symmetry / geometry），最终汇成宏观的宇宙和谐与精致妆点（cosmos / cosmetic）。"
+    },
+    {
+      "from": "logos-word",
+      "to": "phone-sound",
+      "type": "parallel",
+      "bridge": "理性之言 × 悦耳之声",
+      "detail": "phone 是空气中振动的声音与交响（symphony / phonics），logos 是声音背后承载的对话、故事与逻辑（dialogue / logic）。"
+    },
+    {
+      "from": "ghardh-enclose",
+      "to": "hospes-guest",
+      "type": "parallel",
+      "bridge": "庭院门扉 × 迎客驿站",
+      "detail": "围起一方 courtyard（庭院）便有了内外之别，而推开院门决定欢迎还是戒备，便长出了 guest、hotel 与 hostile。"
+    }
+  ]
+}
