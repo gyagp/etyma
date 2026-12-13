@@ -408,5 +408,73 @@
       "bridge": "庭院门扉 × 迎客驿站",
       "detail": "围起一方 courtyard（庭院）便有了内外之别，而推开院门决定欢迎还是戒备，便长出了 guest、hotel 与 hostile。"
     }
+  ],
+  "wordRelationTypes": {
+    "doublet": {
+      "label": "双生同源词",
+      "short": "双生词",
+      "color": "#f59e6c",
+      "description": "源自完全相同的古老原词，因不同时期或方言语音演变分化为一对双胞胎词"
+    },
+    "shared-affix": {
+      "label": "跨族构词拼合",
+      "short": "跨族拼合",
+      "color": "#cef579",
+      "description": "两个词通过共享另一词根或希腊/拉丁前缀（如 bio-、tele-、micro-、geo-、-logy）形成交叉枢纽"
+    },
+    "semantic-shift": {
+      "label": "意象跳变与反差",
+      "short": "意象跳变",
+      "color": "#b7a6ff",
+      "description": "从同一具身画面长出令人惊叹的语义跳跃、情感对比或历史反转"
+    }
+  },
+  "wordLinks": [
+    { "from": "chief", "to": "chef", "type": "doublet", "label": "法语 chef 不同年代两度借入", "detail": "早年借入拼作 chief（首领、主管），19 世纪再度借入成为 chef（主厨）——两者字面都是“头”！" },
+    { "from": "shirt", "to": "skirt", "type": "doublet", "label": "古英语 sh- × 维京语 sk- 双生", "detail": "原本都是“剪裁而成的短衣”，后来默契分工：本土读音 shirt 留给上身，维京读音 skirt 留给下身。" },
+    { "from": "ward", "to": "guard", "type": "doublet", "label": "日耳曼 w- × 古法语 gu- 双生", "detail": "同源词 *wardōną 在英语保留 ward（看护/病房），经法语舌音变形成 guard（守卫）回流英语。" },
+    { "from": "sauce", "to": "salsa", "type": "doublet", "label": "拉丁 salsa 的法语与西语姐妹", "detail": "原本都是“撒盐调味的汁水”：法语把 al 柔化成 sauce，西班牙语保留原形 salsa 并舞动成萨尔萨舞。" },
+    { "from": "hotel", "to": "hospital", "type": "doublet", "label": "同出拉丁 hospitale（迎客屋舍）", "detail": "中世纪接待朝圣旅人与病客的慈善客舍 hospitale，一边磨平 s 成了 hotel（酒店），一边专司救治成了 hospital（医院）。" },
+    { "from": "hospital", "to": "hostel", "type": "doublet", "label": "保留古拼写 s 的旅人驿站", "detail": "hostel 比 hotel 更早进入英语，至今保留了字母 s，与 hospital 构成三胞胎。" },
+    { "from": "garden", "to": "yard", "type": "doublet", "label": "古英语本土 × 古北法语回流", "detail": "同源自日耳曼 *gardaz（围栏院落）：古英语本土变成 yard，绕道法语沾满花香回来变成 garden。" },
+    { "from": "garden", "to": "kindergarten", "type": "doublet", "label": "英语 garden × 德语 Garten", "detail": "德语“孩子们的花园”原样借入英语，和 garden、yard 奏响同一词根的三重变奏。" },
+    { "from": "bind", "to": "bond", "type": "doublet", "label": "古英语 bind × 维京语 bond", "detail": "同源词根在英语作动词 bind（捆绑装订），经古诺尔斯语变元音成为名词 bond（深厚纽带、化学键）。" },
+    { "from": "manuscript", "to": "script", "type": "shared-affix", "label": "手（manus）+ 写（script）", "detail": "manuscript 把 manus-hand 与 scribere-write 两大词族焊接在一起，字面即“亲手写就的底本”。" },
+    { "from": "maintain", "to": "contain", "type": "shared-affix", "label": "同源 -tain（握住）× 手托护持", "detail": "maintain（manu + tenere，用手护持）与 contain（con + tenere，收拢容纳）共享法语化词干 -tain。" },
+    { "from": "biography", "to": "biology", "type": "shared-affix", "label": "共享希腊词根 bio-（生命）", "detail": "biography 用文字“书写生命”（graph），biology 用理性“研究生命”（logos）。" },
+    { "from": "geography", "to": "geometry", "type": "shared-affix", "label": "共享希腊词根 geo-（大地）", "detail": "面对同一片大地，geography 是“描绘山河”，geometry 是“丈量田界”。" },
+    { "from": "telephone", "to": "telescope", "type": "shared-affix", "label": "共享希腊前缀 tele-（遥远）", "detail": "telephone 把声音（phone）送往远方，telescope 把目光（scope）投向星海。" },
+    { "from": "microphone", "to": "microscope", "type": "shared-affix", "label": "共享希腊前缀 micro-（微小）", "detail": "一个放大肉耳难辨的微弱声波，一个放大肉眼难见的微观细胞。" },
+    { "from": "microbe", "to": "microcosm", "type": "shared-affix", "label": "微观生命 × 微观宇宙", "detail": "同一枚 micro- 镜头下，既住着微小生命 microbe，也盛着一方生态缩影 microcosm。" },
+    { "from": "chronology", "to": "biology", "type": "shared-affix", "label": "共享 -logy（源自 logos 学科）", "detail": "希腊词根 logos 化作学科后缀 -logy，把时间（chronos）和生命（bios）都变成严谨学问。" },
+    { "from": "chronology", "to": "pathology", "type": "shared-affix", "label": "共享 -logy（研究条理）", "detail": "一个梳理历史事件的时间顺序，一个追查人体病痛的演化机理。" },
+    { "from": "pedestal", "to": "statue", "type": "shared-affix", "label": "脚座（ped-）托起立像（stat-）", "detail": "pedestal（piè di stallo）同时借用“脚”与“站台”，天生用来托举广场上的 statue（雕像）。" },
+    { "from": "transport", "to": "transfer", "type": "shared-affix", "label": "trans- 跨越 + 搬运双核", "detail": "分别用拉丁 portare 和 ferre 拼出“跨城运输”与“换乘转移”，堪称最常见近义对子。" },
+    { "from": "symphony", "to": "sympathy", "type": "shared-affix", "label": "共享希腊前缀 sym-（共同）", "detail": "symphony 是众多乐器“共同发声”，sympathy 是两颗心灵“共同感受”。" },
+    { "from": "synchronize", "to": "symmetry", "type": "shared-affix", "label": "同源前缀 syn-/sym-（对齐一致）", "detail": "synchronize 让时间步调一致，symmetry 让左右空间尺度一致。" },
+    { "from": "guest", "to": "hostile", "type": "semantic-shift", "label": "同一陌生人：贵客 ⟷ 敌意", "detail": "均源自 PIE *gʰóstis（外乡人）：开门奉茶便是 guest，心怀戒备对峙便化作 hostile。" },
+    { "from": "guest", "to": "host", "type": "semantic-shift", "label": "古代宾主互惠的一体两面", "detail": "在远古待客契约里，今天招待远客的 host 明天出门也成为 guest，主客本出同根。" },
+    { "from": "cosmos", "to": "cosmetic", "type": "semantic-shift", "label": "浩瀚宇宙 ⟷ 精致彩妆", "detail": "古希腊人认为星辰按律运转与梳妆打扮都是在创造“秩序与美”（kosmos），由此生出最惊艳的跨界同源！" },
+    { "from": "salary", "to": "company", "type": "semantic-shift", "label": "买盐津贴 × 同吃面包", "detail": "发薪水的“公司”（company = 同分面包）与领到的“薪水”（salary = 买盐钱）都长在古罗马餐桌上。" },
+    { "from": "salary", "to": "salad", "type": "semantic-shift", "label": "一撮盐的两种人生", "detail": "撒在青菜上成了清脆的 salad，发给士兵当补贴成了每月的 salary。" },
+    { "from": "whole", "to": "holiday", "type": "semantic-shift", "label": "完好无缺 → 神圣 → 假日", "detail": "从“完整无损”（whole）升华为“圣洁不可侵”（holy），中世纪停工庆祝的圣日最终成了人人热爱的 holiday。" },
+    { "from": "record", "to": "remember", "type": "semantic-shift", "label": "重回心底 × 重回脑海", "detail": "record 字面是“再放回心里”（re- + cor），remember 是“再唤回记忆”（re- + memor），两颗词根隔空呼应。" },
+    { "from": "courage", "to": "credit", "type": "semantic-shift", "label": "拿出真心 → 勇气与信用", "detail": "courage 是把力量聚于心口，credit 是把心（*ḱred）托付给他人——勇气与信任同出一颗心！" },
+    { "from": "farewell", "to": "welfare", "type": "semantic-shift", "label": "词序一翻转：告别 ⟷ 福祉", "detail": "fare + well 是祝你“此去走好”，well + fare 是祝众人“生活安好”，两个词根颠倒出两种温情。" },
+    { "from": "astronaut", "to": "disaster", "type": "semantic-shift", "label": "星际水手 ⟷ 失位厄星", "detail": "同样仰望 astron（星辰），现代人扬帆探索星海（astronaut），文艺复兴人则叹息灾祸源于“星象偏离”（disaster）。" },
+    { "from": "illuminate", "to": "illustrate", "type": "semantic-shift", "label": "照亮夜路 → 用画点亮文字", "detail": "为什么配插图叫 illustrate？因为好插图就像一束光（*lewk-），瞬间把抽象文字照亮！" },
+    { "from": "sympathy", "to": "empathy", "type": "semantic-shift", "label": "并肩同情 → 走进内心共情", "detail": "前缀从 sym-（一起）换成 em-（进入内部），一字之差让情感从“旁边安慰”深入到“设身处地”。" },
+    { "from": "empathy", "to": "apathy", "type": "semantic-shift", "label": "深度共情 ⟷ 情感缺席", "detail": "同样以 pathos（感受）为根，em- 是全心体会，否定前缀 a- 则让内心归于冷漠无波。" },
+    { "from": "capital", "to": "cabbage", "type": "semantic-shift", "label": "国家首都 × 圆脑袋卷心菜", "detail": "拉丁语 caput（头）既成就庄严的首都与资本（capital），又把菜篮里圆滚滚的蔬菜昵称为“小脑袋”（cabbage）！" },
+    { "from": "video", "to": "provide", "type": "semantic-shift", "label": "眼前看见 → 提前预见而供给", "detail": "video 是“我看见”，pro-vide 是“提前向前看见需要并早早备妥”，看见因此变成了给予。" },
+    { "from": "respect", "to": "prospect", "type": "semantic-shift", "label": "回头郑重看 ⟷ 向前望未来", "detail": "re-spect 回头再看一眼生出敬重，pro-spect 登高望向远方生出前景。" },
+    { "from": "produce", "to": "reduce", "type": "semantic-shift", "label": "向前引出 ⟷ 向回拉小", "detail": "同源 ducere（引导）加上一对方向相反的前缀 pro-/re-，立刻化作“生产产出”与“削减缩水”。" },
+    { "from": "erupt", "to": "bankrupt", "type": "semantic-shift", "label": "火山冲破 ⟷ 砸断钱庄长凳", "detail": "拉丁 rupt（断裂）既描绘岩浆破壳喷涌（erupt），也藏着中世纪意大利钱庄倒闭砸断木凳（banca rotta）的奇闻。" },
+    { "from": "file", "to": "profile", "type": "semantic-shift", "label": "细线穿纸 → 单线勾勒侧颜", "detail": "同一根拉丁细线 filum：穿过文书成了档案（file），沿脸颊边缘画过就成了侧影与个人简介（profile）。" },
+    { "from": "odd", "to": "odds", "type": "semantic-shift", "label": "落单第三角 → 胜算与概率", "detail": "两两配对多出的那个尖角叫 odd（奇数/古怪），双方实力多出的那点优势差距就成了 odds（胜算）。" },
+    { "from": "current", "to": "currency", "type": "semantic-shift", "label": "奔流之水 → 流通之币", "detail": "在拉丁语里，钱币之所以叫 currency，正是因为它必须像溪流（current）一样在市集间不停奔跑。" },
+    { "from": "cycle", "to": "encyclopedia", "type": "semantic-shift", "label": "一只车轮 → 无缺口的知识圆环", "detail": "同一个圆环 kyklos，装上两只成了单车（bicycle），囊括全部人类通识学问就成了百科全书（encyclopedia）。" },
+    { "from": "street", "to": "stratum", "type": "semantic-shift", "label": "罗马石板路 × 百万年岩层", "detail": "同源于“水平铺展”（*ster-）：士兵铺平的石板大道成了日常 street，自然沉积的岩石层成了地质学 stratum。" },
+    { "from": "position", "to": "postpone", "type": "semantic-shift", "label": "落子定格 ⟷ 往后挪放", "detail": "ponere（放置）定格此刻所在叫 position，轻轻揭起往后移一格就成了 postpone（推迟）。" }
   ]
 }

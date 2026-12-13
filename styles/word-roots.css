@@ -2154,3 +2154,285 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   Dual-Mode Word Network, Orbiting Satellites & Detail Word Galaxy
+   ========================================================================== */
+
+.starmap-kicker-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.starmap-mode-switch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(7, 22, 19, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  gap: 3px;
+}
+
+.starmap-mode-btn {
+  border: none;
+  background: transparent;
+  color: #bfd4c7;
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.starmap-mode-btn:hover {
+  color: #fffef9;
+}
+
+.starmap-mode-btn.is-active {
+  background: #cef579;
+  color: #112e27;
+}
+
+.starmap-sat-node {
+  cursor: pointer;
+  outline: none;
+}
+
+.starmap-sat-node:hover rect,
+.starmap-sat-node:focus-visible rect {
+  stroke: #fffef9;
+  stroke-width: 1.8;
+}
+
+.inspector-back-root {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(10, 29, 25, 0.86);
+  color: #cef579;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+.inspector-back-root:hover {
+  background: #cef579;
+  color: #102a23;
+}
+
+.inspector-word-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(206, 245, 121, 0.28);
+  background: rgba(255, 255, 255, 0.08);
+  color: #eef5e7;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.inspector-word-btn:hover {
+  background: #cef579;
+  color: #112d26;
+}
+
+.inspector-word-literal {
+  padding: 8px 11px;
+  border-radius: 11px;
+  background: rgba(206, 245, 121, 0.12);
+  border: 1px solid rgba(206, 245, 121, 0.26);
+  color: #e6f6bd;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.inspector-word-conn {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #bdd3c5;
+}
+
+/* Detail Page Radial Family Word Galaxy */
+.family-galaxy-section {
+  margin-bottom: 32px;
+}
+
+.family-galaxy-section .section-heading h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.family-galaxy-card {
+  background: radial-gradient(circle at 50% 0%, #1b463d 0%, #0e2621 100%);
+  border: 1px solid rgba(206, 245, 121, 0.22);
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 18px 36px rgba(15, 40, 34, 0.16);
+}
+
+.family-galaxy-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  user-select: none;
+}
+
+.fg-word-node,
+.fg-ext-node {
+  cursor: pointer;
+  outline: none;
+}
+
+.fg-word-node:hover rect,
+.fg-word-node:focus-visible rect {
+  stroke: #fffef9;
+  stroke-width: 2.2;
+}
+
+.fg-ext-node:hover rect,
+.fg-ext-node:focus-visible rect {
+  fill: rgba(245, 199, 107, 0.28);
+  stroke: #fffef9;
+}
+
+.fg-word-bridges-strip {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.fg-strip-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #f5c76b;
+  margin-bottom: 10px;
+}
+
+.fg-strip-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.fg-strip-item {
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  color: #eef5e7;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fg-strip-tag {
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.fg-strip-item strong {
+  font-size: 14px;
+  color: #fffef9;
+}
+
+.fg-strip-item > span:not(.fg-strip-tag) {
+  font-size: 12px;
+  font-weight: 700;
+  color: #d9f78a;
+}
+
+.fg-strip-item p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #bdd3c5;
+}
+
+/* Word Card Inline Relationship Chips */
+.word-card-links {
+  padding-top: 10px;
+  border-top: 1px dashed #e2e9da;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.word-card-links-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #5b7264;
+}
+
+.word-card-links-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.word-card-link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #d4dfd0;
+  background: #f5f9eb;
+  color: #183d35;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.word-card-link-chip.is-cross {
+  background: #fff7e6;
+  border-color: #ebd09b;
+}
+
+.word-card-link-chip:hover {
+  border-color: #183d35;
+  background: #e5f4be;
+}
+
+.word-card-link-chip i {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.word-card-link-chip span {
+  font-size: 11px;
+  color: #5e7467;
+}
+
+@media (max-width: 760px) {
+  .fg-strip-list {
+    grid-template-columns: 1fr;
+  }
+  .family-galaxy-card {
+    padding: 12px;
+  }
+}

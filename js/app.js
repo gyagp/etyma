@@ -1,6 +1,12 @@
 import { escapeHtml, ICONS } from './icons.js';
 import { lookupPhonetics, speakText } from './speech.js';
-import { getLinksForSlug, renderStarMap } from './starmap.js';
+import {
+  buildWordIndex,
+  getLinksForSlug,
+  getWordLinksForWord,
+  renderFamilyWordGalaxy,
+  renderStarMap,
+} from './starmap.js';
 
 const ROOT_CATEGORIES = ['全部', '拉丁源头', '古诺尔斯与日耳曼', '古希腊源头'];
 const QUICK_SUGGESTIONS = [
@@ -46,9 +52,12 @@ const state = {
   quizChoice: null,
   quizCorrect: 0,
   // Star Map interactive state
+  mapMode: 'roots',
   mapSelectedSlug: 'kard-heart',
+  mapSelectedWord: null,
   mapDomain: 'all',
   mapRelation: 'all',
+  mapWordRelation: 'all',
   mapHighlightPair: null,
 };
 
@@ -305,9 +314,12 @@ function renderAtlasPage() {
       ${renderStarMap({
         atlas: state.atlas,
         families: state.families,
+        mode: state.mapMode,
         selectedSlug: state.mapSelectedSlug,
+        selectedWord: state.mapSelectedWord,
         activeDomain: state.mapDomain,
         activeRelation: state.mapRelation,
+        activeWordRelation: state.mapWordRelation,
         highlightPair: state.mapHighlightPair,
         fullView: true,
       })}
@@ -380,9 +392,12 @@ function renderCatalog() {
       ${renderStarMap({
         atlas: state.atlas,
         families: state.families,
+        mode: state.mapMode,
         selectedSlug: state.mapSelectedSlug,
+        selectedWord: state.mapSelectedWord,
         activeDomain: state.mapDomain,
         activeRelation: state.mapRelation,
+        activeWordRelation: state.mapWordRelation,
         highlightPair: state.mapHighlightPair,
         fullView: false,
       })}
@@ -591,6 +606,40 @@ function renderFamilyGrid(visibleFamilies) {
   `;
 }
 
+function renderWordCardLinks(word, currentSlug) {
+  if (!state.atlas?.wordLinks) return '';
+  const links = getWordLinksForWord(state.atlas, word);
+  if (!links.length) return '';
+  const wordIndex = buildWordIndex(state.families);
+  return `
+    <div class="word-card-links">
+      <span class="word-card-links-label">${ICONS.link} 词间关联</span>
+      <div class="word-card-links-chips">
+        ${links
+          .map((l) => {
+            const info = wordIndex.get(normalizeWord(l.otherWord));
+            const meta = state.atlas.wordRelationTypes[l.type];
+            if (!info) return '';
+            const cross = info.family.slug !== currentSlug;
+            return `
+            <button
+              type="button"
+              class="word-card-link-chip ${cross ? 'is-cross' : ''}"
+              data-jump-word="${escapeHtml(info.item.word)}"
+              data-jump-slug="${escapeHtml(info.family.slug)}"
+              title="${escapeHtml(`${meta.label}：${l.label} — ${l.detail}`)}"
+            >
+              <i style="background:${meta.color}"></i>
+              <strong>${escapeHtml(info.item.word)}</strong>
+              <span>${escapeHtml(meta.short)}</span>
+            </button>`;
+          })
+          .join('')}
+      </div>
+    </div>
+  `;
+}
+
 function renderRelatedBridges(family) {
   if (!state.atlas) return '';
   const links = getLinksForSlug(state.atlas, family.slug);
@@ -735,6 +784,13 @@ function renderDetail(slug) {
         state.quizOpen
           ? renderQuizSection(family, quizQuestions, currentQuiz, quizFinished)
           : `
+        ${renderFamilyWordGalaxy({
+          atlas: state.atlas,
+          families: state.families,
+          family,
+          focusedWord: state.highlightWord,
+        })}
+
         <section class="root-tree-section" aria-label="词源演化脉络">
           <div class="section-heading">
             <h2>${ICONS.gitBranch} 语义演化树</h2>
@@ -817,6 +873,8 @@ function renderDetail(slug) {
                     </div>
 
                     <p class="root-word-connection">${escapeHtml(item.connection)}</p>
+
+                    ${renderWordCardLinks(item.word, family.slug)}
 
                     <div class="root-word-example">
                       <div>
@@ -985,9 +1043,12 @@ function updateStarMapOnly() {
   obs.outerHTML = renderStarMap({
     atlas: state.atlas,
     families: state.families,
+    mode: state.mapMode,
     selectedSlug: state.mapSelectedSlug,
+    selectedWord: state.mapSelectedWord,
     activeDomain: state.mapDomain,
     activeRelation: state.mapRelation,
+    activeWordRelation: state.mapWordRelation,
     highlightPair: state.mapHighlightPair,
     fullView: state.route.page === 'atlas',
   });
@@ -1030,10 +1091,12 @@ function bindEvents() {
 
   root.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter' && event.key !== ' ') return;
-    const mapNode = event.target.closest('[data-map-node]');
-    if (mapNode) {
+    const interactive = event.target.closest(
+      '[data-map-node], [data-map-sat-word], [data-word-node], [data-focus-word], [data-open-family]',
+    );
+    if (interactive) {
       event.preventDefault();
-      mapNode.click();
+      interactive.click();
     }
   });
 
@@ -1057,11 +1120,72 @@ function bindEvents() {
     if (openAtlasBtn) {
       event.stopPropagation();
       const targetSlug = openAtlasBtn.getAttribute('data-open-in-atlas') || '';
+      state.mapMode = 'roots';
       state.mapSelectedSlug = targetSlug;
+      state.mapSelectedWord = null;
       state.mapDomain = 'all';
       state.mapRelation = 'all';
       state.mapHighlightPair = null;
       navigate('/atlas');
+      return;
+    }
+
+    const mapModeBtn = event.target.closest('[data-map-mode]');
+    if (mapModeBtn) {
+      event.stopPropagation();
+      state.mapMode = mapModeBtn.getAttribute('data-map-mode') || 'roots';
+      if (state.mapMode === 'words' && !state.mapSelectedWord) {
+        state.mapSelectedWord = 'chief';
+      }
+      updateStarMapOnly();
+      return;
+    }
+
+    const wordRelBtn = event.target.closest('[data-word-relation]');
+    if (wordRelBtn) {
+      event.stopPropagation();
+      state.mapWordRelation = wordRelBtn.getAttribute('data-word-relation') || 'all';
+      updateStarMapOnly();
+      return;
+    }
+
+    const wordNodeEl = event.target.closest('[data-word-node]');
+    if (wordNodeEl) {
+      event.stopPropagation();
+      state.mapSelectedWord = wordNodeEl.getAttribute('data-word-node') || null;
+      updateStarMapOnly();
+      return;
+    }
+
+    const satWordEl = event.target.closest('[data-map-sat-word]');
+    if (satWordEl) {
+      event.stopPropagation();
+      state.mapSelectedWord = satWordEl.getAttribute('data-map-sat-word') || null;
+      updateStarMapOnly();
+      return;
+    }
+
+    const jumpWordEl = event.target.closest('[data-jump-word]');
+    if (jumpWordEl) {
+      event.stopPropagation();
+      const targetWord = jumpWordEl.getAttribute('data-jump-word') || '';
+      const targetSlug = jumpWordEl.getAttribute('data-jump-slug') || '';
+      if (state.route.page === 'detail') {
+        state.highlightWord = normalizeWord(targetWord);
+        if (targetSlug && targetSlug !== state.route.slug) {
+          navigate(`/roots/${targetSlug}`);
+        } else {
+          render();
+          document
+            .getElementById(`root-word-${normalizeWord(targetWord)}`)
+            ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      } else {
+        state.mapSelectedSlug = targetSlug;
+        state.mapSelectedWord = targetWord;
+        state.mapHighlightPair = null;
+        updateStarMapOnly();
+      }
       return;
     }
 
@@ -1070,12 +1194,13 @@ function bindEvents() {
       event.stopPropagation();
       const slug = mapNode.getAttribute('data-map-node') || '';
       const isSvgNode = mapNode.tagName.toLowerCase() === 'g';
-      if (isSvgNode && state.mapSelectedSlug === slug) {
+      if (isSvgNode && state.mapSelectedSlug === slug && !state.mapSelectedWord) {
         state.highlightWord = null;
         navigate(`/roots/${slug}`);
         return;
       }
       state.mapSelectedSlug = slug;
+      state.mapSelectedWord = null;
       state.mapHighlightPair = null;
       updateStarMapOnly();
       return;
@@ -1088,6 +1213,7 @@ function bindEvents() {
       state.mapDomain =
         state.mapDomain === nextDomain && nextDomain !== 'all' ? 'all' : nextDomain;
       state.mapSelectedSlug = null;
+      state.mapSelectedWord = null;
       state.mapHighlightPair = null;
       updateStarMapOnly();
       return;
@@ -1107,9 +1233,11 @@ function bindEvents() {
       event.stopPropagation();
       const from = featuredEl.getAttribute('data-featured-from') || '';
       const to = featuredEl.getAttribute('data-featured-to') || '';
+      state.mapMode = 'roots';
       state.mapDomain = 'all';
       state.mapRelation = 'all';
       state.mapSelectedSlug = from;
+      state.mapSelectedWord = null;
       state.mapHighlightPair = { from, to };
       updateStarMapOnly();
       return;
